@@ -1,578 +1,752 @@
 ,phrase,label,sentiment,subjectivity,language,count
-SPD,SPD,ORG,-0.025520833333333326,0.0,de,96
-EU,EU,ORG,-0.00584415584415585,0.05844155844155844,de,77
-AfD,AfD,ORG,0.060502283105022835,0.03424657534246575,de,73
-CDU,CDU,ORG,0.04035087719298245,0.043859649122807015,de,57
-Nato,Nato,ORG,0.006382978723404256,0.0,de,47
-NATO,NATO,ORG,0.035106382978723406,0.010638297872340425,de,47
-picture alliance,picture alliance,ORG,-0.030232558139534883,0.046511627906976744,de,43
-TTS-Player,TTS-Player,ORG,-0.05588235294117647,0.11176470588235293,de,34
+SPD,SPD,ORG,-0.02634408602150537,0.0,de,93
+EU,EU,ORG,-0.0018750000000000017,0.05625,de,80
+AfD,AfD,ORG,0.06666666666666667,0.029850746268656716,de,67
+CDU,CDU,ORG,0.060576923076923084,0.04807692307692308,de,52
+Nato,Nato,ORG,0.006666666666666668,0.022222222222222223,de,45
+NATO,NATO,ORG,0.05222222222222223,0.011111111111111112,de,45
+picture alliance,picture alliance,ORG,-0.047619047619047616,0.047619047619047616,de,42
+TTS-Player,TTS-Player,ORG,-0.02647058823529412,0.11176470588235293,de,34
 WHO,WHO,ORG,-0.08499999999999999,0.16666666666666666,de,30
-F.A.Z.,F.A.Z.,ORG,0.0,0.0,de,29
 Grüne,Grüne,ORG,0.09999999999999999,0.0,de,28
-Russland,Russland,ORG,-0.15185185185185188,0.0,de,27
-Deutschland,Deutschland,ORG,-0.045,0.0,de,20
-Partei,Partei,ORG,0.09999999999999999,0.05,de,20
+F.A.Z.,F.A.Z.,ORG,0.0,0.0,de,28
+Bundeswehr,Bundeswehr,ORG,-0.08999999999999998,0.0,de,20
+Russland,Russland,ORG,-0.20500000000000002,0.0,de,20
 https://epaper.welt.de,https://epaper.welt.de,ORG,0.0,0.0,de,19
-Bundeswehr,Bundeswehr,ORG,-0.09473684210526316,0.0,de,19
+Deutschland,Deutschland,ORG,-0.047368421052631574,0.0,de,19
+ntv,ntv,ORG,0.6999999999999997,0.0,de,19
 Hamas,Hamas,ORG,-0.2777777777777778,0.0,de,18
-Vereinten Nationen,Vereinten Nationen,ORG,0.058823529411764705,0.0,de,17
-ntv,ntv,ORG,0.6999999999999998,0.0,de,17
-REUTERS,REUTERS,ORG,0.058823529411764705,0.0,de,17
 Weltgesundheitsorganisation,Weltgesundheitsorganisation,ORG,-0.10882352941176471,0.23529411764705882,de,17
+REUTERS,REUTERS,ORG,0.11764705882352941,0.0,de,17
+Partei,Partei,ORG,0.0,0.058823529411764705,de,17
 Linke,Linke,ORG,-0.05625000000000001,0.0,de,16
-Union,Union,ORG,0.16666666666666666,0.0,de,12
+Vereinten Nationen,Vereinten Nationen,ORG,0.06666666666666667,0.0,de,15
 UN,UN,ORG,0.0,0.08333333333333333,de,12
-Trump,Trump,ORG,-0.21818181818181817,0.0,de,11
-Cookies,Cookies,ORG,0.7000000000000001,0.0,de,11
+Union,Union,ORG,0.16666666666666666,0.0,de,12
 US-Unterhändler,US-Unterhändler,ORG,0.12727272727272726,0.0,de,11
-Europäische Union,Europäische Union,ORG,0.22499999999999995,0.1,de,10
-Antisemitismus,Antisemitismus,ORG,0.1111111111111111,0.0,de,9
+Cookies,Cookies,ORG,0.7000000000000001,0.0,de,10
+Militär,Militär,ORG,0.0,0.0,de,10
 Bundestag,Bundestag,ORG,0.07777777777777778,0.0,de,9
+Taliban,Taliban,ORG,-0.26666666666666666,0.0,de,9
 Demokraten,Demokraten,ORG,-0.03333333333333334,0.1111111111111111,de,9
 Europäischen Union,Europäischen Union,ORG,0.15555555555555556,0.2222222222222222,de,9
-picture alliance/dpa/AP,picture alliance/dpa/AP,ORG,-0.03333333333333334,0.0,de,9
+Antisemitismus,Antisemitismus,ORG,0.1111111111111111,0.0,de,9
+EU-Kommission,EU-Kommission,ORG,-0.2222222222222222,0.0,de,9
+ei…,ei…,ORG,-0.3,0.0,de,8
+Trump,Trump,ORG,-0.3,0.0,de,8
 Selenskyj,Selenskyj,ORG,-0.16875,0.0,de,8
-Militär,Militär,ORG,0.0875,0.0,de,8
-Taliban,Taliban,ORG,-0.3,0.0,de,8
 Saudi-Arabien,Saudi-Arabien,ORG,0.0,0.0,de,8
-…,…,ORG,-0.09999999999999999,0.0,de,7
-EU-Staaten,EU-Staaten,ORG,-0.047619047619047616,0.0,de,7
-russischen Streitkräfte,russischen Streitkräfte,ORG,-0.34285714285714286,0.14285714285714285,de,7
+picture alliance/dpa/AP,picture alliance/dpa/AP,ORG,-0.037500000000000006,0.0,de,8
+DW-Nachrichtenüberblick,DW-Nachrichtenüberblick,ORG,0.0,0.0,de,8
+…,…,ORG,-0.0875,0.0,de,8
+Europäische Union,Europäische Union,ORG,0.12142857142857143,0.14285714285714285,de,7
 US-Militär,US-Militär,ORG,0.0,0.0,de,7
-EU-Kommission,EU-Kommission,ORG,-0.38571428571428573,0.0,de,7
-ei…,ei…,ORG,-0.34285714285714286,0.0,de,7
 AfD.,AfD.,ORG,0.18571428571428572,0.0,de,7
-DW-Nachrichtenüberblick,DW-Nachrichtenüberblick,ORG,0.0,0.0,de,7
-SpaceX,SpaceX,ORG,0.0,0.0,de,6
-FC Bayern,FC Bayern,ORG,0.14166666666666666,0.0,de,6
+russischen Streitkräfte,russischen Streitkräfte,ORG,-0.34285714285714286,0.14285714285714285,de,7
 Armee,Armee,ORG,-0.2333333333333333,0.0,de,6
-China,China,ORG,0.0,0.3333333333333333,de,6
+SpaceX,SpaceX,ORG,0.0,0.0,de,6
 Ukr…,Ukr…,ORG,0.0,0.0,de,6
-Ukraine-Krieg +++,Ukraine-Krieg +++,ORG,0.11666666666666665,0.0,de,6
-Parlament,Parlament,ORG,0.0,0.0,de,6
-D…,D…,ORG,0.0,0.0,de,6
-CSU,CSU,ORG,0.2333333333333333,0.0,de,6
+KOMMENTAR,KOMMENTAR,ORG,-0.16666666666666666,0.16666666666666666,de,6
 Biennale Venedig,Biennale Venedig,ORG,0.2333333333333333,0.3333333333333333,de,6
+CSU,CSU,ORG,0.2333333333333333,0.0,de,6
+ukrainische Militär,ukrainische Militär,ORG,0.0,0.16666666666666666,de,6
+China,China,ORG,0.0,0.3333333333333333,de,6
 +++ Nachrichten,+++ Nachrichten,ORG,0.11666666666666665,0.0,de,6
-russische Marine,russische Marine,ORG,0.0,0.0,de,5
-TASS,TASS,ORG,-0.4,0.0,de,5
-Formel 1,Formel 1,ORG,0.0,0.2,de,5
-Berliner Linke,Berliner Linke,ORG,-0.06000000000000001,0.0,de,5
-Repräsentantenhaus,Repräsentantenhaus,ORG,0.51,0.0,de,5
-TAP,TAP,ORG,0.0,0.0,de,5
-IOC,IOC,ORG,0.2,0.2,de,5
-Grünen,Grünen,ORG,-0.13999999999999999,0.0,de,5
-ukrainische Militär,ukrainische Militär,ORG,0.0,0.2,de,5
-K…,K…,ORG,0.13999999999999999,0.0,de,5
-KOMMENTAR,KOMMENTAR,ORG,-0.2,0.2,de,5
-Kremlpartei Geeintes Russland,Kremlpartei Geeintes Russland,ORG,0.0,0.0,de,5
+Ukraine-Krieg +++,Ukraine-Krieg +++,ORG,0.11666666666666665,0.0,de,6
+IOC,IOC,ORG,0.16666666666666666,0.16666666666666666,de,6
+russische Armee,russische Armee,ORG,0.0,0.16666666666666666,de,6
+FC Bayern,FC Bayern,ORG,0.14166666666666666,0.0,de,6
+D…,D…,ORG,0.0,0.0,de,6
+EU-Staaten,EU-Staaten,ORG,-0.05555555555555555,0.0,de,6
 EU-Haushalt,EU-Haushalt,ORG,-0.2,0.0,de,5
-Galatasaray,Galatasaray,ORG,0.0,0.0,de,5
-07.10.2026,07.10.2026,ORG,-0.13999999999999999,0.0,de,5
-russische Armee,russische Armee,ORG,0.0,0.2,de,5
 ukrainische Armee,ukrainische Armee,ORG,0.0,0.0,de,5
-AP,AP,ORG,0.0,0.0,de,4
-WDR,WDR,ORG,0.0,0.0,de,4
-US-Aufklärungsflugzeug,US-Aufklärungsflugzeug,ORG,0.0,0.0,de,4
-FSB,FSB,ORG,-0.175,0.0,de,4
-GRU,GRU,ORG,0.25,0.0,de,4
-Hamas Israel,Hamas Israel,ORG,-0.11499999999999999,0.05,de,4
-Zentrale Wahlkomitee,Zentrale Wahlkomitee,ORG,0.0,0.0,de,4
-CDU-Politiker,CDU-Politiker,ORG,0.175,0.0,de,4
+Formel 1,Formel 1,ORG,0.0,0.2,de,5
+TAP,TAP,ORG,0.0,0.0,de,5
+Repräsentantenhaus,Repräsentantenhaus,ORG,0.51,0.0,de,5
+russische Marine,russische Marine,ORG,0.0,0.0,de,5
+Parlament,Parlament,ORG,0.0,0.0,de,5
+K…,K…,ORG,0.13999999999999999,0.0,de,5
+07.10.2026,07.10.2026,ORG,-0.13999999999999999,0.0,de,5
+FOCUS,FOCUS,ORG,0.0,0.0,de,5
+Galatasaray,Galatasaray,ORG,0.0,0.0,de,5
+Berliner Linke,Berliner Linke,ORG,-0.06000000000000001,0.0,de,5
+Grünen,Grünen,ORG,-0.13999999999999999,0.0,de,5
+Streitkräfte,Streitkräfte,ORG,0.13999999999999999,0.0,de,5
+FSB,FSB,ORG,-0.13999999999999999,0.0,de,5
+CIA,CIA,ORG,-0.925,0.0,de,4
 Marine,Marine,ORG,-0.07500000000000001,0.0,de,4
-Nordkorea,Nordkorea,ORG,-0.175,0.25,de,4
-Fußball-Bundesliga,Fußball-Bundesliga,ORG,0.25,0.0,de,4
-Anastasiia,Anastasiia,ORG,0.0,0.0,de,4
-Knesset,Knesset,ORG,0.0,0.0,de,4
 +++,+++,ORG,-0.175,0.0,de,4
-Shutterstock.com,Shutterstock.com,ORG,0.25,0.0,de,4
-ÖVP,ÖVP,ORG,-0.1625,0.0,de,4
-ukrainischen Armee,ukrainischen Armee,ORG,-0.5,0.0,de,4
+Fußball-Bundesliga,Fußball-Bundesliga,ORG,0.25,0.0,de,4
 Ukrainische Drohnenangriffe,Ukrainische Drohnenangriffe,ORG,-0.5,0.0,de,4
-die Grünen,die Grünen,ORG,0.09999999999999998,0.0,de,4
-Streitkräfte,Streitkräfte,ORG,0.175,0.0,de,4
+EU-,EU-,ORG,-0.25,0.0,de,4
+Nordkorea,Nordkorea,ORG,-0.175,0.25,de,4
 Irland,Irland,ORG,0.6,0.0,de,4
-Berlin,Berlin,ORG,0.0,0.0,de,4
-FAZ,FAZ,ORG,0.425,0.0,de,4
-F…,F…,ORG,0.0,0.0,de,4
-Lufthansa,Lufthansa,ORG,0.25,0.0,de,4
+WDR,WDR,ORG,0.0,0.0,de,4
+ÖVP,ÖVP,ORG,-0.1625,0.0,de,4
 Bundesliga,Bundesliga,ORG,0.25,0.0,de,4
+Anastasiia,Anastasiia,ORG,0.0,0.0,de,4
+Lufthansa,Lufthansa,ORG,0.25,0.0,de,4
 Pestkrankheit…,Pestkrankheit…,ORG,0.0,0.0,de,4
-Deutsche Wetterdienst,Deutsche Wetterdienst,ORG,0.0,0.0,de,4
-Frankreich,Frankreich,ORG,-0.27499999999999997,0.0,de,4
+US-Aufklärungsflugzeug,US-Aufklärungsflugzeug,ORG,0.0,0.0,de,4
+FBI,FBI,ORG,-0.25,0.0,de,4
+AP,AP,ORG,0.0,0.0,de,4
+Sowjetunion,Sowjetunion,ORG,0.0,0.0,de,4
+die Grünen,die Grünen,ORG,0.09999999999999998,0.0,de,4
+Berlin,Berlin,ORG,0.0,0.0,de,4
+US-Bundespolizei,US-Bundespolizei,ORG,-0.425,0.0,de,4
+TASS,TASS,ORG,-0.5,0.0,de,4
+ukrainischen Armee,ukrainischen Armee,ORG,-0.5,0.0,de,4
+Knesset,Knesset,ORG,0.0,0.0,de,4
+Hamas Israel,Hamas Israel,ORG,-0.11499999999999999,0.05,de,4
+Shutterstock.com,Shutterstock.com,ORG,0.25,0.0,de,4
+CDU-Politiker,CDU-Politiker,ORG,0.175,0.0,de,4
+Zentrale Wahlkomitee,Zentrale Wahlkomitee,ORG,0.0,0.0,de,4
+FAZ,FAZ,ORG,0.425,0.0,de,4
 GASTKOMMENTAR,GASTKOMMENTAR,ORG,-0.04375000000000001,0.0,de,4
-UN-Treffen,UN-Treffen,ORG,-1.0,0.0,de,3
-Zionismus,Zionismus,ORG,0.4666666666666666,0.0,de,3
-ni…,ni…,ORG,0.0,0.3333333333333333,de,3
-RBI,RBI,ORG,0.6999999999999998,0.0,de,3
-Sozialdemokraten,Sozialdemokraten,ORG,-0.3333333333333333,0.0,de,3
-UN-Versammlung,UN-Versammlung,ORG,0.0,0.0,de,3
-Sp…,Sp…,ORG,0.08,0.0,de,3
-Israel-Wahl,Israel-Wahl,ORG,-0.3333333333333333,0.0,de,3
-Rybar,Rybar,ORG,0.0,0.0,de,3
-Sowjetunion,Sowjetunion,ORG,0.0,0.0,de,3
-e…,e…,ORG,0.0,0.0,de,3
-DIW,DIW,ORG,0.2333333333333333,0.0,de,3
-französische Marine,französische Marine,ORG,-0.4666666666666666,0.0,de,3
-Spiegel,Spiegel,ORG,0.0,0.0,de,3
-NZZ,NZZ,ORG,0.0,0.0,de,3
-Abgeordneten,Abgeordneten,ORG,-0.3333333333333333,0.0,de,3
-Ukraine-Krieges,Ukraine-Krieges,ORG,-0.10000000000000002,0.0,de,3
-ASML,ASML,ORG,0.2333333333333333,0.0,de,3
-Nvidia,Nvidia,ORG,0.6333333333333333,0.0,de,3
-UN-Vollversammlung,UN-Vollversammlung,ORG,0.0,0.0,de,3
-US-Militärs,US-Militärs,ORG,0.0,0.0,de,3
-Kli…,Kli…,ORG,0.2333333333333333,0.0,de,3
-DWD,DWD,ORG,0.0,0.0,de,3
-EU-,EU-,ORG,-0.3333333333333333,0.0,de,3
-UN-Sicherheitsrat,UN-Sicherheitsrat,ORG,0.0,0.0,de,3
-KI-Kinofilm,KI-Kinofilm,ORG,0.0,0.0,de,3
-Union Berlin,Union Berlin,ORG,0.05000000000000001,0.0,de,3
-VfB Stuttgart,VfB Stuttgart,ORG,-0.1333333333333333,0.0,de,3
+Deutsche Wetterdienst,Deutsche Wetterdienst,ORG,0.0,0.0,de,4
+Photoshot,Photoshot,ORG,0.0,0.0,de,4
 Galatasaray Istanbul,Galatasaray Istanbul,ORG,-0.4666666666666666,0.0,de,3
-Indonesiens Marine,Indonesiens Marine,ORG,0.0,0.0,de,3
-Europas,Europas,ORG,-0.2333333333333333,0.0,de,3
-Augsburg,Augsburg,ORG,0.0,0.0,de,3
-RB Leipzig,RB Leipzig,ORG,0.0,0.0,de,3
-CIA-Chef,CIA-Chef,ORG,0.0,0.0,de,3
-SZ,SZ,ORG,0.0,0.0,de,3
-IIHF,IIHF,ORG,0.2333333333333333,0.0,de,3
-Kremlpartei,Kremlpartei,ORG,0.0,0.0,de,3
-BVB,BVB,ORG,-0.3333333333333333,0.0,de,3
-ukrainischen Streitkräfte,ukrainischen Streitkräfte,ORG,0.0,0.0,de,3
-Europa,Europa,ORG,0.0,0.0,de,3
-Kirche,Kirche,ORG,0.0,0.0,de,3
-Photoshot,Photoshot,ORG,0.0,0.0,de,3
-NurPhoto,NurPhoto,ORG,0.0,0.0,de,3
-Ukraine-Gespräche,Ukraine-Gespräche,ORG,-0.11666666666666665,0.0,de,3
-HSV,HSV,ORG,0.0,0.0,de,3
+RBI,RBI,ORG,0.6999999999999998,0.0,de,3
+Spiegel,Spiegel,ORG,0.0,0.0,de,3
+Kli…,Kli…,ORG,0.2333333333333333,0.0,de,3
+VfB Stuttgart,VfB Stuttgart,ORG,-0.1333333333333333,0.0,de,3
+e…,e…,ORG,0.0,0.0,de,3
 Kiew,Kiew,ORG,0.0,0.0,de,3
+NurPhoto,NurPhoto,ORG,0.0,0.0,de,3
+Nvidia,Nvidia,ORG,0.6333333333333333,0.0,de,3
+nan Russland,nan Russland,ORG,0.4666666666666666,0.0,de,3
+US-Militärs,US-Militärs,ORG,0.0,0.0,de,3
+NZZ,NZZ,ORG,0.0,0.0,de,3
+Israel-Wahl,Israel-Wahl,ORG,-0.3333333333333333,0.0,de,3
+UN-Treffen,UN-Treffen,ORG,-1.0,0.0,de,3
+DEBATTENRUNDSCHAU,DEBATTENRUNDSCHAU,ORG,-0.9,0.0,de,3
+GRU,GRU,ORG,0.3333333333333333,0.0,de,3
+Union Berlin,Union Berlin,ORG,0.05000000000000001,0.0,de,3
+UN-Sicherheitsrat,UN-Sicherheitsrat,ORG,0.0,0.0,de,3
+DIW,DIW,ORG,0.2333333333333333,0.0,de,3
+Ukraine-Gespräche,Ukraine-Gespräche,ORG,-0.11666666666666665,0.0,de,3
 Nowaja Gaseta,Nowaja Gaseta,ORG,0.0,0.0,de,3
+Detroit Lions,Detroit Lions,ORG,0.0,0.0,de,3
+AfD-Regierung,AfD-Regierung,ORG,0.0,0.0,de,3
+ASML,ASML,ORG,0.2333333333333333,0.0,de,3
+Sozialdemokraten,Sozialdemokraten,ORG,-0.3333333333333333,0.0,de,3
+Zionismus,Zionismus,ORG,0.4666666666666666,0.0,de,3
+F…,F…,ORG,0.0,0.0,de,3
+Rybar,Rybar,ORG,0.0,0.0,de,3
+Sp…,Sp…,ORG,0.08,0.0,de,3
+US-Soldaten,US-Soldaten,ORG,0.0,0.0,de,3
+EU-Beitritt,EU-Beitritt,ORG,-0.3333333333333333,0.0,de,3
+NFL,NFL,ORG,0.3333333333333333,0.0,de,3
+UN-Versammlung,UN-Versammlung,ORG,0.0,0.0,de,3
+Ukraine-Krieges,Ukraine-Krieges,ORG,-0.10000000000000002,0.0,de,3
+KI-Kinofilm,KI-Kinofilm,ORG,0.0,0.0,de,3
+ni…,ni…,ORG,0.0,0.3333333333333333,de,3
 W…,W…,ORG,0.2333333333333333,0.0,de,3
-Europarats,Europarats,ORG,0.7,0.0,de,2
+Abgeordneten,Abgeordneten,ORG,-0.3333333333333333,0.0,de,3
+französische Marine,französische Marine,ORG,-0.4666666666666666,0.0,de,3
+RB Leipzig,RB Leipzig,ORG,0.0,0.0,de,3
+IIHF,IIHF,ORG,0.2333333333333333,0.0,de,3
+ukrainischen Streitkräfte,ukrainischen Streitkräfte,ORG,0.0,0.0,de,3
+EU-Sanktionen,EU-Sanktionen,ORG,-0.75,0.0,de,3
+Augsburg,Augsburg,ORG,0.0,0.0,de,3
+SZ,SZ,ORG,0.0,0.0,de,3
+DWD,DWD,ORG,0.0,0.0,de,3
+CIA-Chef,CIA-Chef,ORG,0.0,0.0,de,3
+UN-Vollversammlung,UN-Vollversammlung,ORG,0.0,0.0,de,3
+BVB,BVB,ORG,-0.3333333333333333,0.0,de,3
+Hamas-Massakers,Hamas-Massakers,ORG,0.0,0.0,de,2
+Berlin Global Dialogue,Berlin Global Dialogue,ORG,0.5,0.0,de,2
+italienischen Großbank…,italienischen Großbank…,ORG,0.0,0.0,de,2
+Frankreich,Frankreich,ORG,-0.7,0.0,de,2
+SPD-Fraktion,SPD-Fraktion,ORG,0.0,0.0,de,2
+deutsche Streitkräfte,deutsche Streitkräfte,ORG,-0.7,0.0,de,2
+Instituts für Mikrobiologie der Bundeswehr,Instituts für Mikrobiologie der Bundeswehr,ORG,0.0,0.0,de,2
+Hauptstraß…,Hauptstraß…,ORG,0.0,0.5,de,2
+US-Vermittler,US-Vermittler,ORG,0.0,0.0,de,2
 Bulgarien,Bulgarien,ORG,0.0,0.0,de,2
+se…,se…,ORG,0.0,0.0,de,2
+Europarats,Europarats,ORG,0.7,0.0,de,2
+US-Bürgers,US-Bürgers,ORG,0.0,0.0,de,2
+Elversberg,Elversberg,ORG,0.5,0.0,de,2
+Subway,Subway,ORG,0.0,0.5,de,2
+IWF-Gipfel,IWF-Gipfel,ORG,0.0,0.0,de,2
+Kiew +++,Kiew +++,ORG,0.0,0.0,de,2
+BBC,BBC,ORG,-0.35,0.0,de,2
+türkische Polizei,türkische Polizei,ORG,0.0,0.5,de,2
+KULTURRUNDSCHAU,KULTURRUNDSCHAU,ORG,0.0,0.0,de,2
+Europäischen Bank für Wiederaufbau und Entwicklung,Europäischen Bank für Wiederaufbau und Entwicklung,ORG,0.0,0.0,de,2
+EFEU,EFEU,ORG,0.0,0.0,de,2
+Europäischen Zentralbank,Europäischen Zentralbank,ORG,0.5,0.0,de,2
+US-General,US-General,ORG,0.5,0.0,de,2
+US-Zwischenwahlen,US-Zwischenwahlen,ORG,-0.5,0.0,de,2
+dts-Agentur,dts-Agentur,ORG,0.0,0.0,de,2
+Austrian Airlines,Austrian Airlines,ORG,0.0,0.0,de,2
+Corona-Pandemie,Corona-Pandemie,ORG,-0.5,0.25,de,2
+Su-57-Kampfjet,Su-57-Kampfjet,ORG,0.0,0.0,de,2
+HSV,HSV,ORG,0.5,0.0,de,2
+Deutsche Bank,Deutsche Bank,ORG,0.0,0.0,de,2
+Ausb…,Ausb…,ORG,-0.7,0.0,de,2
+picture alliance/dpa/XinHua,picture alliance/dpa/XinHua,ORG,0.0,0.0,de,2
+taz,taz,ORG,0.0,0.0,de,2
+Kreml-Chef,Kreml-Chef,ORG,0.0,0.0,de,2
+Berliner Polizei,Berliner Polizei,ORG,0.0,0.0,de,2
+UEFA,UEFA,ORG,0.0,0.0,de,2
+Sta…,Sta…,ORG,0.35,0.0,de,2
+russische Technologie- und KI-Konzern,russische Technologie- und KI-Konzern,ORG,0.0,0.0,de,2
+IMAGO/ZUMA Press,IMAGO/ZUMA Press,ORG,0.0,0.0,de,2
+Global Reporter,Global Reporter,ORG,-0.35,0.0,de,2
+US-Streitkräfte,US-Streitkräfte,ORG,0.675,0.25,de,2
+Dienstagvormittag  ,Dienstagvormittag  ,ORG,0.7,0.0,de,2
 Liveblog Ungarns,Liveblog Ungarns,ORG,0.0,0.0,de,2
 NATO-Gebiets,NATO-Gebiets,ORG,1.0,0.0,de,2
 Deutschen Sacharow Gesellschaft,Deutschen Sacharow Gesellschaft,ORG,0.35,0.0,de,2
-italienischen Großbank…,italienischen Großbank…,ORG,0.0,0.0,de,2
-Dienstagvormittag  ,Dienstagvormittag  ,ORG,0.7,0.0,de,2
-Finnland,Finnland,ORG,0.0,0.0,de,2
-Hauptstraß…,Hauptstraß…,ORG,0.0,0.5,de,2
-Hamas-Massakers,Hamas-Massakers,ORG,0.0,0.0,de,2
-Europäische Kommission,Europäische Kommission,ORG,0.0,0.0,de,2
-UEFA,UEFA,ORG,0.0,0.0,de,2
-Corona-Pandemie,Corona-Pandemie,ORG,-0.5,0.25,de,2
-Subway,Subway,ORG,0.0,0.5,de,2
-Estland,Estland,ORG,0.0,0.0,de,2
-Ruanda,Ruanda,ORG,0.0,0.0,de,2
-Commerzbank,Commerzbank,ORG,0.0,0.0,de,2
-Superlative!,Superlative!,ORG,0.0,0.0,de,2
-SPD-Fraktion,SPD-Fraktion,ORG,0.0,0.0,de,2
-Denkfabrik RAND,Denkfabrik RAND,ORG,-0.7,0.0,de,2
-Cluburlauben,Cluburlauben,ORG,0.0,0.0,de,2
-CNN,CNN,ORG,0.0,0.0,de,2
-Ukraine …,Ukraine …,ORG,0.0,0.0,de,2
-Deutschen Bank,Deutschen Bank,ORG,-0.425,0.0,de,2
-Europas Jugend,Europas Jugend,ORG,0.0,0.0,de,2
 NDR,NDR,ORG,0.0,0.0,de,2
+Finnland,Finnland,ORG,0.0,0.0,de,2
+Europas Jugend,Europas Jugend,ORG,0.0,0.0,de,2
+Deutschen Bank,Deutschen Bank,ORG,-0.425,0.0,de,2
+photothek.de,photothek.de,ORG,0.0,0.0,de,2
+Kommission,Kommission,ORG,0.0,0.0,de,2
+US-Armee,US-Armee,ORG,0.0,0.0,de,2
+Ukraine …,Ukraine …,ORG,0.0,0.0,de,2
+CNN,CNN,ORG,0.0,0.0,de,2
+Cluburlauben,Cluburlauben,ORG,0.0,0.0,de,2
+Denkfabrik RAND,Denkfabrik RAND,ORG,-0.7,0.0,de,2
+Superlative!,Superlative!,ORG,0.0,0.0,de,2
+Commerzbank,Commerzbank,ORG,0.0,0.0,de,2
+Ruanda,Ruanda,ORG,0.0,0.0,de,2
+Estland,Estland,ORG,0.0,0.0,de,2
+Europäische Kommission,Europäische Kommission,ORG,0.0,0.0,de,2
+US-Truppen,US-Truppen,ORG,0.0,0.0,de,2
+d…,d…,ORG,0.0,0.0,de,2
+deutsche U21-Nationalmannschaft,deutsche U21-Nationalmannschaft,ORG,-0.0875,0.25,de,2
 italienischen…,italienischen…,ORG,0.0,0.0,de,2
-Streitkräften,Streitkräften,ORG,-0.5,0.0,de,2
-se…,se…,ORG,0.0,0.0,de,2
-Instituts für Mikrobiologie der Bundeswehr,Instituts für Mikrobiologie der Bundeswehr,ORG,0.0,0.0,de,2
-IMK,IMK,ORG,0.0,0.0,de,2
-Atom-Institut Sarow,Atom-Institut Sarow,ORG,0.0,0.0,de,2
-US-Botschaft,US-Botschaft,ORG,0.0,0.0,de,2
-Zentralen Wahlkomitees,Zentralen Wahlkomitees,ORG,0.0,0.0,de,2
-Initiative Frankreichs,Initiative Frankreichs,ORG,0.0,0.0,de,2
-Grossbritanniens,Grossbritanniens,ORG,0.0,0.0,de,2
-Westfälischen Friedenspreises,Westfälischen Friedenspreises,ORG,0.7,0.0,de,2
-NATO +++ CDU-Politiker,NATO +++ CDU-Politiker,ORG,0.7,0.0,de,2
-Deutschen Olympischen Sportbunds,Deutschen Olympischen Sportbunds,ORG,0.0,0.0,de,2
-DTU-Boss Martin Engelhardt,DTU-Boss Martin Engelhardt,ORG,0.0,0.0,de,2
-Deutschen Olympischen Sportbundes,Deutschen Olympischen Sportbundes,ORG,0.0,0.0,de,2
-LIVE-TICKER,LIVE-TICKER,ORG,0.0,0.0,de,2
-pakistanische Luftwaffe,pakistanische Luftwaffe,ORG,-1.0,0.0,de,2
-US-Diplomatie,US-Diplomatie,ORG,0.7,0.0,de,2
-US-Shutdown,US-Shutdown,ORG,0.0,0.0,de,2
-Griechenlands Regierung,Griechenlands Regierung,ORG,0.0,0.0,de,2
-Bayer,Bayer,ORG,1.0,0.0,de,2
-EU sanktioniertes Rohöl,EU sanktioniertes Rohöl,ORG,0.0,0.0,de,2
-Israel,Israel,ORG,0.0,0.0,de,2
-Sicherhei…,Sicherhei…,ORG,-0.35,0.0,de,2
-äthiopische Armee,äthiopische Armee,ORG,0.0,0.0,de,2
 Lukoil International,Lukoil International,ORG,0.0,0.0,de,2
 Street Art,Street Art,ORG,0.0,0.0,de,2
-Kreml-Chef,Kreml-Chef,ORG,0.0,0.0,de,2
-ISW,ISW,ORG,0.0,0.5,de,2
-US-Instituts für Kriegsstudien The Institute for the Study of War,US-Instituts für Kriegsstudien The Institute for the Study of War,ORG,0.0,0.5,de,2
-Frankfurter Goethe-Universität,Frankfurter Goethe-Universität,ORG,0.0,0.0,de,2
-Israels Nationalmannschaft,Israels Nationalmannschaft,ORG,0.7,0.0,de,2
-KI-Unternehmen,KI-Unternehmen,ORG,-0.5,0.0,de,2
-US-Denkfabrik,US-Denkfabrik,ORG,-0.325,0.0,de,2
-Labour-Partei,Labour-Partei,ORG,0.0,0.0,de,2
-englischen Grünen,englischen Grünen,ORG,0.0,0.0,de,2
-Nations League,Nations League,ORG,0.0,0.0,de,2
-DDR,DDR,ORG,0.0,0.0,de,2
-US-Bundesstaates,US-Bundesstaates,ORG,0.0,0.0,de,2
-Ukraine-News,Ukraine-News,ORG,0.0,0.0,de,2
+IMK,IMK,ORG,0.0,0.0,de,2
+Russlands Sport,Russlands Sport,ORG,-0.125,0.0,de,2
+EU-Spitze,EU-Spitze,ORG,0.0,0.0,de,2
+Bayer,Bayer,ORG,1.0,0.0,de,2
+US-Shutdown,US-Shutdown,ORG,0.0,0.0,de,2
+Deutschen Olympischen Sportbundes,Deutschen Olympischen Sportbundes,ORG,0.0,0.0,de,2
+DTU-Boss Martin Engelhardt,DTU-Boss Martin Engelhardt,ORG,0.0,0.0,de,2
+Deutschen Olympischen Sportbunds,Deutschen Olympischen Sportbunds,ORG,0.0,0.0,de,2
+Grossbritanniens,Grossbritanniens,ORG,0.0,0.0,de,2
+Initiative Frankreichs,Initiative Frankreichs,ORG,0.0,0.0,de,2
+Atom-Institut Sarow,Atom-Institut Sarow,ORG,0.0,0.0,de,2
+Nato-Staaten,Nato-Staaten,ORG,-0.5,0.0,de,2
+Streitkräften,Streitkräften,ORG,-0.5,0.0,de,2
+Organisation für Sicherheit und Zusammenarbeit in Europa,Organisation für Sicherheit und Zusammenarbeit in Europa,ORG,0.0,0.0,de,2
+EU sanktioniertes Rohöl,EU sanktioniertes Rohöl,ORG,0.0,0.0,de,2
+OSZE,OSZE,ORG,-0.175,0.25,de,2
 US-Pentagons,US-Pentagons,ORG,1.0,0.0,de,2
-Berliner Polizei,Berliner Polizei,ORG,0.0,0.0,de,2
+US-Bundesstaates,US-Bundesstaates,ORG,0.0,0.0,de,2
+DDR,DDR,ORG,0.0,0.0,de,2
+Nachrichtenagentur A,Nachrichtenagentur A,ORG,0.0,0.0,de,2
+pakistanische Militär,pakistanische Militär,ORG,0.0,0.0,de,2
+Atommacht,Atommacht,ORG,1.0,0.0,de,2
+Frankfurter Goethe-Universität,Frankfurter Goethe-Universität,ORG,0.0,0.0,de,2
+Europas,Europas,ORG,0.0,0.0,de,2
+SC Freiburg,SC Freiburg,ORG,0.0,0.0,de,2
+russische Militär,russische Militär,ORG,0.0,0.0,de,2
+Berliner Morgenpost,Berliner Morgenpost,ORG,0.0,0.0,de,2
+russische Eishockey-Nationalmannschaft,russische Eishockey-Nationalmannschaft,ORG,0.0,0.0,de,2
+CAS,CAS,ORG,0.0,0.0,de,2
+Dmytro Lubinez,Dmytro Lubinez,ORG,0.0,0.0,de,2
 WELT…,WELT…,ORG,0.0,0.0,de,2
-deutsche U21-Nationalmannschaft,deutsche U21-Nationalmannschaft,ORG,-0.0875,0.25,de,2
-deutsche Streitkräfte,deutsche Streitkräfte,ORG,-0.7,0.0,de,2
+Flashpic,Flashpic,ORG,0.0,0.0,de,2
+Kri…,Kri…,ORG,0.0,0.0,de,2
+Rote Karten,Rote Karten,ORG,0.0,0.0,de,2
+Fenerbahçe,Fenerbahçe,ORG,0.7,0.0,de,2
+Netanjahu,Netanjahu,ORG,0.0,0.0,de,2
+Kremlsprecher Peskow,Kremlsprecher Peskow,ORG,0.0,0.0,de,2
+CSU-Innenministers,CSU-Innenministers,ORG,-0.7,0.0,de,2
+G-20-Staaten,G-20-Staaten,ORG,-0.5,0.0,de,2
+Hersteller Saab,Hersteller Saab,ORG,0.0,0.0,de,2
+Rassemblement National,Rassemblement National,ORG,0.25,0.25,de,2
+Starlink-Verbindung,Starlink-Verbindung,ORG,0.35,0.0,de,2
+Israels Armee,Israels Armee,ORG,0.0,0.0,de,2
+Monaten,Monaten,ORG,0.0,0.0,de,2
 EDA,EDA,ORG,0.0,0.0,de,2
 Zenit St. Petersburg,Zenit St. Petersburg,ORG,0.0,0.0,de,2
-Russland-Rückkehr,Russland-Rückkehr,ORG,-0.5,0.0,de,2
-Lukoil,Lukoil,ORG,0.0,0.0,de,2
 US-Unterstützung,US-Unterstützung,ORG,0.0,0.0,de,2
 Nokia,Nokia,ORG,0.35,0.0,de,2
 Lockheed Martin,Lockheed Martin,ORG,0.0,0.0,de,2
-US-Streitkräfte,US-Streitkräfte,ORG,0.675,0.25,de,2
-Global Reporter,Global Reporter,ORG,-0.35,0.0,de,2
-Huawei,Huawei,ORG,-0.35,0.0,de,2
-ZTE,ZTE,ORG,-0.35,0.0,de,2
-Berlin Global Dialogue,Berlin Global Dialogue,ORG,0.5,0.0,de,2
-Russische Luftangriffe,Russische Luftangriffe,ORG,0.0,0.0,de,2
-Senat,Senat,ORG,0.425,0.0,de,2
-US-Bürgers,US-Bürgers,ORG,0.0,0.0,de,2
-Monaten,Monaten,ORG,0.0,0.0,de,2
-US-Wahl,US-Wahl,ORG,-0.425,0.0,de,2
-Israels Armee,Israels Armee,ORG,0.0,0.0,de,2
-Kremlsprecher Peskow,Kremlsprecher Peskow,ORG,0.0,0.0,de,2
-Rote Karten,Rote Karten,ORG,0.0,0.0,de,2
-Dmytro Lubinez,Dmytro Lubinez,ORG,0.0,0.0,de,2
-CAS,CAS,ORG,0.0,0.0,de,2
-Fenerbahçe,Fenerbahçe,ORG,0.7,0.0,de,2
-russische Eishockey-Nationalmannschaft,russische Eishockey-Nationalmannschaft,ORG,0.0,0.0,de,2
-Netanjahu,Netanjahu,ORG,0.0,0.0,de,2
-Berliner Morgenpost,Berliner Morgenpost,ORG,0.0,0.0,de,2
-Starlink-Verbindung,Starlink-Verbindung,ORG,0.35,0.0,de,2
-CSU-Innenministers,CSU-Innenministers,ORG,-0.7,0.0,de,2
-Hersteller Saab,Hersteller Saab,ORG,0.0,0.0,de,2
+US-Instituts für Kriegsstudien The Institute for the Study of War,US-Instituts für Kriegsstudien The Institute for the Study of War,ORG,0.0,0.5,de,2
 Binance,Binance,ORG,-0.7,0.0,de,2
-Amerikaner ++ Neue Jugendproteste,Amerikaner ++ Neue Jugendproteste,ORG,-1.0,0.0,de,2
-Rassemblement National,Rassemblement National,ORG,0.25,0.25,de,2
-nan Russland,nan Russland,ORG,0.35,0.0,de,2
-Zeit…,Zeit…,ORG,0.35,0.0,de,2
-Afrika-Freihandelsprogramm AGOA,Afrika-Freihandelsprogramm AGOA,ORG,0.7,0.0,de,2
-Elversberg,Elversberg,ORG,0.5,0.0,de,2
-SS-Mann,SS-Mann,ORG,-0.7,0.0,de,2
-Kiew +++,Kiew +++,ORG,0.0,0.0,de,2
-B…,B…,ORG,0.0,0.0,de,2
-taz,taz,ORG,0.0,0.0,de,2
-KULTURRUNDSCHAU,KULTURRUNDSCHAU,ORG,0.0,0.0,de,2
-EFEU,EFEU,ORG,0.0,0.0,de,2
-Schweizer U-20-Nationalmannschaft,Schweizer U-20-Nationalmannschaft,ORG,0.0,0.0,de,2
-DEBATTENRUNDSCHAU,DEBATTENRUNDSCHAU,ORG,-1.0,0.0,de,2
 AKW in Saporischschja,AKW in Saporischschja,ORG,0.0,0.0,de,2
-SC Freiburg,SC Freiburg,ORG,0.0,0.0,de,2
-US-General,US-General,ORG,0.5,0.0,de,2
-Flashpic,Flashpic,ORG,0.0,0.0,de,2
-US-Zwischenwahlen,US-Zwischenwahlen,ORG,-0.5,0.0,de,2
-russische Technologie- und KI-Konzern,russische Technologie- und KI-Konzern,ORG,0.0,0.0,de,2
-Deutsche Bank,Deutsche Bank,ORG,0.0,0.0,de,2
-picture alliance/dpa/XinHua,picture alliance/dpa/XinHua,ORG,0.0,0.0,de,2
-BBC,BBC,ORG,-0.35,0.0,de,2
-türkische Polizei,türkische Polizei,ORG,0.0,0.5,de,2
-Leipzig,Leipzig,ORG,0.0,0.0,de,2
-Austrian Airlines,Austrian Airlines,ORG,0.0,0.0,de,2
-Suwalki-Korridor,Suwalki-Korridor,ORG,0.0,0.0,de,2
 IMAGO/ZUMA Press Wire,IMAGO/ZUMA Press Wire,ORG,0.35,0.0,de,2
-BÜCHERSCHAU,BÜCHERSCHAU,ORG,0.35,0.0,de,2
-Sta…,Sta…,ORG,0.35,0.0,de,2
-Ausb…,Ausb…,ORG,-0.7,0.0,de,2
-Su-57-Kampfjet,Su-57-Kampfjet,ORG,0.0,0.0,de,2
-FR,FR,ORG,0.35,0.0,de,2
-Europäischen Bank für Wiederaufbau und Entwicklung,Europäischen Bank für Wiederaufbau und Entwicklung,ORG,0.0,0.0,de,2
-IWF-Gipfel,IWF-Gipfel,ORG,0.0,0.0,de,2
-dts-Agentur,dts-Agentur,ORG,0.0,0.0,de,2
-Humboldt-Universität,Humboldt-Universität,ORG,0.0,0.0,de,2
-Nato-Ostflanke,Nato-Ostflanke,ORG,0.0,0.0,de,2
-National Party,National Party,ORG,0.0,0.0,de,2
+Schweizer U-20-Nationalmannschaft,Schweizer U-20-Nationalmannschaft,ORG,0.0,0.0,de,2
+B…,B…,ORG,0.0,0.0,de,2
+Leipzig,Leipzig,ORG,0.0,0.0,de,2
 Eishockey-Welt,Eishockey-Welt,ORG,0.0,0.0,de,2
+Moskaus,Moskaus,ORG,0.0,0.0,de,2
+National Party,National Party,ORG,0.0,0.0,de,2
+Nato-Ostflanke,Nato-Ostflanke,ORG,0.0,0.0,de,2
+Humboldt-Universität,Humboldt-Universität,ORG,0.0,0.0,de,2
+FR,FR,ORG,0.35,0.0,de,2
+BÜCHERSCHAU,BÜCHERSCHAU,ORG,0.35,0.0,de,2
+Suwalki-Korridor,Suwalki-Korridor,ORG,0.0,0.0,de,2
+Amerikaner ++ Neue Jugendproteste,Amerikaner ++ Neue Jugendproteste,ORG,-1.0,0.0,de,2
+SS-Mann,SS-Mann,ORG,-0.7,0.0,de,2
+Afrika-Freihandelsprogramm AGOA,Afrika-Freihandelsprogramm AGOA,ORG,0.7,0.0,de,2
+Zeit…,Zeit…,ORG,0.35,0.0,de,2
+Senat,Senat,ORG,0.425,0.0,de,2
+Russische Luftangriffe,Russische Luftangriffe,ORG,0.0,0.0,de,2
+ZTE,ZTE,ORG,-0.35,0.0,de,2
+Huawei,Huawei,ORG,-0.35,0.0,de,2
+Lukoil,Lukoil,ORG,0.0,0.0,de,2
+Russland-Rückkehr,Russland-Rückkehr,ORG,-0.5,0.0,de,2
+US-Wahl,US-Wahl,ORG,-0.425,0.0,de,2
+ISW,ISW,ORG,0.0,0.5,de,2
+AfD-Landtagsabgeordneten,AfD-Landtagsabgeordneten,ORG,0.0,0.0,de,2
 Geschäfte,Geschäfte,ORG,0.0,0.0,de,2
-Europäischen Zentralbank,Europäischen Zentralbank,ORG,0.5,0.0,de,2
-US-Geheimdienstbehörde CIA,US-Geheimdienstbehörde CIA,ORG,0.0,0.0,de,2
-Kreml-Partei Geeintes Russland,Kreml-Partei Geeintes Russland,ORG,1.0,0.0,de,2
-UNO-Vollversammlung,UNO-Vollversammlung,ORG,0.0,0.0,de,2
-Putins Russland,Putins Russland,ORG,-1.0,0.0,de,2
-Ukra…,Ukra…,ORG,0.0,0.0,de,2
-Bundesanwaltschaft,Bundesanwaltschaft,ORG,0.0,0.0,de,2
-Russland-Wahl,Russland-Wahl,ORG,0.0,0.0,de,2
-pakistan…,pakistan…,ORG,0.0,0.0,de,2
-Festival Kuyum Tanzplattform,Festival Kuyum Tanzplattform,ORG,0.0,0.0,de,2
-Wahlkommission,Wahlkommission,ORG,1.0,0.0,de,2
-Akademie der Wissenschaften,Akademie der Wissenschaften,ORG,0.0,0.0,de,2
-KI-Konzerne,KI-Konzerne,ORG,0.0,0.0,de,2
-Republikanern,Republikanern,ORG,0.0,0.0,de,2
-RKI,RKI,ORG,-1.0,0.0,de,2
-Internationalen Strafgerichtshof,Internationalen Strafgerichtshof,ORG,0.0,0.0,de,2
-United States Triumphal Arch,United States Triumphal Arch,ORG,0.0,0.0,de,2
-EU-Mitgliedschaft,EU-Mitgliedschaft,ORG,-0.5,0.0,de,2
-europäischen Grenzschutzagentur,europäischen Grenzschutzagentur,ORG,0.7,0.0,de,2
-Bundesnachrichtendienst,Bundesnachrichtendienst,ORG,-0.5,0.0,de,2
-BND,BND,ORG,0.35,0.0,de,2
-Tschechien,Tschechien,ORG,0.0,0.0,de,2
-Bundesamt für Verfassungsschutz,Bundesamt für Verfassungsschutz,ORG,-0.5,0.0,de,2
-Russland Kiew,Russland Kiew,ORG,0.35,0.0,de,2
-CIA,CIA,ORG,-0.85,0.0,de,2
-Financial Times,Financial Times,ORG,1.0,0.0,de,2
-New York Times,New York Times,ORG,1.0,0.0,de,2
-PA Images,PA Images,ORG,0.0,0.0,de,2
-Guardian,Guardian,ORG,0.0,0.0,de,2
-Zentralrats der Juden in Deutschland,Zentralrats der Juden in Deutschland,ORG,-0.85,0.0,de,2
-EGMR,EGMR,ORG,0.0,0.0,de,2
-Europäische Gerichtshof für Menschenrechte,Europäische Gerichtshof für Menschenrechte,ORG,0.0,0.0,de,2
-Unterstützer Teherans,Unterstützer Teherans,ORG,0.0,0.0,de,2
-i…,i…,ORG,0.425,0.0,de,2
-NATO-Ostflanke,NATO-Ostflanke,ORG,0.7,0.0,de,2
-gege…,gege…,ORG,0.0,0.0,de,2
-Bund,Bund,ORG,0.35,0.0,de,2
-Eritrea,Eritrea,ORG,0.11666666666666665,0.0,de,2
-Deutsche Olympische Sportbund,Deutsche Olympische Sportbund,ORG,0.0,0.0,de,2
-US-Rechenzentren,US-Rechenzentren,ORG,0.0,0.0,de,2
+NATO +++ CDU-Politiker,NATO +++ CDU-Politiker,ORG,0.7,0.0,de,2
 indische Verband,indische Verband,ORG,-1.0,0.0,de,2
+UNO-Vollversammlung,UNO-Vollversammlung,ORG,0.0,0.0,de,2
+BND,BND,ORG,0.35,0.0,de,2
+Bundesnachrichtendienst,Bundesnachrichtendienst,ORG,-0.5,0.0,de,2
 Weltverband UCI,Weltverband UCI,ORG,0.0,0.0,de,2
-Nationalen Akademie der Wissenschaften,Nationalen Akademie der Wissenschaften,ORG,0.0,0.0,de,2
-UN-Generaldebatte,UN-Generaldebatte,ORG,0.0,0.0,de,2
-Hamas-Terrorangriff,Hamas-Terrorangriff,ORG,0.0,0.0,de,2
-Deutsche Volleyballer,Deutsche Volleyballer,ORG,-0.35,0.0,de,2
-Pune,Pune,ORG,0.0,0.0,de,2
-Metro AG,Metro AG,ORG,0.0,0.5,de,2
-UNO,UNO,ORG,0.0,0.0,de,2
-deutsc…,deutsc…,ORG,0.0,0.0,de,2
 die Linke,die Linke,ORG,0.35,0.0,de,2
+Westfälischen Friedenspreises,Westfälischen Friedenspreises,ORG,0.7,0.0,de,2
+Hamas-Terrorangriff,Hamas-Terrorangriff,ORG,0.0,0.0,de,2
+Israel,Israel,ORG,0.0,0.0,de,2
+Deutsche Olympische Sportbund,Deutsche Olympische Sportbund,ORG,0.0,0.0,de,2
+NATO-Ostflanke,NATO-Ostflanke,ORG,0.7,0.0,de,2
+Europa,Europa,ORG,0.0,0.0,de,2
+Europäische Gerichtshof für Menschenrechte,Europäische Gerichtshof für Menschenrechte,ORG,0.0,0.0,de,2
+EGMR,EGMR,ORG,0.0,0.0,de,2
+Sicherhei…,Sicherhei…,ORG,-0.35,0.0,de,2
+US-Geheimdienstbehörde CIA,US-Geheimdienstbehörde CIA,ORG,0.0,0.0,de,2
+US-Denkfabrik,US-Denkfabrik,ORG,-0.325,0.0,de,2
+LIVE-TICKER,LIVE-TICKER,ORG,0.0,0.0,de,2
+EU-Mitgliedschaft,EU-Mitgliedschaft,ORG,-0.5,0.0,de,2
+Bundesamt für Verfassungsschutz,Bundesamt für Verfassungsschutz,ORG,-0.5,0.0,de,2
 Israel ++ Schülerproteste,Israel ++ Schülerproteste,ORG,0.0,0.0,de,2
-Leitind…,Leitind…,ORG,0.0,0.0,de,1
-Südkoreas Börse,Südkoreas Börse,ORG,0.7,0.0,de,1
+Internationalen Strafgerichtshof,Internationalen Strafgerichtshof,ORG,0.0,0.0,de,2
+Financial Times,Financial Times,ORG,1.0,0.0,de,2
+pakistan…,pakistan…,ORG,0.0,0.0,de,2
+KI-Konzerne,KI-Konzerne,ORG,0.0,0.0,de,2
+Zentralen Wahlkomitees,Zentralen Wahlkomitees,ORG,0.0,0.0,de,2
+New York Times,New York Times,ORG,1.0,0.0,de,2
+Zentralrats der Juden in Deutschland,Zentralrats der Juden in Deutschland,ORG,-0.85,0.0,de,2
+i…,i…,ORG,0.425,0.0,de,2
+Eritrea,Eritrea,ORG,0.11666666666666665,0.0,de,2
+Putins Russland,Putins Russland,ORG,-1.0,0.0,de,2
+Unterstützer Teherans,Unterstützer Teherans,ORG,0.0,0.0,de,2
+Republikanern,Republikanern,ORG,0.0,0.0,de,2
+US-Rechenzentren,US-Rechenzentren,ORG,0.0,0.0,de,2
+Tschechien,Tschechien,ORG,0.0,0.0,de,2
+US-Botschaft,US-Botschaft,ORG,0.0,0.0,de,2
+deutsc…,deutsc…,ORG,0.0,0.0,de,2
+UN-Generaldebatte,UN-Generaldebatte,ORG,0.0,0.0,de,2
+europäischen Grenzschutzagentur,europäischen Grenzschutzagentur,ORG,0.7,0.0,de,2
+gege…,gege…,ORG,0.0,0.0,de,2
+Ukraine-News,Ukraine-News,ORG,0.0,0.0,de,2
+Pune,Pune,ORG,0.0,0.0,de,2
+englischen Grünen,englischen Grünen,ORG,0.0,0.0,de,2
+US-Diplomatie,US-Diplomatie,ORG,0.7,0.0,de,2
+Labour-Partei,Labour-Partei,ORG,0.0,0.0,de,2
+PA Images,PA Images,ORG,0.0,0.0,de,2
+KI-Unternehmen,KI-Unternehmen,ORG,-0.5,0.0,de,2
+Metro AG,Metro AG,ORG,0.0,0.5,de,2
+Bund,Bund,ORG,0.35,0.0,de,2
+äthiopische Armee,äthiopische Armee,ORG,0.0,0.0,de,2
+Israels Nationalmannschaft,Israels Nationalmannschaft,ORG,0.7,0.0,de,2
+Nationalen Akademie der Wissenschaften,Nationalen Akademie der Wissenschaften,ORG,0.0,0.0,de,2
+pakistanische Luftwaffe,pakistanische Luftwaffe,ORG,-1.0,0.0,de,2
+Nations League,Nations League,ORG,0.0,0.0,de,2
+Ukra…,Ukra…,ORG,0.0,0.0,de,2
+Russland Kiew,Russland Kiew,ORG,0.35,0.0,de,2
+Griechenlands Regierung,Griechenlands Regierung,ORG,0.0,0.0,de,2
+Akademie der Wissenschaften,Akademie der Wissenschaften,ORG,0.0,0.0,de,2
+UNO,UNO,ORG,0.0,0.0,de,2
+EU-Kredit für Ukraine,EU-Kredit für Ukraine,ORG,0.0,0.0,de,1
+SPD-Politiker,SPD-Politiker,ORG,0.0,0.0,de,1
+eig…,eig…,ORG,0.0,0.0,de,1
+Till Backhaus,Till Backhaus,ORG,0.0,0.0,de,1
+US-Medien,US-Medien,ORG,0.0,0.0,de,1
+Oppositi…,Oppositi…,ORG,0.0,0.0,de,1
+Telegram,Telegram,ORG,0.0,0.0,de,1
+Drohnenabwehr,Drohnenabwehr,ORG,0.0,0.0,de,1
+ChatGPT-Entwicklers,ChatGPT-Entwicklers,ORG,0.7,0.0,de,1
+RTL,RTL,ORG,0.0,0.0,de,1
+Ukrain…,Ukrain…,ORG,0.0,0.0,de,1
+Ministerium für digitale Transformation,Ministerium für digitale Transformation,ORG,0.0,0.0,de,1
+EU-Mitglieder,EU-Mitglieder,ORG,0.7,0.0,de,1
+Roten Kreuzes,Roten Kreuzes,ORG,0.0,0.0,de,1
+USA Russlands,USA Russlands,ORG,0.0,0.0,de,1
+nati…,nati…,ORG,0.0,0.0,de,1
+Europäischen Unio…,Europäischen Unio…,ORG,0.85,0.0,de,1
+UNO-Genera…,UNO-Genera…,ORG,0.0,0.0,de,1
+Die Grünen,Die Grünen,ORG,-0.85,0.0,de,1
+US-Führung,US-Führung,ORG,0.0,0.0,de,1
+Organisation erdölexportie…,Organisation erdölexportie…,ORG,0.0,0.0,de,1
 Klimakonferenz,Klimakonferenz,ORG,0.0,0.0,de,1
 Cleveres China,Cleveres China,ORG,0.0,0.0,de,1
-südkoreanische Börse,südkoreanische Börse,ORG,0.0,0.0,de,1
-US-Führung,US-Führung,ORG,0.0,0.0,de,1
-Putin-Partei,Putin-Partei,ORG,-0.5,0.0,de,1
 Kiew Russlands,Kiew Russlands,ORG,0.0,0.0,de,1
-Protesten,Protesten,ORG,0.0,0.0,de,1
-US-Einwanderungsbehörde ICE,US-Einwanderungsbehörde ICE,ORG,-1.0,0.0,de,1
-Deutschen Eishockey-Bund,Deutschen Eishockey-Bund,ORG,0.7,0.0,de,1
-ukrainische Polizei,ukrainische Polizei,ORG,0.0,0.0,de,1
-Kanz…,Kanz…,ORG,0.0,0.0,de,1
-Präs…,Präs…,ORG,0.0,0.0,de,1
-Nvidia-Chef,Nvidia-Chef,ORG,0.0,0.0,de,1
-Ukraine-Abkommens,Ukraine-Abkommens,ORG,-1.0,0.0,de,1
-US-Wahlausgang,US-Wahlausgang,ORG,0.35,0.0,de,1
-europäischen Geheimdienstchefs,europäischen Geheimdienstchefs,ORG,0.0,0.0,de,1
 Bildschirm…,Bildschirm…,ORG,0.0,0.0,de,1
-NA…,NA…,ORG,0.0,0.0,de,1
-LFC,LFC,ORG,0.43333333333333335,0.0,de,1
-IMAGO/ABACAPRESS,IMAGO/ABACAPRESS,ORG,0.7,0.0,de,1
-FC Liverpool,FC Liverpool,ORG,0.0,0.0,de,1
-Fenerbahçe Ista…,Fenerbahçe Ista…,ORG,0.0,0.0,de,1
-Atomprogramms,Atomprogramms,ORG,0.0,0.0,de,1
-Italien,Italien,ORG,0.0,0.0,de,1
-Sowjetzeiten,Sowjetzeiten,ORG,0.0,0.0,de,1
-Captital Pictures,Captital Pictures,ORG,0.0,0.0,de,1
-Böhmermann,Böhmermann,ORG,0.35,0.0,de,1
-Tesla,Tesla,ORG,0.7,0.0,de,1
-Midterms +++,Midterms +++,ORG,0.0,0.0,de,1
-Verfassung,Verfassung,ORG,0.0,0.0,de,1
-Washington Post,Washington Post,ORG,0.0,0.0,de,1
 Repräsentantenhaus +++ ,Repräsentantenhaus +++ ,ORG,0.0,0.0,de,1
-Europäischen Unio…,Europäischen Unio…,ORG,0.85,0.0,de,1
-Moskau verdi…,Moskau verdi…,ORG,0.0,0.0,de,1
-Moskau …,Moskau …,ORG,0.0,0.0,de,1
-Labour,Labour,ORG,0.0,0.0,de,1
-Deutschlands sportpolitisches Dilemma,Deutschlands sportpolitisches Dilemma,ORG,0.0,0.0,de,1
-AfD-Vertretern,AfD-Vertretern,ORG,0.0,0.0,de,1
-Natali…,Natali…,ORG,0.7,0.0,de,1
-Parlamentswahl +++,Parlamentswahl +++,ORG,-1.0,0.0,de,1
-FC Bayern München,FC Bayern München,ORG,1.0,0.0,de,1
-ultranationalistische Partei LDPR,ultranationalistische Partei LDPR,ORG,0.7,0.0,de,1
-Borussia Dortmund,Borussia Dortmund,ORG,1.0,0.0,de,1
-FSV Mainz 05 dur…,FSV Mainz 05 dur…,ORG,0.0,0.0,de,1
-+++ Russland,+++ Russland,ORG,-1.0,0.0,de,1
-me…,me…,ORG,0.0,0.0,de,1
-chancenloses Union,chancenloses Union,ORG,0.0,0.0,de,1
-OMR Podc…,OMR Podc…,ORG,0.0,0.0,de,1
-Zentrum europäischer Ukraine-Unterstützung,Zentrum europäischer Ukraine-Unterstützung,ORG,0.0,0.0,de,1
-Swiss Ice Hockey,Swiss Ice Hockey,ORG,0.0,0.0,de,1
-Freiburg,Freiburg,ORG,0.0,0.0,de,1
-ROPI,ROPI,ORG,0.0,0.0,de,1
-Security Sunday,Security Sunday,ORG,0.0,0.0,de,1
-AKW Saporischschja,AKW Saporischschja,ORG,0.0,0.0,de,1
-Internationale Atomenergiebehörde,Internationale Atomenergiebehörde,ORG,0.0,0.0,de,1
-russische Militär,russische Militär,ORG,0.0,0.0,de,1
-IAEA,IAEA,ORG,0.0,0.0,de,1
-Bayern,Bayern,ORG,-1.0,0.0,de,1
-Kreml-Partei,Kreml-Partei,ORG,0.0,0.0,de,1
-Außenministerium,Außenministerium,ORG,0.0,0.0,de,1
-Antikriegspartei Jabloko,Antikriegspartei Jabloko,ORG,0.0,0.0,de,1
-Notstrom,Notstrom,ORG,0.0,0.0,de,1
-DW,DW,ORG,0.0,0.0,de,1
-Senders,Senders,ORG,0.0,0.0,de,1
+Kyjiw,Kyjiw,ORG,0.0,0.0,de,1
+Midterms +++,Midterms +++,ORG,0.0,0.0,de,1
+Sowjetzeiten,Sowjetzeiten,ORG,0.0,0.0,de,1
+IMAGO/ABACAPRESS,IMAGO/ABACAPRESS,ORG,0.7,0.0,de,1
+Sicherheitsordnung,Sicherheitsordnung,ORG,0.0,0.0,de,1
+Top-Beamten Putins,Top-Beamten Putins,ORG,0.0,0.0,de,1
+nan Indien,nan Indien,ORG,0.0,0.0,de,1
+Eishockey-Team,Eishockey-Team,ORG,-1.0,0.0,de,1
+Weltverband IIHF,Weltverband IIHF,ORG,0.0,0.0,de,1
+EU-Institutionen,EU-Institutionen,ORG,0.0,0.0,de,1
+BfV,BfV,ORG,0.0,0.0,de,1
+iranischen Streitkräfte,iranischen Streitkräfte,ORG,0.0,0.0,de,1
+SchuleKiew,SchuleKiew,ORG,-0.85,0.0,de,1
+Vereinten Nationen bes…,Vereinten Nationen bes…,ORG,0.0,0.0,de,1
+Drohnen-Produktion +++,Drohnen-Produktion +++,ORG,0.0,0.0,de,1
+Ran…,Ran…,ORG,0.0,0.0,de,1
+EU-Kommiss…,EU-Kommiss…,ORG,0.0,0.0,de,1
+Deutschen Welle,Deutschen Welle,ORG,-0.7,0.0,de,1
+Brain Drain,Brain Drain,ORG,0.0,0.0,de,1
+Luftangriffe,Luftangriffe,ORG,0.0,0.0,de,1
+Booking.com,Booking.com,ORG,0.0,0.0,de,1
+Videotelefonie-Technologie Google Beam,Videotelefonie-Technologie Google Beam,ORG,0.0,0.0,de,1
+EM-Ticket,EM-Ticket,ORG,0.0,0.0,de,1
+Ei…,Ei…,ORG,0.0,0.0,de,1
+europäische Sanktionen,europäische Sanktionen,ORG,0.0,0.0,de,1
+Google Beam,Google Beam,ORG,0.0,0.0,de,1
+Russische Regierung,Russische Regierung,ORG,0.0,0.0,de,1
+Aldiana,Aldiana,ORG,0.0,0.0,de,1
+Universität,Universität,ORG,0.7,0.0,de,1
+ukrain…,ukrain…,ORG,0.0,0.0,de,1
+EU-Außenminister,EU-Außenminister,ORG,0.0,0.0,de,1
+KI-Chefs,KI-Chefs,ORG,0.0,0.0,de,1
+Nvidia-Chef,Nvidia-Chef,ORG,0.0,0.0,de,1
+Landtagswahl in Sachsen-Anhalt,Landtagswahl in Sachsen-Anhalt,ORG,0.0,0.0,de,1
+SeitePistorius,SeitePistorius,ORG,-1.0,0.0,de,1
+krit…,krit…,ORG,0.0,0.0,de,1
+HiSky,HiSky,ORG,0.0,0.0,de,1
+Eskalation,Eskalation,ORG,0.0,0.0,de,1
+Chinas Tempo,Chinas Tempo,ORG,0.0,0.0,de,1
+ntv.de,ntv.de,ORG,-0.7,0.0,de,1
+untersc…,untersc…,ORG,-0.7,0.0,de,1
+BYD,BYD,ORG,-0.7,0.0,de,1
+Football-Star,Football-Star,ORG,0.0,0.0,de,1
+beschlos…,beschlos…,ORG,0.0,0.0,de,1
+NFL-Star,NFL-Star,ORG,0.0,0.0,de,1
+Backstage Classical,Backstage Classical,ORG,0.0,0.0,de,1
+Cleveland Orchestra,Cleveland Orchestra,ORG,0.0,0.0,de,1
+Starshield-Drosselung ++ Industriestadt,Starshield-Drosselung ++ Industriestadt,ORG,0.0,0.0,de,1
+Hau…,Hau…,ORG,0.7,0.0,de,1
+Fernduell a…,Fernduell a…,ORG,0.7,0.0,de,1
+Berliner Philharmoniker,Berliner Philharmoniker,ORG,0.0,0.0,de,1
+veru…,veru…,ORG,1.0,0.0,de,1
+Kanz…,Kanz…,ORG,0.0,0.0,de,1
+Anti-Pest-Forschungsinstitut,Anti-Pest-Forschungsinstitut,ORG,0.0,0.0,de,1
 Billionen-schweren Chip-Herstellers,Billionen-schweren Chip-Herstellers,ORG,-0.15000000000000002,0.0,de,1
-Ministe…,Ministe…,ORG,0.0,0.0,de,1
-Verhand…,Verhand…,ORG,0.0,0.0,de,1
-Afrikas …,Afrikas …,ORG,1.0,0.0,de,1
-Moskaus,Moskaus,ORG,0.0,0.0,de,1
-Deutsche Eishockey-Bund,Deutsche Eishockey-Bund,ORG,0.0,0.0,de,1
-Putins Propaganda,Putins Propaganda,ORG,0.0,0.0,de,1
-Weltverband,Weltverband,ORG,0.7,0.0,de,1
-europäischen Sicherheitsordnung,europäischen Sicherheitsordnung,ORG,0.7,0.0,de,1
-Duma-Wahl,Duma-Wahl,ORG,-0.5,0.0,de,1
-Ze…,Ze…,ORG,0.0,0.0,de,1
-Putins Partei,Putins Partei,ORG,0.0,0.0,de,1
-US-Luftwaffe,US-Luftwaffe,ORG,0.0,0.0,de,1
-türkisch…,türkisch…,ORG,0.0,0.0,de,1
-Kommunistische Partei,Kommunistische Partei,ORG,0.7,0.0,de,1
-Real,Real,ORG,1.0,0.0,de,1
-voranzutr…,voranzutr…,ORG,-0.7,0.0,de,1
-Ukrainische Streitkräfte,Ukrainische Streitkräfte,ORG,0.0,0.0,de,1
-UNO-Generalversammlung,UNO-Generalversammlung,ORG,0.7,0.0,de,1
-belaru…,belaru…,ORG,0.0,0.0,de,1
-IMAGO/ZUMA…,IMAGO/ZUMA…,ORG,0.0,0.0,de,1
-kle…,kle…,ORG,0.0,0.0,de,1
-ukrainische Widerstandskraft,ukrainische Widerstandskraft,ORG,0.0,0.0,de,1
-Airbus,Airbus,ORG,0.0,0.0,de,1
-britischen Marine,britischen Marine,ORG,-0.7,0.0,de,1
-Stadt +++,Stadt +++,ORG,0.7,0.0,de,1
-Shell,Shell,ORG,1.0,0.0,de,1
-Donnersta…,Donnersta…,ORG,1.0,0.0,de,1
-OMV,OMV,ORG,1.0,0.0,de,1
-Dnipro +++,Dnipro +++,ORG,0.5,0.0,de,1
-APK,APK,ORG,0.0,0.0,de,1
-gewä…,gewä…,ORG,0.7,0.0,de,1
-Freihandels-Netzwerk,Freihandels-Netzwerk,ORG,0.0,0.0,de,1
-Goog…,Goog…,ORG,0.0,0.0,de,1
-Partei des ukr…,Partei des ukr…,ORG,0.0,0.0,de,1
-Trump +++,Trump +++,ORG,0.7,0.0,de,1
-polnische Polizei,polnische Polizei,ORG,-0.7,0.0,de,1
-Internationale Strafgerichtshof,Internationale Strafgerichtshof,ORG,0.0,0.0,de,1
-Meck-Pomm!,Meck-Pomm!,ORG,0.0,0.0,de,1
-US-Außenministerium,US-Außenministerium,ORG,1.0,0.0,de,1
-G-20-Staaten,G-20-Staaten,ORG,0.0,0.0,de,1
-East Side Stories,East Side Stories,ORG,0.0,0.0,de,1
-Burnhams Regierung,Burnhams Regierung,ORG,0.0,0.0,de,1
-Eralp +++ Bundesschülerkonferenz,Eralp +++ Bundesschülerkonferenz,ORG,0.0,0.0,de,1
-Stadtführer,Stadtführer,ORG,0.0,0.0,de,1
-Vereinte Nationen,Vereinte Nationen,ORG,-1.0,0.0,de,1
-Charkiw +++,Charkiw +++,ORG,0.0,0.0,de,1
-tei…,tei…,ORG,-1.0,0.0,de,1
-US-Parteien,US-Parteien,ORG,0.0,0.0,de,1
-E…,E…,ORG,0.0,0.0,de,1
-Peskow,Peskow,ORG,0.0,0.0,de,1
-Gaza-Stadt +++ Huthis,Gaza-Stadt +++ Huthis,ORG,-0.15000000000000002,0.0,de,1
-DRK,DRK,ORG,-0.7,0.0,de,1
-Deutschen Roten Kreuzes,Deutschen Roten Kreuzes,ORG,0.0,0.0,de,1
-Versorgu…,Versorgu…,ORG,0.0,0.0,de,1
-Moskau + Der Newsblog,Moskau + Der Newsblog,ORG,0.7,0.0,de,1
-Ort +++ Israel,Ort +++ Israel,ORG,-0.15000000000000002,0.0,de,1
-Ukraine + Waffenruhe,Ukraine + Waffenruhe,ORG,0.0,0.0,de,1
-Ukraine + Der Newsblog,Ukraine + Der Newsblog,ORG,-0.7,0.0,de,1
-Israel-Wahl für Deutschland,Israel-Wahl für Deutschland,ORG,0.0,0.0,de,1
-Rassem…,Rassem…,ORG,0.5,0.0,de,1
-Tempo,Tempo,ORG,1.0,0.0,de,1
-++ Netanjahu,++ Netanjahu,ORG,0.0,0.0,de,1
-KI-Alpamayo,KI-Alpamayo,ORG,1.0,0.0,de,1
-auszusch…,auszusch…,ORG,0.0,0.0,de,1
-Exklusiv!,Exklusiv!,ORG,0.0,0.0,de,1
-Kri…,Kri…,ORG,0.0,0.0,de,1
-Linke-Parteichefs,Linke-Parteichefs,ORG,0.7,0.0,de,1
-Deutsche Poker-Festspiele,Deutsche Poker-Festspiele,ORG,0.0,0.0,de,1
 Food4Education,Food4Education,ORG,0.0,0.0,de,1
-Niederlage,Niederlage,ORG,0.0,0.0,de,1
-Irans Luftwaffe,Irans Luftwaffe,ORG,0.0,0.0,de,1
-Gewichtheber-Weltverband,Gewichtheber-Weltverband,ORG,0.0,0.0,de,1
-Gewichtheber-Weltverband IWF,Gewichtheber-Weltverband IWF,ORG,0.0,0.0,de,1
-Smart Metern in Europa,Smart Metern in Europa,ORG,0.7,0.0,de,1
-EU-Durchschnitt,EU-Durchschnitt,ORG,0.0,0.0,de,1
-AfD-Anhänger,AfD-Anhänger,ORG,0.7,0.0,de,1
-ING,ING,ORG,0.7,0.0,de,1
-US-Milliardärs,US-Milliardärs,ORG,0.0,0.0,de,1
-Auslandsgeschäfts des russ…,Auslandsgeschäfts des russ…,ORG,0.0,0.0,de,1
-deutsche Polizei,deutsche Polizei,ORG,-1.0,0.0,de,1
-Stuttgart,Stuttgart,ORG,0.0,0.0,de,1
-Saporischschja mind…,Saporischschja mind…,ORG,0.0,0.0,de,1
-M…,M…,ORG,-0.35,0.0,de,1
-USA Russlands,USA Russlands,ORG,0.0,0.0,de,1
+BUND,BUND,ORG,0.0,0.0,de,1
 MidtermsDie,MidtermsDie,ORG,0.7,0.0,de,1
 Vertei…,Vertei…,ORG,0.0,0.0,de,1
 Social Media für Jugendliche:,Social Media für Jugendliche:,ORG,1.0,0.0,de,1
-Brüsseler Nervenkrieg,Brüsseler Nervenkrieg,ORG,0.0,0.0,de,1
-Interfax,Interfax,ORG,0.0,0.0,de,1
-polnische Armee,polnische Armee,ORG,0.0,0.0,de,1
+Bund für Umwelt und Naturschutz Deutschland,Bund für Umwelt und Naturschutz Deutschland,ORG,0.0,0.0,de,1
+empfa…,empfa…,ORG,0.0,0.0,de,1
+un…,un…,ORG,0.85,0.0,de,1
 WELT …,WELT …,ORG,0.0,0.0,de,1
 US-Demokraten,US-Demokraten,ORG,0.85,0.0,de,1
+israelischen Armee,israelischen Armee,ORG,0.0,0.0,de,1
+ge…,ge…,ORG,0.0,0.0,de,1
+Stuttgart,Stuttgart,ORG,0.0,0.0,de,1
+Hamas-Kämpfer,Hamas-Kämpfer,ORG,0.0,0.0,de,1
+Real,Real,ORG,1.0,0.0,de,1
+LFC,LFC,ORG,0.43333333333333335,0.0,de,1
+FC Liverpool,FC Liverpool,ORG,0.0,0.0,de,1
+Fenerbahçe Ista…,Fenerbahçe Ista…,ORG,0.0,0.0,de,1
+SPD …,SPD …,ORG,0.0,0.0,de,1
+mit Grünen,mit Grünen,ORG,0.0,0.0,de,1
+Viktoria…,Viktoria…,ORG,0.0,0.0,de,1
+Polizei,Polizei,ORG,0.0,0.0,de,1
+Tesla,Tesla,ORG,0.7,0.0,de,1
+M…,M…,ORG,-0.35,0.0,de,1
+Niederlage,Niederlage,ORG,0.0,0.0,de,1
+Moskau verdi…,Moskau verdi…,ORG,0.0,0.0,de,1
 Kreml froh…,Kreml froh…,ORG,0.0,0.0,de,1
-Russland …,Russland …,ORG,0.0,0.0,de,1
-Geisterst…,Geisterst…,ORG,0.0,0.0,de,1
-MEZ,MEZ,ORG,0.0,0.0,de,1
-Tusk,Tusk,ORG,0.0,0.0,de,1
-US-Firma,US-Firma,ORG,0.0,0.0,de,1
-FBI,FBI,ORG,0.7,0.0,de,1
-... +++,... +++,ORG,0.0,0.0,de,1
-Presse Sport,Presse Sport,ORG,0.0,0.0,de,1
-EM-Viertelfinale,EM-Viertelfinale,ORG,0.0,0.0,de,1
-abschütt…,abschütt…,ORG,-0.35,0.0,de,1
-Russischer FSB,Russischer FSB,ORG,0.0,0.0,de,1
-Polen,Polen,ORG,0.0,0.0,de,1
-Trumps UN-Rede,Trumps UN-Rede,ORG,0.85,0.0,de,1
-Kampfhand…,Kampfhand…,ORG,0.0,0.0,de,1
-Multinationale Ukraine-Truppe,Multinationale Ukraine-Truppe,ORG,0.0,0.0,de,1
-KI-Taskforce,KI-Taskforce,ORG,0.0,0.0,de,1
-Mos…,Mos…,ORG,0.0,0.0,de,1
-aku…,aku…,ORG,0.0,0.0,de,1
 NeuformierungenRussland,NeuformierungenRussland,ORG,0.7,0.0,de,1
 russische…,russische…,ORG,0.0,0.0,de,1
 Angriffen +++,Angriffen +++,ORG,0.7,0.0,de,1
 US-Sondergesandter,US-Sondergesandter,ORG,0.0,0.0,de,1
 Wit…,Wit…,ORG,0.0,0.0,de,1
+Kiews Zentrum,Kiews Zentrum,ORG,0.0,0.0,de,1
 fort +++,fort +++,ORG,-0.7,0.0,de,1
+Multinationale Ukraine-Truppe,Multinationale Ukraine-Truppe,ORG,0.0,0.0,de,1
+Russland …,Russland …,ORG,0.0,0.0,de,1
+Saporischschja mind…,Saporischschja mind…,ORG,0.0,0.0,de,1
+Irans Luftwaffe,Irans Luftwaffe,ORG,0.0,0.0,de,1
+"Russland-Geschäft
+","Russland-Geschäft
+",ORG,0.0,0.0,de,1
+Gewichtheber-Weltverband,Gewichtheber-Weltverband,ORG,0.0,0.0,de,1
+Gewichtheber-Weltverband IWF,Gewichtheber-Weltverband IWF,ORG,0.0,0.0,de,1
+Smart Metern in Europa,Smart Metern in Europa,ORG,0.7,0.0,de,1
+EU-Durchschnitt,EU-Durchschnitt,ORG,0.0,0.0,de,1
+Nationale Akademie der Wissenschaften,Nationale Akademie der Wissenschaften,ORG,0.0,0.0,de,1
+ING,ING,ORG,0.7,0.0,de,1
+Handelskonzerns Metro AG,Handelskonzerns Metro AG,ORG,0.0,0.0,de,1
+US-Milliardärs,US-Milliardärs,ORG,0.0,0.0,de,1
+Auslandsgeschäfts des russ…,Auslandsgeschäfts des russ…,ORG,0.0,0.0,de,1
+deutsche Polizei,deutsche Polizei,ORG,-1.0,0.0,de,1
+SVP,SVP,ORG,0.0,0.0,de,1
+Böhmermann,Böhmermann,ORG,0.35,0.0,de,1
+Verhand…,Verhand…,ORG,0.0,0.0,de,1
+Union und Grünen,Union und Grünen,ORG,0.0,0.0,de,1
+Russland ++++ Ukraine,Russland ++++ Ukraine,ORG,-0.07500000000000001,0.0,de,1
+Deutschen Wetterdienstes,Deutschen Wetterdienstes,ORG,0.0,0.0,de,1
+FC Bayern München,FC Bayern München,ORG,1.0,0.0,de,1
+Borussia Dortmund,Borussia Dortmund,ORG,1.0,0.0,de,1
+FSV Mainz 05 dur…,FSV Mainz 05 dur…,ORG,0.0,0.0,de,1
+UN-Doku,UN-Doku,ORG,0.0,0.0,de,1
+OMR Podc…,OMR Podc…,ORG,0.0,0.0,de,1
+Zentrum europäischer Ukraine-Unterstützung,Zentrum europäischer Ukraine-Unterstützung,ORG,0.0,0.0,de,1
+Swiss Ice Hockey,Swiss Ice Hockey,ORG,0.0,0.0,de,1
+New Yorker Polizei,New Yorker Polizei,ORG,0.0,0.0,de,1
+AKW Saporischschja,AKW Saporischschja,ORG,0.0,0.0,de,1
+Nir Oz,Nir Oz,ORG,0.0,0.0,de,1
+Internationale Atomenergiebehörde,Internationale Atomenergiebehörde,ORG,0.0,0.0,de,1
+IAEA,IAEA,ORG,0.0,0.0,de,1
+Notstrom,Notstrom,ORG,0.0,0.0,de,1
+Freiburg,Freiburg,ORG,0.0,0.0,de,1
+chancenloses Union,chancenloses Union,ORG,0.0,0.0,de,1
+Linke-Regierung,Linke-Regierung,ORG,0.0,0.0,de,1
+türkisch…,türkisch…,ORG,0.0,0.0,de,1
+US-Luftwaffe,US-Luftwaffe,ORG,0.0,0.0,de,1
+Iranische Regierung,Iranische Regierung,ORG,0.0,0.0,de,1
+europäischen Sicherheitsordnung,europäischen Sicherheitsordnung,ORG,0.7,0.0,de,1
+Bayern,Bayern,ORG,-1.0,0.0,de,1
+Putins Propaganda,Putins Propaganda,ORG,0.0,0.0,de,1
+US-Wahlausgang,US-Wahlausgang,ORG,0.35,0.0,de,1
+Deutschlands sportpolitisches Dilemma,Deutschlands sportpolitisches Dilemma,ORG,0.0,0.0,de,1
+Südkoreas Börse,Südkoreas Börse,ORG,0.7,0.0,de,1
+südkoreanische Börse,südkoreanische Börse,ORG,0.0,0.0,de,1
+Leitind…,Leitind…,ORG,0.0,0.0,de,1
+Protesten,Protesten,ORG,0.0,0.0,de,1
+Außenseiter-Chancen,Außenseiter-Chancen,ORG,0.0,0.0,de,1
+Deutschen Eishockey-Bund,Deutschen Eishockey-Bund,ORG,0.7,0.0,de,1
+ukrainische Polizei,ukrainische Polizei,ORG,0.0,0.0,de,1
+Präs…,Präs…,ORG,0.0,0.0,de,1
+Ukraine-Abkommens,Ukraine-Abkommens,ORG,-1.0,0.0,de,1
+Moskau …,Moskau …,ORG,0.0,0.0,de,1
+Labour,Labour,ORG,0.0,0.0,de,1
+BSW-Bundesspitze,BSW-Bundesspitze,ORG,0.0,0.0,de,1
+DW,DW,ORG,0.0,0.0,de,1
+Senders,Senders,ORG,0.0,0.0,de,1
+Ministe…,Ministe…,ORG,0.0,0.0,de,1
+Afrikas …,Afrikas …,ORG,1.0,0.0,de,1
+EU-Grenzschutzagentur,EU-Grenzschutzagentur,ORG,0.0,0.0,de,1
+Deutsche Eishockey-Bund,Deutsche Eishockey-Bund,ORG,0.0,0.0,de,1
+Weltverband,Weltverband,ORG,0.7,0.0,de,1
+Tag +++,Tag +++,ORG,0.0,0.0,de,1
+Ze…,Ze…,ORG,0.0,0.0,de,1
+Putin +++ Selenskyj,Putin +++ Selenskyj,ORG,0.0,0.0,de,1
+Security Sunday,Security Sunday,ORG,0.0,0.0,de,1
+IG Metall,IG Metall,ORG,0.0,0.0,de,1
+EU-Finanzplanung,EU-Finanzplanung,ORG,0.0,0.0,de,1
+FC Union,FC Union,ORG,0.7,0.0,de,1
+OSZE-Staaten,OSZE-Staaten,ORG,1.0,0.0,de,1
+Deutsche Volleyballer,Deutsche Volleyballer,ORG,0.0,0.0,de,1
+Washingtoner TV-Gesicht,Washingtoner TV-Gesicht,ORG,-0.7,0.0,de,1
+Hinrichtung +++,Hinrichtung +++,ORG,0.0,0.0,de,1
+Juristische Niederlage für US-Präsident,Juristische Niederlage für US-Präsident,ORG,0.0,0.0,de,1
+Russlands Schattenflotte,Russlands Schattenflotte,ORG,0.0,0.0,de,1
+Bundespolizei,Bundespolizei,ORG,0.0,0.0,de,1
+Bern,Bern,ORG,0.0,0.0,de,1
+Polen,Polen,ORG,0.0,0.0,de,1
+Trumps UN-Rede,Trumps UN-Rede,ORG,0.85,0.0,de,1
+erste pakistanische Netflix-Produktion,erste pakistanische Netflix-Produktion,ORG,0.0,0.0,de,1
+US-Gesandten,US-Gesandten,ORG,0.0,0.0,de,1
+Litauen,Litauen,ORG,0.0,0.0,de,1
+Präsiden…,Präsiden…,ORG,0.0,0.0,de,1
+Kapitäne +++ Estlands,Kapitäne +++ Estlands,ORG,-0.7,0.0,de,1
+europäischen Asylsystems,europäischen Asylsystems,ORG,0.0,0.0,de,1
+eur…,eur…,ORG,0.0,0.0,de,1
+AfD-Mann Ulrich Siegmund,AfD-Mann Ulrich Siegmund,ORG,1.0,0.0,de,1
+verhind…,verhind…,ORG,1.0,0.0,de,1
+Work-And-Stay-Agentur,Work-And-Stay-Agentur,ORG,0.0,0.0,de,1
+Work-and-Stay-Agentur,Work-and-Stay-Agentur,ORG,0.0,0.0,de,1
+BA,BA,ORG,1.0,0.0,de,1
+SPD-Kandidatin,SPD-Kandidatin,ORG,0.0,0.0,de,1
+EM-Viertelfinale,EM-Viertelfinale,ORG,0.0,0.0,de,1
+OSZE-Ministerrat,OSZE-Ministerrat,ORG,0.0,0.0,de,1
+Botsc…,Botsc…,ORG,-1.0,0.0,de,1
+DS Sofie,DS Sofie,ORG,0.0,0.0,de,1
+pakis…,pakis…,ORG,0.0,0.0,de,1
+UNO-Generalversammlung,UNO-Generalversammlung,ORG,0.7,0.0,de,1
+Trump +++,Trump +++,ORG,0.7,0.0,de,1
+linkspopulistischen Fünf-Sterne-Bewegung,linkspopulistischen Fünf-Sterne-Bewegung,ORG,0.0,0.0,de,1
+Giu…,Giu…,ORG,0.0,0.0,de,1
+Entw…,Entw…,ORG,0.0,0.0,de,1
+Internationale Strafgerichtshof,Internationale Strafgerichtshof,ORG,0.0,0.0,de,1
+Russland +++ Selenskyj,Russland +++ Selenskyj,ORG,0.675,0.0,de,1
+Regierung +++,Regierung +++,ORG,0.675,0.0,de,1
+Ostsee …,Ostsee …,ORG,0.0,0.0,de,1
+picture allianc…,picture allianc…,ORG,0.0,0.0,de,1
+Pr…,Pr…,ORG,0.0,0.0,de,1
+Anadolu,Anadolu,ORG,0.0,0.0,de,1
+Meck-Pomm!,Meck-Pomm!,ORG,0.0,0.0,de,1
+Bundeskabinett,Bundeskabinett,ORG,0.0,0.0,de,1
+Furor,Furor,ORG,0.0,0.0,de,1
+rassistis…,rassistis…,ORG,0.0,0.0,de,1
+Pakistans Armee,Pakistans Armee,ORG,0.0,0.0,de,1
+Christen,Christen,ORG,0.7,0.0,de,1
+NATO-G…,NATO-G…,ORG,0.0,0.0,de,1
+US-Verteidigungsministerium,US-Verteidigungsministerium,ORG,0.0,0.0,de,1
+... +++,... +++,ORG,0.0,0.0,de,1
 mi…,mi…,ORG,0.0,0.0,de,1
-Sicherheitsordnung,Sicherheitsordnung,ORG,0.0,0.0,de,1
-Drohnenabwehr,Drohnenabwehr,ORG,0.0,0.0,de,1
-Eishockey-Team,Eishockey-Team,ORG,-1.0,0.0,de,1
-Russland-Resolution,Russland-Resolution,ORG,-0.7,0.0,de,1
+la…,la…,ORG,0.0,0.0,de,1
+US-Truppenrotation,US-Truppenrotation,ORG,1.0,0.0,de,1
+AfD-Anhänger,AfD-Anhänger,ORG,0.7,0.0,de,1
+Ursache des Unglücks,Ursache des Unglücks,ORG,0.0,0.0,de,1
+TheKremlinMoscow-SvenSimon,TheKremlinMoscow-SvenSimon,ORG,0.0,0.0,de,1
+Ukraine mi,Ukraine mi,ORG,0.0,0.0,de,1
+Kremlpartei,Kremlpartei,ORG,0.0,0.0,de,1
+Danas,Danas,ORG,0.0,0.0,de,1
+Berlin…,Berlin…,ORG,0.7,0.0,de,1
+polnische Armee,polnische Armee,ORG,0.0,0.0,de,1
+"Nato
+","Nato
+",ORG,0.0,0.0,de,1
+Zentrum des Treffens,Zentrum des Treffens,ORG,0.0,0.0,de,1
+Rednerli…,Rednerli…,ORG,0.0,0.0,de,1
+US-Angriff,US-Angriff,ORG,0.0,0.0,de,1
+Kanzler…,Kanzler…,ORG,0.0,0.0,de,1
+Klitschko Sc…,Klitschko Sc…,ORG,0.0,0.0,de,1
+KI-Firmen,KI-Firmen,ORG,0.0,0.0,de,1
+FDP-Europapolitikerin,FDP-Europapolitikerin,ORG,0.0,0.0,de,1
+Kranke…,Kranke…,ORG,0.0,0.0,de,1
+FSB…,FSB…,ORG,0.0,0.0,de,1
+Russland se…,Russland se…,ORG,0.0,0.0,de,1
+Schattenflotte +++,Schattenflotte +++,ORG,0.0,0.0,de,1
+Schattenflotten-Tanker,Schattenflotten-Tanker,ORG,-1.0,0.0,de,1
+Eisenkot +++,Eisenkot +++,ORG,0.0,0.0,de,1
+Ukrainische Streitkräfte,Ukrainische Streitkräfte,ORG,0.0,0.0,de,1
+AfD-Abgeordneten,AfD-Abgeordneten,ORG,0.0,0.0,de,1
+vorüberge…,vorüberge…,ORG,0.0,0.0,de,1
+DW…,DW…,ORG,0.0,0.0,de,1
+ÖTV-Chef,ÖTV-Chef,ORG,1.0,0.0,de,1
+Demokraten +++ Bürgermeister,Demokraten +++ Bürgermeister,ORG,0.2333333333333333,0.0,de,1
+ne…,ne…,ORG,0.0,0.0,de,1
+katholische Kirche in Deutschland,katholische Kirche in Deutschland,ORG,0.0,0.0,de,1
+Großes für Europa,Großes für Europa,ORG,0.0,0.0,de,1
+ver…,ver…,ORG,0.0,0.0,de,1
+Deutschen…,Deutschen…,ORG,1.0,0.0,de,1
+IOC-Mitglied,IOC-Mitglied,ORG,1.0,0.0,de,1
+SvenSimon-Press Service Of The P,SvenSimon-Press Service Of The P,ORG,0.0,0.0,de,1
+Mine getöt…,Mine getöt…,ORG,0.0,0.0,de,1
+EM-Auslosung,EM-Auslosung,ORG,0.0,0.0,de,1
+TV,TV,ORG,0.0,0.0,de,1
+Brüsseler Nervenkrieg,Brüsseler Nervenkrieg,ORG,0.0,0.0,de,1
+Österreichische Tennisverband,Österreichische Tennisverband,ORG,1.0,0.0,de,1
+Ahoi Piraten!,Ahoi Piraten!,ORG,0.7,0.0,de,1
+Interfax,Interfax,ORG,0.0,0.0,de,1
+US-Verbündeter,US-Verbündeter,ORG,0.7,0.0,de,1
+Peking,Peking,ORG,0.0,0.0,de,1
+Hisbollah,Hisbollah,ORG,-1.0,0.0,de,1
+Partei v…,Partei v…,ORG,0.0,0.0,de,1
+Saporischschja +++,Saporischschja +++,ORG,0.0,0.0,de,1
+Schiffsangriffe,Schiffsangriffe,ORG,0.0,0.0,de,1
+dp…,dp…,ORG,0.0,0.0,de,1
+Europäische Rat,Europäische Rat,ORG,0.0,0.0,de,1
+Karibiksta…,Karibiksta…,ORG,-1.0,0.0,de,1
+Gesetzesä…,Gesetzesä…,ORG,0.0,0.0,de,1
+Re…,Re…,ORG,0.0,0.0,de,1
+Mama!,Mama!,ORG,0.0,0.0,de,1
+dänische Polizei,dänische Polizei,ORG,0.0,0.0,de,1
+Finnischer Grenzschutz,Finnischer Grenzschutz,ORG,0.0,0.0,de,1
+UN-Woche,UN-Woche,ORG,0.0,0.0,de,1
+Vorfal…,Vorfal…,ORG,0.0,0.0,de,1
+nan Finnland,nan Finnland,ORG,0.0,0.0,de,1
+finnischen Streitkräfte,finnischen Streitkräfte,ORG,0.0,0.0,de,1
+Mexikos Militär,Mexikos Militär,ORG,0.0,0.0,de,1
+WELT-Korrespondent Christoph Wanner,WELT-Korrespondent Christoph Wanner,ORG,0.0,0.0,de,1
+En…,En…,ORG,0.85,0.0,de,1
+dä…,dä…,ORG,0.0,0.0,de,1
+wi…,wi…,ORG,0.0,0.0,de,1
+TV-Kritik,TV-Kritik,ORG,0.0,0.0,de,1
+deutsche Football-Star,deutsche Football-Star,ORG,0.0,0.0,de,1
+Amon-Ra St. Brown,Amon-Ra St. Brown,ORG,0.0,0.0,de,1
+Tampa Bay Buccaneers,Tampa Bay Buccaneers,ORG,0.0,0.0,de,1
+Putins Terror,Putins Terror,ORG,0.0,0.0,de,1
+Libyen +++ Zehn Todesopfer nach russischem Angriff bei Kiew +++,Libyen +++ Zehn Todesopfer nach russischem Angriff bei Kiew +++,ORG,-1.0,0.0,de,1
+Russlands Gesellschaft,Russlands Gesellschaft,ORG,1.0,0.0,de,1
+Deutsche Sacharow Gesellschaft,Deutsche Sacharow Gesellschaft,ORG,0.0,0.0,de,1
+Russlands Gesellschaft und Kultur,Russlands Gesellschaft und Kultur,ORG,0.0,0.0,de,1
+ru…,ru…,ORG,0.0,0.0,de,1
+Vereinte Nationen,Vereinte Nationen,ORG,-1.0,0.0,de,1
+Kaliningrad!,Kaliningrad!,ORG,0.0,0.0,de,1
+Fest…,Fest…,ORG,0.0,0.0,de,1
+ris…,ris…,ORG,0.0,0.0,de,1
+Reko…,Reko…,ORG,0.0,0.0,de,1
+erns…,erns…,ORG,0.0,0.0,de,1
+ATP Finals,ATP Finals,ORG,0.0,0.0,de,1
++++  ,+++  ,ORG,0.7,0.0,de,1
+Grönland +++,Grönland +++,ORG,0.0,0.0,de,1
+Kommunisten,Kommunisten,ORG,0.7,0.0,de,1
+SPD-nahen Falken,SPD-nahen Falken,ORG,0.0,0.0,de,1
+Militär Putins,Militär Putins,ORG,0.0,0.0,de,1
+Bauwerke,Bauwerke,ORG,0.0,0.0,de,1
+Attacken,Attacken,ORG,0.0,0.0,de,1
+Putins be…,Putins be…,ORG,0.0,0.0,de,1
+Mos…,Mos…,ORG,0.0,0.0,de,1
+Kuba,Kuba,ORG,0.7,0.0,de,1
+US-Ukrainer,US-Ukrainer,ORG,0.0,0.0,de,1
+Demokratischen Partei,Demokratischen Partei,ORG,0.7,0.0,de,1
+US-Repräsentantenhaus,US-Repräsentantenhaus,ORG,0.7,0.0,de,1
+Selenskyjs,Selenskyjs,ORG,0.0,0.0,de,1
+Briefes,Briefes,ORG,0.0,0.0,de,1
+Russlands +++ Kopenhagen,Russlands +++ Kopenhagen,ORG,0.0,0.0,de,1
+Gen-Z-Mafia Deutschlands,Gen-Z-Mafia Deutschlands,ORG,0.0,0.0,de,1
+Türkische Gen-Z-Banden,Türkische Gen-Z-Banden,ORG,-0.7,0.0,de,1
+EU-Koordinierungssitzung,EU-Koordinierungssitzung,ORG,-1.0,0.0,de,1
+Kanada,Kanada,ORG,1.0,0.0,de,1
+WELT-Interview,WELT-Interview,ORG,0.0,0.0,de,1
+Bedro…,Bedro…,ORG,0.0,0.0,de,1
+Berlin Moskau,Berlin Moskau,ORG,0.0,0.0,de,1
+Tag Sankt Nimmerlein,Tag Sankt Nimmerlein,ORG,0.0,0.0,de,1
+Lady Liberty,Lady Liberty,ORG,0.0,0.0,de,1
+Europäischen Gerichtsho…,Europäischen Gerichtsho…,ORG,-0.15000000000000002,0.0,de,1
 ABC,ABC,ORG,0.0,0.0,de,1
 Aufsichtsbehörde FCC,Aufsichtsbehörde FCC,ORG,0.85,0.0,de,1
 Áb…,Áb…,ORG,1.0,0.0,de,1
 EU-Budgetdeal,EU-Budgetdeal,ORG,0.0,0.0,de,1
 Aufruhr,Aufruhr,ORG,0.0,0.0,de,1
 MD Meets,MD Meets,ORG,0.0,0.0,de,1
-Merz,Merz,ORG,-0.7,0.0,de,1
+Ort +++ Israel,Ort +++ Israel,ORG,-0.15000000000000002,0.0,de,1
 Pflicht +++ Wadephul,Pflicht +++ Wadephul,ORG,0.0,0.0,de,1
+kle…,kle…,ORG,0.0,0.0,de,1
 Internationale Strafgerichtshof am Ende,Internationale Strafgerichtshof am Ende,ORG,0.0,0.0,de,1
+picturedesk.co…,picturedesk.co…,ORG,0.0,0.0,de,1
 Internationalen Strafgerichtshofs,Internationalen Strafgerichtshofs,ORG,0.0,0.0,de,1
 ItalienSelenskyj,ItalienSelenskyj,ORG,0.0,0.0,de,1
-Einspruch,Einspruch,ORG,0.0,0.0,de,1
-Ostsee …,Ostsee …,ORG,0.0,0.0,de,1
+Institut für Organische Chemie der Be…,Institut für Organische Chemie der Be…,ORG,0.0,0.0,de,1
+Russland-Resolution,Russland-Resolution,ORG,-0.7,0.0,de,1
+Stadt +++,Stadt +++,ORG,0.7,0.0,de,1
 ZDF-Politbarometer,ZDF-Politbarometer,ORG,0.0,0.0,de,1
 Bern …,Bern …,ORG,-0.7,0.0,de,1
 "ZDF-""Politbarometer","ZDF-""Politbarometer",ORG,0.0,0.0,de,1
 ZDF-Erhebung,ZDF-Erhebung,ORG,0.09999999999999998,0.0,de,1
 Sozialistische Partei,Sozialistische Partei,ORG,0.0,0.0,de,1
-Re…,Re…,ORG,0.0,0.0,de,1
-Gesetzesä…,Gesetzesä…,ORG,0.0,0.0,de,1
-Karibiksta…,Karibiksta…,ORG,-1.0,0.0,de,1
-Entw…,Entw…,ORG,0.0,0.0,de,1
-Institut in se,Institut in se,ORG,0.0,0.0,de,1
-Russland +++ Selenskyj,Russland +++ Selenskyj,ORG,0.675,0.0,de,1
-Europäischen Gerichtsho…,Europäischen Gerichtsho…,ORG,-0.15000000000000002,0.0,de,1
 Europäischen Gerichtshof,Europäischen Gerichtshof,ORG,-0.15000000000000002,0.0,de,1
-picturedesk.co…,picturedesk.co…,ORG,0.0,0.0,de,1
 Weingartner-Foto,Weingartner-Foto,ORG,0.0,0.0,de,1
+US Regierung Russl…,US Regierung Russl…,ORG,0.0,0.0,de,1
+Küs…,Küs…,ORG,0.0,0.0,de,1
+Selenskyj Frieden,Selenskyj Frieden,ORG,0.0,0.0,de,1
 Ukraine +++,Ukraine +++,ORG,0.0,0.0,de,1
-Sanktionspaket…,Sanktionspaket…,ORG,0.0,0.0,de,1
-HSV los,HSV los,ORG,0.0,0.0,de,1
+E…,E…,ORG,0.0,0.0,de,1
 WELT-Redakteur,WELT-Redakteur,ORG,0.0,0.0,de,1
-Nationalspieler,Nationalspieler,ORG,0.0,0.0,de,1
-Russland-Sanktionen +++,Russland-Sanktionen +++,ORG,-0.7,0.0,de,1
+Peskow,Peskow,ORG,0.0,0.0,de,1
 Moskau s…,Moskau s…,ORG,0.0,0.0,de,1
 Italien Kiew,Italien Kiew,ORG,0.0,0.0,de,1
+Guardian,Guardian,ORG,0.0,0.0,de,1
 Hauptstadtpresse Kanzler Merz,Hauptstadtpresse Kanzler Merz,ORG,0.7,0.0,de,1
 NATO-Loyalität,NATO-Loyalität,ORG,0.0,0.0,de,1
-Küs…,Küs…,ORG,0.0,0.0,de,1
 Britische Luftwaffe,Britische Luftwaffe,ORG,0.7,0.0,de,1
+Russland-SanktionenUS-Konsortium,Russland-SanktionenUS-Konsortium,ORG,0.0,0.0,de,1
 Drohnen +++,Drohnen +++,ORG,0.7,0.0,de,1
 US-Präside…,US-Präside…,ORG,0.0,0.0,de,1
 NATO-Generalsekretär,NATO-Generalsekretär,ORG,0.0,0.0,de,1
@@ -582,347 +756,160 @@ GPS-Navigation,GPS-Navigation,ORG,0.0,0.0,de,1
 Manchester,Manchester,ORG,0.0,0.0,de,1
 Lond…,Lond…,ORG,0.0,0.0,de,1
 HUR Waffenlieferungen,HUR Waffenlieferungen,ORG,0.0,0.0,de,1
-Verfassungsschutz,Verfassungsschutz,ORG,0.0,0.0,de,1
-Russland-SanktionenUS-Konsortium,Russland-SanktionenUS-Konsortium,ORG,0.0,0.0,de,1
-Regierung +++,Regierung +++,ORG,0.675,0.0,de,1
-Anadolu,Anadolu,ORG,0.0,0.0,de,1
-US Regierung Russl…,US Regierung Russl…,ORG,0.0,0.0,de,1
-ver…,ver…,ORG,0.0,0.0,de,1
-BA,BA,ORG,1.0,0.0,de,1
-SPD-Kandidatin,SPD-Kandidatin,ORG,0.0,0.0,de,1
-US-Soldaten,US-Soldaten,ORG,0.0,0.0,de,1
-si…,si…,ORG,0.0,0.0,de,1
-FC Union,FC Union,ORG,0.7,0.0,de,1
-la…,la…,ORG,0.0,0.0,de,1
-Industri…,Industri…,ORG,0.0,0.0,de,1
-CBS News,CBS News,ORG,-0.7,0.0,de,1
-ne…,ne…,ORG,0.0,0.0,de,1
-katholische Kirche in Deutschland,katholische Kirche in Deutschland,ORG,0.0,0.0,de,1
-Großes für Europa,Großes für Europa,ORG,0.0,0.0,de,1
-Deutschen…,Deutschen…,ORG,1.0,0.0,de,1
-Bundeskabinett,Bundeskabinett,ORG,0.0,0.0,de,1
-Organisation Memorial,Organisation Memorial,ORG,0.0,0.0,de,1
-SIPA,SIPA,ORG,0.7,0.0,de,1
-IOC-Mitglied,IOC-Mitglied,ORG,1.0,0.0,de,1
-US-Verteidigungsminister,US-Verteidigungsminister,ORG,1.0,0.0,de,1
-Demokraten +++ Bürgermeister,Demokraten +++ Bürgermeister,ORG,0.2333333333333333,0.0,de,1
-EM-Gruppensieg,EM-Gruppensieg,ORG,-0.7,0.0,de,1
-Ahoi Piraten!,Ahoi Piraten!,ORG,0.7,0.0,de,1
-US-Verbündeter,US-Verbündeter,ORG,0.7,0.0,de,1
-Peking,Peking,ORG,0.0,0.0,de,1
-Hisbollah,Hisbollah,ORG,-1.0,0.0,de,1
-DW…,DW…,ORG,0.0,0.0,de,1
-Work-and-Stay-Agentur,Work-and-Stay-Agentur,ORG,0.0,0.0,de,1
-Work-And-Stay-Agentur,Work-And-Stay-Agentur,ORG,0.0,0.0,de,1
-verhind…,verhind…,ORG,1.0,0.0,de,1
-AfD-Mann Ulrich Siegmund,AfD-Mann Ulrich Siegmund,ORG,1.0,0.0,de,1
-Furor,Furor,ORG,0.0,0.0,de,1
-rassistis…,rassistis…,ORG,0.0,0.0,de,1
-NATO-G…,NATO-G…,ORG,0.0,0.0,de,1
-US-Verteidigungsministerium,US-Verteidigungsministerium,ORG,0.0,0.0,de,1
-F.…,F.…,ORG,0.0,0.0,de,1
-Pr…,Pr…,ORG,0.0,0.0,de,1
-Botsc…,Botsc…,ORG,-1.0,0.0,de,1
-OSZE-Ministerrat,OSZE-Ministerrat,ORG,0.0,0.0,de,1
-OSZE,OSZE,ORG,0.0,0.0,de,1
-OSZE-Staaten,OSZE-Staaten,ORG,1.0,0.0,de,1
-Mitar…,Mitar…,ORG,0.0,0.0,de,1
-Washingtoner TV-Gesicht,Washingtoner TV-Gesicht,ORG,-0.7,0.0,de,1
-Hinrichtung +++,Hinrichtung +++,ORG,0.0,0.0,de,1
-Juristische Niederlage für US-Präsident,Juristische Niederlage für US-Präsident,ORG,0.0,0.0,de,1
-Russlands Schattenflotte,Russlands Schattenflotte,ORG,0.0,0.0,de,1
-Bundespolizei,Bundespolizei,ORG,0.0,0.0,de,1
-Nato-Staaten,Nato-Staaten,ORG,-1.0,0.0,de,1
-Russland +++ Ukraine,Russland +++ Ukraine,ORG,1.0,0.0,de,1
-Präsiden…,Präsiden…,ORG,0.0,0.0,de,1
-Kapitäne +++ Estlands,Kapitäne +++ Estlands,ORG,-0.7,0.0,de,1
-photothek.de,photothek.de,ORG,0.0,0.0,de,1
-europäischen Asylsystems,europäischen Asylsystems,ORG,0.0,0.0,de,1
-eur…,eur…,ORG,0.0,0.0,de,1
-Selenskyj Frieden,Selenskyj Frieden,ORG,0.0,0.0,de,1
-Tag Sankt Nimmerlein,Tag Sankt Nimmerlein,ORG,0.0,0.0,de,1
-Weltverband IIHF,Weltverband IIHF,ORG,0.0,0.0,de,1
-EU-Außenminister,EU-Außenminister,ORG,0.0,0.0,de,1
-ARD,ARD,ORG,0.0,0.0,de,1
-Seeblockade +++,Seeblockade +++,ORG,0.0,0.0,de,1
-Saudi-Arabien +++ Teheran,Saudi-Arabien +++ Teheran,ORG,0.0,0.0,de,1
-EU-Kommiss…,EU-Kommiss…,ORG,0.0,0.0,de,1
-Deutschen Welle,Deutschen Welle,ORG,-0.7,0.0,de,1
-Brain Drain,Brain Drain,ORG,0.0,0.0,de,1
-Booking.com,Booking.com,ORG,0.0,0.0,de,1
-USA +++ Türkei,USA +++ Türkei,ORG,0.0,0.0,de,1
-europäische Sanktionen,europäische Sanktionen,ORG,0.0,0.0,de,1
-Aldiana,Aldiana,ORG,0.0,0.0,de,1
-Luftverteidi…,Luftverteidi…,ORG,0.0,0.0,de,1
-Telegram,Telegram,ORG,0.0,0.0,de,1
-beschlos…,beschlos…,ORG,0.0,0.0,de,1
-krit…,krit…,ORG,0.0,0.0,de,1
-ukrain…,ukrain…,ORG,0.0,0.0,de,1
-Russische Regierung,Russische Regierung,ORG,0.0,0.0,de,1
-Ei…,Ei…,ORG,0.0,0.0,de,1
-SchuleKiew,SchuleKiew,ORG,-0.85,0.0,de,1
-Luftangriffe,Luftangriffe,ORG,0.0,0.0,de,1
-Drohnenangriffe +++ Ukraine,Drohnenangriffe +++ Ukraine,ORG,0.0,0.0,de,1
-Großraum Moskau,Großraum Moskau,ORG,0.0,0.0,de,1
-veru…,veru…,ORG,1.0,0.0,de,1
-Berliner Philharmoniker,Berliner Philharmoniker,ORG,0.0,0.0,de,1
-Cleveland Orchestra,Cleveland Orchestra,ORG,0.0,0.0,de,1
-Lyman,Lyman,ORG,0.0,0.0,de,1
-AfD-Regierung,AfD-Regierung,ORG,0.0,0.0,de,1
-Hau…,Hau…,ORG,0.7,0.0,de,1
-Starshield-Drosselung ++ Industriestadt,Starshield-Drosselung ++ Industriestadt,ORG,0.0,0.0,de,1
-nati…,nati…,ORG,0.0,0.0,de,1
-Roten Kreuzes,Roten Kreuzes,ORG,0.0,0.0,de,1
-Oppositi…,Oppositi…,ORG,0.0,0.0,de,1
-eig…,eig…,ORG,0.0,0.0,de,1
-SPD-Politiker,SPD-Politiker,ORG,0.0,0.0,de,1
-Till Backhaus,Till Backhaus,ORG,0.0,0.0,de,1
-Berliner Grünen,Berliner Grünen,ORG,0.0,0.0,de,1
-RTL,RTL,ORG,0.0,0.0,de,1
-Ukrain…,Ukrain…,ORG,0.0,0.0,de,1
-EU-Mitglieder,EU-Mitglieder,ORG,0.7,0.0,de,1
-EU-Institutionen,EU-Institutionen,ORG,0.0,0.0,de,1
-EM-Ticket,EM-Ticket,ORG,0.0,0.0,de,1
-Antikriegspa…,Antikriegspa…,ORG,1.0,0.0,de,1
-d…,d…,ORG,0.0,0.0,de,1
-HiSky,HiSky,ORG,0.0,0.0,de,1
-US-Truppen,US-Truppen,ORG,0.0,0.0,de,1
-Chinas Tempo,Chinas Tempo,ORG,0.0,0.0,de,1
-ntv.de,ntv.de,ORG,-0.7,0.0,de,1
-untersc…,untersc…,ORG,-0.7,0.0,de,1
-BYD,BYD,ORG,-0.7,0.0,de,1
-Football-Star,Football-Star,ORG,0.0,0.0,de,1
-NFL-Star,NFL-Star,ORG,0.0,0.0,de,1
-Detroit Lions,Detroit Lions,ORG,0.0,0.0,de,1
-Backstage Classical,Backstage Classical,ORG,0.0,0.0,de,1
-Top-Beamten Putins,Top-Beamten Putins,ORG,0.0,0.0,de,1
-Berlin Moskau,Berlin Moskau,ORG,0.0,0.0,de,1
-wi…,wi…,ORG,0.0,0.0,de,1
-ris…,ris…,ORG,0.0,0.0,de,1
-Fest…,Fest…,ORG,0.0,0.0,de,1
-dänische Polizei,dänische Polizei,ORG,0.0,0.0,de,1
-Finnischer Grenzschutz,Finnischer Grenzschutz,ORG,0.0,0.0,de,1
-F-35-Kampfjet,F-35-Kampfjet,ORG,0.0,0.0,de,1
-Vorfal…,Vorfal…,ORG,0.0,0.0,de,1
-nan Finnland,nan Finnland,ORG,0.0,0.0,de,1
-finnischen Streitkräfte,finnischen Streitkräfte,ORG,0.0,0.0,de,1
-WELT-Korrespondent Christoph Wanner,WELT-Korrespondent Christoph Wanner,ORG,0.0,0.0,de,1
-En…,En…,ORG,0.85,0.0,de,1
-dä…,dä…,ORG,0.0,0.0,de,1
-TV-Kritik,TV-Kritik,ORG,0.0,0.0,de,1
-Organisation erdölexportie…,Organisation erdölexportie…,ORG,0.0,0.0,de,1
-F-35-Technologie,F-35-Technologie,ORG,0.0,0.0,de,1
-Putins Terror,Putins Terror,ORG,0.0,0.0,de,1
-Libyen +++ Zehn Todesopfer nach russischem Angriff bei Kiew +++,Libyen +++ Zehn Todesopfer nach russischem Angriff bei Kiew +++,ORG,-1.0,0.0,de,1
-Russlands Gesellschaft und Kultur,Russlands Gesellschaft und Kultur,ORG,0.0,0.0,de,1
-Abgeordneten …,Abgeordneten …,ORG,0.0,0.0,de,1
-Russlands Gesellschaft,Russlands Gesellschaft,ORG,1.0,0.0,de,1
-Deutsche Sacharow Gesellschaft,Deutsche Sacharow Gesellschaft,ORG,0.0,0.0,de,1
-ru…,ru…,ORG,0.0,0.0,de,1
-Europ…,Europ…,ORG,0.0,0.0,de,1
-Kaliningrad!,Kaliningrad!,ORG,0.0,0.0,de,1
-Bedro…,Bedro…,ORG,0.0,0.0,de,1
-US-Ukrainer,US-Ukrainer,ORG,0.0,0.0,de,1
-WELT-Interview,WELT-Interview,ORG,0.0,0.0,de,1
-Kanada,Kanada,ORG,1.0,0.0,de,1
-EU-Koordinierungssitzung,EU-Koordinierungssitzung,ORG,-1.0,0.0,de,1
-Die Grünen,Die Grünen,ORG,-0.85,0.0,de,1
-We…,We…,ORG,0.0,0.0,de,1
-Union und Grünen,Union und Grünen,ORG,0.0,0.0,de,1
-EU-Finanzplanung,EU-Finanzplanung,ORG,0.0,0.0,de,1
-+++  ,+++  ,ORG,0.7,0.0,de,1
-Grönland +++,Grönland +++,ORG,0.0,0.0,de,1
-Kommunisten,Kommunisten,ORG,0.7,0.0,de,1
-AA,AA,ORG,0.0,0.0,de,1
-SPD-nahen Falken,SPD-nahen Falken,ORG,0.0,0.0,de,1
-Militär Putins,Militär Putins,ORG,0.0,0.0,de,1
-Bauwerke,Bauwerke,ORG,0.0,0.0,de,1
-Attacken,Attacken,ORG,0.0,0.0,de,1
-Putins be…,Putins be…,ORG,0.0,0.0,de,1
-IG Metall,IG Metall,ORG,0.0,0.0,de,1
-erns…,erns…,ORG,0.0,0.0,de,1
-Kuba,Kuba,ORG,0.7,0.0,de,1
-Demokratischen Partei,Demokratischen Partei,ORG,0.7,0.0,de,1
-US-Repräsentantenhaus,US-Repräsentantenhaus,ORG,0.7,0.0,de,1
-Selenskyjs,Selenskyjs,ORG,0.0,0.0,de,1
-Briefes,Briefes,ORG,0.0,0.0,de,1
-Russlands +++ Kopenhagen,Russlands +++ Kopenhagen,ORG,0.0,0.0,de,1
-Gen-Z-Mafia Deutschlands,Gen-Z-Mafia Deutschlands,ORG,0.0,0.0,de,1
-Türkische Gen-Z-Banden,Türkische Gen-Z-Banden,ORG,-0.7,0.0,de,1
-Özdemir in Not,Özdemir in Not,ORG,0.0,0.0,de,1
-Airbus…,Airbus…,ORG,0.0,0.0,de,1
-LInke,LInke,ORG,0.0,0.0,de,1
-schweizeris…,schweizeris…,ORG,0.0,0.0,de,1
-Europa-Universität Viadrina,Europa-Universität Viadrina,ORG,0.0,0.0,de,1
-Estlands Regierung,Estlands Regierung,ORG,0.0,0.0,de,1
-argentinischen Nationaltrikot,argentinischen Nationaltrikot,ORG,0.0,0.0,de,1
-argenti…,argenti…,ORG,0.0,0.0,de,1
-Institut zur Bekämpfung von Pestkrankheiten,Institut zur Bekämpfung von Pestkrankheiten,ORG,0.0,0.0,de,1
-USA…,USA…,ORG,0.0,0.0,de,1
-07.10.2026 08:51,07.10.2026 08:51,ORG,0.0,0.0,de,1
-Tr…,Tr…,ORG,0.0,0.0,de,1
-Polizei Tränengas,Polizei Tränengas,ORG,0.0,0.0,de,1
-Lehrerman…,Lehrerman…,ORG,0.0,0.0,de,1
-Weltge…,Weltge…,ORG,0.0,0.0,de,1
-Deutsche Staatsschulden,Deutsche Staatsschulden,ORG,0.0,0.0,de,1
-Tech-Konzern…,Tech-Konzern…,ORG,0.0,0.0,de,1
-Jüdischen Weltkongresses,Jüdischen Weltkongresses,ORG,0.0,0.0,de,1
-Kremlchef kei,Kremlchef kei,ORG,0.0,0.0,de,1
-Einzelhandelskette Globus,Einzelhandelskette Globus,ORG,0.0,0.0,de,1
-Nord-Stream-Anschlag,Nord-Stream-Anschlag,ORG,0.0,0.0,de,1
-DWD…,DWD…,ORG,0.0,0.0,de,1
-Stopp deutscher Ukrainehilfe,Stopp deutscher Ukrainehilfe,ORG,0.0,0.0,de,1
-Sachsen-Anhalts AfD,Sachsen-Anhalts AfD,ORG,0.0,0.0,de,1
-fo…,fo…,ORG,0.0,0.0,de,1
-Alten…,Alten…,ORG,0.0,0.0,de,1
-Pest,Pest,ORG,0.0,0.0,de,1
-Antisemit…,Antisemit…,ORG,0.0,0.0,de,1
-Vereinten Nationen für Palästina,Vereinten Nationen für Palästina,ORG,0.0,0.0,de,1
-Bund Redebedarf,Bund Redebedarf,ORG,0.0,0.0,de,1
-Wikipedia,Wikipedia,ORG,-1.0,0.0,de,1
-Akademie,Akademie,ORG,0.0,0.0,de,1
+Gaza-Stadt +++ Huthis,Gaza-Stadt +++ Huthis,ORG,-0.15000000000000002,0.0,de,1
+aku…,aku…,ORG,0.0,0.0,de,1
+Eralp +++ Bundesschülerkonferenz,Eralp +++ Bundesschülerkonferenz,ORG,0.0,0.0,de,1
+KI-Taskforce,KI-Taskforce,ORG,0.0,0.0,de,1
+SV…,SV…,ORG,0.0,0.0,de,1
+Propalästina-Demo,Propalästina-Demo,ORG,0.0,0.0,de,1
+AKWs,AKWs,ORG,0.0,0.0,de,1
+Wasserwerke,Wasserwerke,ORG,0.0,0.0,de,1
+bayerischen Grünen,bayerischen Grünen,ORG,0.0,0.0,de,1
+Dandy-Hooligan-Chaos,Dandy-Hooligan-Chaos,ORG,0.0,0.0,de,1
+Babyshambles,Babyshambles,ORG,0.0,0.0,de,1
+Babyhsambles,Babyhsambles,ORG,0.0,0.0,de,1
+EU-Digitalisierungsranking des,EU-Digitalisierungsranking des,ORG,0.0,0.0,de,1
+Internationalen Gitarrenwettbewerb und Festival Berlin,Internationalen Gitarrenwettbewerb und Festival Berlin,ORG,0.0,0.0,de,1
+Weltgesundheitsorganisati…,Weltgesundheitsorganisati…,ORG,0.0,0.0,de,1
+Putins Schattenkrieg,Putins Schattenkrieg,ORG,0.0,0.0,de,1
+ballist…,ballist…,ORG,0.0,0.0,de,1
+WhatsApp,WhatsApp,ORG,0.0,0.0,de,1
+leb…,leb…,ORG,0.0,0.0,de,1
+US-Todeskandidatin,US-Todeskandidatin,ORG,0.0,0.0,de,1
+FC Augsburg,FC Augsburg,ORG,0.0,0.0,de,1
+Tag der Deutschen Einheit,Tag der Deutschen Einheit,ORG,0.0,0.0,de,1
+Maronen &amp,Maronen &amp,ORG,0.0,0.0,de,1
+Co.,Co.,ORG,0.0,0.0,de,1
+Opinel-Messer,Opinel-Messer,ORG,0.0,0.0,de,1
+Eritr…,Eritr…,ORG,0.0,0.0,de,1
+Truth Social,Truth Social,ORG,0.0,0.0,de,1
+Energie-Waffenruhe,Energie-Waffenruhe,ORG,0.0,0.0,de,1
+Alarmsig…,Alarmsig…,ORG,0.0,0.0,de,1
+Palästina-Demo,Palästina-Demo,ORG,-1.0,0.0,de,1
+Kampfhand…,Kampfhand…,ORG,0.0,0.0,de,1
+deutsche Justiz ++ ++ China,deutsche Justiz ++ ++ China,ORG,-0.7,0.0,de,1
+Kontinentalverban…,Kontinentalverban…,ORG,0.0,0.0,de,1
+Putin-Geburtstag,Putin-Geburtstag,ORG,-1.0,0.0,de,1
+Infantino,Infantino,ORG,0.7,0.0,de,1
+Russen-Pest!,Russen-Pest!,ORG,0.0,0.0,de,1
+Wadephul,Wadephul,ORG,0.0,0.0,de,1
+BND-Rede,BND-Rede,ORG,0.0,0.0,de,1
+Zentrum,Zentrum,ORG,0.4666666666666666,0.0,de,1
+Bundesauß…,Bundesauß…,ORG,0.0,0.0,de,1
+Journ…,Journ…,ORG,0.0,0.0,de,1
+Anleihen-Ausverkauf,Anleihen-Ausverkauf,ORG,0.0,0.0,de,1
+FIFA-Präsident,FIFA-Präsident,ORG,0.0,0.0,de,1
+Putins Geburtstagsfeier,Putins Geburtstagsfeier,ORG,0.0,0.0,de,1
+Waldai-Forum,Waldai-Forum,ORG,-1.0,0.0,de,1
+Mariupol,Mariupol,ORG,0.0,0.0,de,1
+Tsentr,Tsentr,ORG,0.0,0.0,de,1
+C…,C…,ORG,0.0,0.0,de,1
+Ti…,Ti…,ORG,0.0,0.0,de,1
+REUTERS/Kremlin.ru,REUTERS/Kremlin.ru,ORG,0.0,0.0,de,1
+Militärblogs Rybar,Militärblogs Rybar,ORG,0.0,0.0,de,1
+Weimarer Dreiecks,Weimarer Dreiecks,ORG,1.0,0.0,de,1
+BIP +++ Putin,BIP +++ Putin,ORG,-0.5,0.0,de,1
+USGS,USGS,ORG,0.0,0.0,de,1
+Getreideexport +++ Putin,Getreideexport +++ Putin,ORG,-0.5,0.0,de,1
+Europa…,Europa…,ORG,0.0,0.0,de,1
+Iran,Iran,ORG,0.0,0.0,de,1
+Haftbefehl-Konzert,Haftbefehl-Konzert,ORG,0.0,0.0,de,1
+Europäische Regierungen,Europäische Regierungen,ORG,-0.7,0.0,de,1
+MusikerGrillen,MusikerGrillen,ORG,0.0,0.0,de,1
+Air France-KLM,Air France-KLM,ORG,0.0,0.0,de,1
+Lufthansa …,Lufthansa …,ORG,0.0,0.0,de,1
+US-Botscha…,US-Botscha…,ORG,0.0,0.0,de,1
+po…,po…,ORG,0.0,0.0,de,1
+WZB,WZB,ORG,0.0,0.0,de,1
+Fra…,Fra…,ORG,-0.85,0.0,de,1
+europäischen Streitkräften,europäischen Streitkräften,ORG,0.0,0.0,de,1
+SIAL For Change-Wettbewerbs,SIAL For Change-Wettbewerbs,ORG,0.7,0.0,de,1
+COLOMBO,COLOMBO,ORG,0.7,0.0,de,1
+Sprudeltee-Kollek…,Sprudeltee-Kollek…,ORG,0.0,0.0,de,1
+deutsche Gesellschaft,deutsche Gesellschaft,ORG,0.0,0.0,de,1
+AFP,AFP,ORG,0.0,0.0,de,1
+EU-Ebene,EU-Ebene,ORG,0.7,0.0,de,1
+Hurra!,Hurra!,ORG,0.0,0.0,de,1
+Europäische Zentralbank,Europäische Zentralbank,ORG,0.0,0.0,de,1
+Klingbeil,Klingbeil,ORG,0.0,0.0,de,1
+Tag Deutschland,Tag Deutschland,ORG,0.0,0.0,de,1
+EZB,EZB,ORG,1.0,0.0,de,1
+Direktorium…,Direktorium…,ORG,0.0,0.0,de,1
+Deutschland u… Deutschland,Deutschland u… Deutschland,ORG,0.0,0.0,de,1
+Herstell…,Herstell…,ORG,0.0,0.0,de,1
+Herr Minister Wadephul,Herr Minister Wadephul,ORG,0.0,0.0,de,1
+Williams,Williams,ORG,0.7,0.0,de,1
+Friedenspreis-Verleihung,Friedenspreis-Verleihung,ORG,0.7,0.0,de,1
+Vo…,Vo…,ORG,0.0,0.0,de,1
+Nord-Stream-Sabotagegruppe,Nord-Stream-Sabotagegruppe,ORG,-1.0,0.0,de,1
+NATO-Oberbefehlshaber,NATO-Oberbefehlshaber,ORG,0.0,0.0,de,1
+Anti-Terror-Polizei,Anti-Terror-Polizei,ORG,0.0,0.0,de,1
+eritreisc…,eritreisc…,ORG,0.0,0.0,de,1
+äthiopische Regierung,äthiopische Regierung,ORG,0.0,0.0,de,1
+NATO-Landes,NATO-Landes,ORG,0.0,0.0,de,1
+BTA,BTA,ORG,0.0,0.0,de,1
+Existenzr…,Existenzr…,ORG,0.0,0.0,de,1
+nan,nan,ORG,0.0,0.0,de,1
+Vertret…,Vertret…,ORG,0.0,0.0,de,1
+Ukraine +++ Trump,Ukraine +++ Trump,ORG,-0.7,0.0,de,1
+Frankreichs Marine,Frankreichs Marine,ORG,0.0,0.0,de,1
+Bundestags +++ Linke,Bundestags +++ Linke,ORG,0.7,0.0,de,1
+die Grünen dar…,die Grünen dar…,ORG,0.0,0.0,de,1
+Roten Hilfe,Roten Hilfe,ORG,0.0,0.0,de,1
+FDP-nahen Friedrich-Naumann-Stiftung für di…,FDP-nahen Friedrich-Naumann-Stiftung für di…,ORG,0.0,0.0,de,1
+CDU-nahen Konrad-Adenauer-Stiftung,CDU-nahen Konrad-Adenauer-Stiftung,ORG,0.0,0.0,de,1
+Gegenw…,Gegenw…,ORG,0.0,0.0,de,1
+Deutsch-Niederländischen Corps,Deutsch-Niederländischen Corps,ORG,0.0,0.0,de,1
+Bundestags +++,Bundestags +++,ORG,0.7,0.0,de,1
+beoba…,beoba…,ORG,1.0,0.0,de,1
+BBC-Empfang,BBC-Empfang,ORG,-1.0,0.0,de,1
+Taliban-Regime,Taliban-Regime,ORG,0.0,0.0,de,1
+FIFA,FIFA,ORG,-1.0,0.0,de,1
+Ukraine-Antrags,Ukraine-Antrags,ORG,0.0,0.0,de,1
+Uno,Uno,ORG,0.0,0.0,de,1
+Schweizer U-21-Fussballnationalmannschaft,Schweizer U-21-Fussballnationalmannschaft,ORG,0.0,0.0,de,1
+Pinar Atalay,Pinar Atalay,ORG,0.0,0.0,de,1
+AfD-Kandidaten,AfD-Kandidaten,ORG,1.0,0.0,de,1
+US-Hilfe,US-Hilfe,ORG,0.0,0.0,de,1
+US-Bomber,US-Bomber,ORG,0.0,0.0,de,1
+Englands Grüne,Englands Grüne,ORG,0.0,0.0,de,1
+russische Außenministerium,russische Außenministerium,ORG,0.7,0.0,de,1
+Neutrino-Observatorium IceCube,Neutrino-Observatorium IceCube,ORG,0.0,0.0,de,1
 Internationale Olympische Komitee Katar,Internationale Olympische Komitee Katar,ORG,0.0,0.0,de,1
 AfD-Fraktion Mandate,AfD-Fraktion Mandate,ORG,0.0,0.0,de,1
 Internationales Olympisches Komitee,Internationales Olympisches Komitee,ORG,0.0,0.0,de,1
 München,München,ORG,1.0,0.0,de,1
 Internationale Olympische Komitee,Internationale Olympische Komitee,ORG,0.0,0.0,de,1
 Katar,Katar,ORG,0.0,0.0,de,1
-Regierung plane,Regierung plane,ORG,0.0,0.0,de,1
-Russlands Bewohner,Russlands Bewohner,ORG,0.0,0.0,de,1
+US-Thinktank,US-Thinktank,ORG,0.0,0.0,de,1
 Deutschen Instituts für Wirtschaftsforschung,Deutschen Instituts für Wirtschaftsforschung,ORG,0.7,0.0,de,1
-Ve…,Ve…,ORG,0.0,0.0,de,1
-EM-Einzug,EM-Einzug,ORG,0.0,0.0,de,1
+Wikipedia,Wikipedia,ORG,-1.0,0.0,de,1
+Putins,Putins,ORG,0.35,0.0,de,1
 Zusammenfassu…,Zusammenfassu…,ORG,0.0,0.0,de,1
-Bün…,Bün…,ORG,0.0,0.0,de,1
 The Guardian,The Guardian,ORG,0.0,0.0,de,1
 Abgeord…,Abgeord…,ORG,0.0,0.0,de,1
-EU-Verhandlungsprozesses,EU-Verhandlungsprozesses,ORG,0.0,0.0,de,1
 Internationalistischen Bündnis Berlin,Internationalistischen Bündnis Berlin,ORG,-1.0,0.0,de,1
-EU-Beitrittspläne,EU-Beitrittspläne,ORG,0.0,0.0,de,1
-Bundestag du…,Bundestag du…,ORG,0.0,0.0,de,1
-Grenzpolizei,Grenzpolizei,ORG,0.0,0.0,de,1
-Schweizer U-21-Fussballnationalmannschaft,Schweizer U-21-Fussballnationalmannschaft,ORG,0.0,0.0,de,1
-Antiimperialistische Demo,Antiimperialistische Demo,ORG,0.0,0.0,de,1
-EU-Austritt,EU-Austritt,ORG,0.0,0.0,de,1
-Akademie der Wissenschaften der Ukraine,Akademie der Wissenschaften der Ukraine,ORG,0.0,0.0,de,1
-Inside Israel,Inside Israel,ORG,0.0,0.0,de,1
-BND-Rede,BND-Rede,ORG,0.0,0.0,de,1
-Zentrum,Zentrum,ORG,0.4666666666666666,0.0,de,1
-Bundesauß…,Bundesauß…,ORG,0.0,0.0,de,1
-Journ…,Journ…,ORG,0.0,0.0,de,1
-Gebäudes der Akademie der Wissenschaften,Gebäudes der Akademie der Wissenschaften,ORG,-0.85,0.0,de,1
-FIFA-Präsident,FIFA-Präsident,ORG,0.0,0.0,de,1
-Putins Geburtstagsfeier,Putins Geburtstagsfeier,ORG,0.0,0.0,de,1
-Mariupol,Mariupol,ORG,0.0,0.0,de,1
-Tsentr,Tsentr,ORG,0.0,0.0,de,1
-Kiews Zentrum,Kiews Zentrum,ORG,0.0,0.0,de,1
-Ti…,Ti…,ORG,0.0,0.0,de,1
-REUTERS/Kremlin.ru,REUTERS/Kremlin.ru,ORG,0.0,0.0,de,1
-Militärblogs Rybar,Militärblogs Rybar,ORG,0.0,0.0,de,1
-Weimarer Dreiecks,Weimarer Dreiecks,ORG,1.0,0.0,de,1
-USGS,USGS,ORG,0.0,0.0,de,1
-Nationale Akademie der Wissenschaften,Nationale Akademie der Wissenschaften,ORG,0.0,0.0,de,1
-deutsche Justiz ++ ++ China,deutsche Justiz ++ ++ China,ORG,-0.7,0.0,de,1
-Palästina-Demo,Palästina-Demo,ORG,-1.0,0.0,de,1
-Handelskonzerns Metro AG,Handelskonzerns Metro AG,ORG,0.0,0.0,de,1
-SV…,SV…,ORG,0.0,0.0,de,1
-Alarmsig…,Alarmsig…,ORG,0.0,0.0,de,1
-Propalästina-Demo,Propalästina-Demo,ORG,0.0,0.0,de,1
-"Russland-Geschäft
-","Russland-Geschäft
-",ORG,0.0,0.0,de,1
-Wadephul,Wadephul,ORG,0.0,0.0,de,1
-Russen-Pest!,Russen-Pest!,ORG,0.0,0.0,de,1
-Infantino,Infantino,ORG,0.7,0.0,de,1
-all je…,all je…,ORG,1.0,0.0,de,1
-ZUMAPRESS.com,ZUMAPRESS.com,ORG,0.0,0.0,de,1
-Pro-palästinensische Demo,Pro-palästinensische Demo,ORG,0.0,0.0,de,1
-verb…,verb…,ORG,0.0,0.0,de,1
-Heimf…,Heimf…,ORG,0.7,0.0,de,1
-WHO vermut…,WHO vermut…,ORG,0.0,0.0,de,1
-Präsidiala…,Präsidiala…,ORG,0.0,0.0,de,1
-Ryanair,Ryanair,ORG,-0.7,0.0,de,1
-iri…,iri…,ORG,-0.7,0.0,de,1
-Metro +++,Metro +++,ORG,-1.0,0.0,de,1
-US-Delegationsreise,US-Delegationsreise,ORG,0.0,0.0,de,1
-Kampfjets,Kampfjets,ORG,0.0,0.0,de,1
-Putin-Geburtstag,Putin-Geburtstag,ORG,-1.0,0.0,de,1
-Berlins,Berlins,ORG,0.0,0.0,de,1
-empics,empics,ORG,0.0,0.0,de,1
-FCAS-Projekts,FCAS-Projekts,ORG,0.0,0.0,de,1
-Bundes-CDU,Bundes-CDU,ORG,0.0,0.0,de,1
-NATO Kaliningrad,NATO Kaliningrad,ORG,-0.85,0.0,de,1
-EU-Beitritt,EU-Beitritt,ORG,-1.0,0.0,de,1
-Uno,Uno,ORG,0.0,0.0,de,1
-Ukraine-Antrags,Ukraine-Antrags,ORG,0.0,0.0,de,1
-FIFA,FIFA,ORG,-1.0,0.0,de,1
-Kontinentalverban…,Kontinentalverban…,ORG,0.0,0.0,de,1
-Neutrino-Observatorium IceCube,Neutrino-Observatorium IceCube,ORG,0.0,0.0,de,1
-Einzelpersonen…,Einzelpersonen…,ORG,0.0,0.0,de,1
-Dandy-Hooligan-Chaos,Dandy-Hooligan-Chaos,ORG,0.0,0.0,de,1
-Ges…,Ges…,ORG,1.0,0.0,de,1
-leb…,leb…,ORG,0.0,0.0,de,1
-ballist…,ballist…,ORG,0.0,0.0,de,1
-Wasserwerke,Wasserwerke,ORG,0.0,0.0,de,1
-AKWs,AKWs,ORG,0.0,0.0,de,1
-Deutschlands Marine,Deutschlands Marine,ORG,-0.7,0.0,de,1
-Onlinebank Revolut,Onlinebank Revolut,ORG,0.0,0.0,de,1
-Getreideexport +++ Putin,Getreideexport +++ Putin,ORG,-0.5,0.0,de,1
-BIP +++ Putin,BIP +++ Putin,ORG,-0.5,0.0,de,1
-C…,C…,ORG,0.0,0.0,de,1
-Waldai-Forum,Waldai-Forum,ORG,-1.0,0.0,de,1
-Anleihen-Ausverkauf,Anleihen-Ausverkauf,ORG,0.0,0.0,de,1
-Houthis,Houthis,ORG,0.0,0.0,de,1
-Ukraine h…,Ukraine h…,ORG,0.0,0.0,de,1
-Neobank Revolut,Neobank Revolut,ORG,1.0,0.0,de,1
-Burnham,Burnham,ORG,0.0,0.0,de,1
-Lettland,Lettland,ORG,0.0,0.0,de,1
-Nachbarregio…,Nachbarregio…,ORG,0.0,0.0,de,1
-russischen Anti-Pest-Instituts,russischen Anti-Pest-Instituts,ORG,-1.0,0.0,de,1
-Institut zur Pestbekämpfung von Irkutsk,Institut zur Pestbekämpfung von Irkutsk,ORG,0.0,0.0,de,1
-Internationale Walfangkommission,Internationale Walfangkommission,ORG,0.0,0.0,de,1
-EU“,EU“,ORG,0.0,0.0,de,1
-BIP +++  ,BIP +++  ,ORG,-1.0,0.0,de,1
-CityHub,CityHub,ORG,0.0,0.0,de,1
-US-Todeskandidatin,US-Todeskandidatin,ORG,0.0,0.0,de,1
-Eritr…,Eritr…,ORG,0.0,0.0,de,1
-Iran,Iran,ORG,0.0,0.0,de,1
-britischen Regierung,britischen Regierung,ORG,-0.7,0.0,de,1
-Russland-Bild,Russland-Bild,ORG,1.0,0.0,de,1
-Deutschen Wett,Deutschen Wett,ORG,0.0,0.0,de,1
-Reformen ++ Vereitelter,Reformen ++ Vereitelter,ORG,0.0,0.0,de,1
-Deutsch-Amerikanische Freundschaft,Deutsch-Amerikanische Freundschaft,ORG,0.0,0.0,de,1
-Tag Deutschland,Tag Deutschland,ORG,0.0,0.0,de,1
-Hurra!,Hurra!,ORG,0.0,0.0,de,1
-deutsche Gesellschaft,deutsche Gesellschaft,ORG,0.0,0.0,de,1
-Reformen ++ Vereitelter Anschlag,Reformen ++ Vereitelter Anschlag,ORG,0.0,0.0,de,1
-MusikerGrillen,MusikerGrillen,ORG,0.0,0.0,de,1
-Friedenspreis-Verleihung,Friedenspreis-Verleihung,ORG,0.7,0.0,de,1
-Bundestags +++ Linke,Bundestags +++ Linke,ORG,0.7,0.0,de,1
-Anti-Terror-Polizei,Anti-Terror-Polizei,ORG,0.0,0.0,de,1
-Demokratische Volksrepublik…,Demokratische Volksrepublik…,ORG,0.35,0.0,de,1
-beoba…,beoba…,ORG,1.0,0.0,de,1
-Bundestags +++,Bundestags +++,ORG,0.7,0.0,de,1
-Deutsch-Niederländischen Corps,Deutsch-Niederländischen Corps,ORG,0.0,0.0,de,1
-CDU-nahen Konrad-Adenauer-Stiftung,CDU-nahen Konrad-Adenauer-Stiftung,ORG,0.0,0.0,de,1
-FDP-nahen Friedrich-Naumann-Stiftung für di…,FDP-nahen Friedrich-Naumann-Stiftung für di…,ORG,0.0,0.0,de,1
-Roten Hilfe,Roten Hilfe,ORG,0.0,0.0,de,1
-die Grünen dar…,die Grünen dar…,ORG,0.0,0.0,de,1
-äthiopische Regierung,äthiopische Regierung,ORG,0.0,0.0,de,1
-eritreisc…,eritreisc…,ORG,0.0,0.0,de,1
-Pressekonferenz Irlands,Pressekonferenz Irlands,ORG,0.0,0.0,de,1
-irischen Fußballnationalmannschaft,irischen Fußballnationalmannschaft,ORG,0.0,0.0,de,1
-US-Bomber,US-Bomber,ORG,0.0,0.0,de,1
 IMAGO/Middle East Images,IMAGO/Middle East Images,ORG,0.0,0.0,de,1
-Tuchels Team,Tuchels Team,ORG,0.0,0.0,de,1
+Bundestag du…,Bundestag du…,ORG,0.0,0.0,de,1
+Deutschlands Nachrichtendienste Alarm,Deutschlands Nachrichtendienste Alarm,ORG,0.0,0.0,de,1
+Deutschlands Geheimdienstchefs,Deutschlands Geheimdienstchefs,ORG,-0.7,0.0,de,1
+amerikanischen Luftwaffe,amerikanischen Luftwaffe,ORG,0.0,0.0,de,1
+Russlands Starlink-Alternative,Russlands Starlink-Alternative,ORG,-1.0,0.0,de,1
+Bundesebene +++,Bundesebene +++,ORG,0.7,0.0,de,1
+Fitness-Traine…,Fitness-Traine…,ORG,0.0,0.0,de,1
+Covid-Pandemie,Covid-Pandemie,ORG,0.0,0.0,de,1
+Portugal,Portugal,ORG,1.0,0.0,de,1
+Frankfurter Buchmesse,Frankfurter Buchmesse,ORG,0.0,0.0,de,1
+Zeit der Frankfurter Buchmesse,Zeit der Frankfurter Buchmesse,ORG,0.0,0.0,de,1
 Anti-Pest-Institut,Anti-Pest-Institut,ORG,0.0,0.0,de,1
 Sicherheitsmaßnahm…,Sicherheitsmaßnahm…,ORG,0.0,0.0,de,1
 BSIP,BSIP,ORG,0.0,0.0,de,1
 Sibi…,Sibi…,ORG,0.0,0.0,de,1
-Russlands Starlink-Alternative,Russlands Starlink-Alternative,ORG,-1.0,0.0,de,1
-Kane,Kane,ORG,0.0,0.0,de,1
+Wäh…,Wäh…,ORG,0.0,0.0,de,1
+Phanie,Phanie,ORG,0.0,0.0,de,1
 US-Behörden,US-Behörden,ORG,0.0,0.0,de,1
 La… Russland,La… Russland,ORG,1.0,0.0,de,1
+antizionistische Partei,antizionistische Partei,ORG,0.0,0.0,de,1
 Friedensdemo,Friedensdemo,ORG,0.0,0.0,de,1
 US-Mitt…,US-Mitt…,ORG,0.0,0.0,de,1
 AfD-Politiker,AfD-Politiker,ORG,1.0,0.0,de,1
@@ -930,96 +917,102 @@ Wahlerfol…,Wahlerfol…,ORG,0.0,0.0,de,1
 EU-Markt,EU-Markt,ORG,-0.7,0.0,de,1
 britische Regierung,britische Regierung,ORG,0.7,0.0,de,1
 Pestinstitut,Pestinstitut,ORG,-1.0,0.0,de,1
-Phanie,Phanie,ORG,0.0,0.0,de,1
-amerikanischen Luftwaffe,amerikanischen Luftwaffe,ORG,0.0,0.0,de,1
-Deutschlands Geheimdienstchefs,Deutschlands Geheimdienstchefs,ORG,-0.7,0.0,de,1
-Deutschlands Nachrichtendienste Alarm,Deutschlands Nachrichtendienste Alarm,ORG,0.0,0.0,de,1
-Pinar Atalay,Pinar Atalay,ORG,0.0,0.0,de,1
-AfD-Kandidaten,AfD-Kandidaten,ORG,1.0,0.0,de,1
-US-Hilfe,US-Hilfe,ORG,0.0,0.0,de,1
-Kroatien,Kroatien,ORG,0.0,0.0,de,1
-englische Nationalmannschaft,englische Nationalmannschaft,ORG,0.0,0.0,de,1
-Te…,Te…,ORG,0.0,0.0,de,1
-antizionistische Partei,antizionistische Partei,ORG,0.0,0.0,de,1
-PTBS,PTBS,ORG,-1.0,0.0,de,1
-Right Livelihood Stiftung,Right Livelihood Stiftung,ORG,0.0,0.0,de,1
-Putins,Putins,ORG,0.35,0.0,de,1
-US-Thinktank,US-Thinktank,ORG,0.0,0.0,de,1
-Nobu,Nobu,ORG,-0.7,0.0,de,1
-Hells Angels,Hells Angels,ORG,0.7,0.0,de,1
-russische Außenministerium,russische Außenministerium,ORG,0.7,0.0,de,1
-Englands Grüne,Englands Grüne,ORG,0.0,0.0,de,1
-Tätern,Tätern,ORG,0.0,0.0,de,1
-zugl…,zugl…,ORG,0.0,0.0,de,1
-Wäh…,Wäh…,ORG,0.0,0.0,de,1
-Hamas-Angrif…,Hamas-Angrif…,ORG,0.0,0.0,de,1
-Right Livelihood Award,Right Livelihood Award,ORG,0.0,0.0,de,1
-KI-Konzernen,KI-Konzernen,ORG,0.0,0.0,de,1
-Zeit der Frankfurter Buchmesse,Zeit der Frankfurter Buchmesse,ORG,0.0,0.0,de,1
-Frankfurter Buchmesse,Frankfurter Buchmesse,ORG,0.0,0.0,de,1
-Portugal,Portugal,ORG,1.0,0.0,de,1
-Anti-Pest-Forschungsinstitut,Anti-Pest-Forschungsinstitut,ORG,0.0,0.0,de,1
-Traumata,Traumata,ORG,0.0,0.0,de,1
-Bundesebene +++,Bundesebene +++,ORG,0.7,0.0,de,1
-Fitness-Traine…,Fitness-Traine…,ORG,0.0,0.0,de,1
-Covid-Pandemie,Covid-Pandemie,ORG,0.0,0.0,de,1
-bayerischen Grünen,bayerischen Grünen,ORG,0.0,0.0,de,1
-Babyshambles,Babyshambles,ORG,0.0,0.0,de,1
+Grenzpolizei,Grenzpolizei,ORG,0.0,0.0,de,1
+EM-Einzug,EM-Einzug,ORG,0.0,0.0,de,1
+Houthis,Houthis,ORG,0.0,0.0,de,1
+irischen Fußballnationalmannschaft,irischen Fußballnationalmannschaft,ORG,0.0,0.0,de,1
+Pest,Pest,ORG,0.0,0.0,de,1
+Antiimperialistische Demo,Antiimperialistische Demo,ORG,0.0,0.0,de,1
+russischen Anti-Pest-Instituts,russischen Anti-Pest-Instituts,ORG,-1.0,0.0,de,1
+EU-Austritt,EU-Austritt,ORG,0.0,0.0,de,1
+Inside Israel,Inside Israel,ORG,0.0,0.0,de,1
+Nachbarregio…,Nachbarregio…,ORG,0.0,0.0,de,1
+ZUMAPRESS.com,ZUMAPRESS.com,ORG,0.0,0.0,de,1
+Pro-palästinensische Demo,Pro-palästinensische Demo,ORG,0.0,0.0,de,1
+verb…,verb…,ORG,0.0,0.0,de,1
+Lettland,Lettland,ORG,0.0,0.0,de,1
+Burnham,Burnham,ORG,0.0,0.0,de,1
+WHO vermut…,WHO vermut…,ORG,0.0,0.0,de,1
+Ryanair,Ryanair,ORG,-0.7,0.0,de,1
+iri…,iri…,ORG,-0.7,0.0,de,1
+Ukraine h…,Ukraine h…,ORG,0.0,0.0,de,1
+US-Delegationsreise,US-Delegationsreise,ORG,0.0,0.0,de,1
+all je…,all je…,ORG,1.0,0.0,de,1
+Kampfjets,Kampfjets,ORG,0.0,0.0,de,1
+Berlins,Berlins,ORG,0.0,0.0,de,1
+empics,empics,ORG,0.0,0.0,de,1
+FCAS-Projekts,FCAS-Projekts,ORG,0.0,0.0,de,1
+Bundes-CDU,Bundes-CDU,ORG,0.0,0.0,de,1
+NATO Kaliningrad,NATO Kaliningrad,ORG,-0.85,0.0,de,1
+Alten…,Alten…,ORG,0.0,0.0,de,1
+fo…,fo…,ORG,0.0,0.0,de,1
+Sachsen-Anhalts AfD,Sachsen-Anhalts AfD,ORG,0.0,0.0,de,1
+Tr…,Tr…,ORG,0.0,0.0,de,1
+Bund Redebedarf,Bund Redebedarf,ORG,0.0,0.0,de,1
+Antisemit…,Antisemit…,ORG,0.0,0.0,de,1
+Europa-Universität Viadrina,Europa-Universität Viadrina,ORG,0.0,0.0,de,1
+Pressekonferenz Irlands,Pressekonferenz Irlands,ORG,0.0,0.0,de,1
+argentinischen Nationaltrikot,argentinischen Nationaltrikot,ORG,0.0,0.0,de,1
+argenti…,argenti…,ORG,0.0,0.0,de,1
+CityHub,CityHub,ORG,0.0,0.0,de,1
+Institut zur Bekämpfung von Pestkrankheiten,Institut zur Bekämpfung von Pestkrankheiten,ORG,0.0,0.0,de,1
+USA…,USA…,ORG,0.0,0.0,de,1
+07.10.2026 08:51,07.10.2026 08:51,ORG,0.0,0.0,de,1
+Polizei Tränengas,Polizei Tränengas,ORG,0.0,0.0,de,1
+Stopp deutscher Ukrainehilfe,Stopp deutscher Ukrainehilfe,ORG,0.0,0.0,de,1
+Lehrerman…,Lehrerman…,ORG,0.0,0.0,de,1
+BIP +++  ,BIP +++  ,ORG,-1.0,0.0,de,1
+Weltge…,Weltge…,ORG,0.0,0.0,de,1
+Internationale Walfangkommission,Internationale Walfangkommission,ORG,0.0,0.0,de,1
+Tech-Konzern…,Tech-Konzern…,ORG,0.0,0.0,de,1
+Jüdischen Weltkongresses,Jüdischen Weltkongresses,ORG,0.0,0.0,de,1
+Kremlchef kei,Kremlchef kei,ORG,0.0,0.0,de,1
+Einzelhandelskette Globus,Einzelhandelskette Globus,ORG,0.0,0.0,de,1
+Nord-Stream-Anschlag,Nord-Stream-Anschlag,ORG,0.0,0.0,de,1
+Institut zur Pestbekämpfung von Irkutsk,Institut zur Pestbekämpfung von Irkutsk,ORG,0.0,0.0,de,1
+Weimarer Republik,Weimarer Republik,ORG,0.0,0.0,de,1
+Deutsch-Amerikanische Freundschaft,Deutsch-Amerikanische Freundschaft,ORG,0.0,0.0,de,1
+katholischen Kirche,katholischen Kirche,ORG,0.0,0.0,de,1
+Deutschen Roten Kreuzes,Deutschen Roten Kreuzes,ORG,0.0,0.0,de,1
++++ Kiew,+++ Kiew,ORG,0.7,0.0,de,1
+Polizei bundesweit auf die Proteste,Polizei bundesweit auf die Proteste,ORG,0.0,0.0,de,1
+KI-Sexpuppen,KI-Sexpuppen,ORG,0.0,0.0,de,1
+Rin…,Rin…,ORG,0.0,0.0,de,1
+Einzelpersonen…,Einzelpersonen…,ORG,0.0,0.0,de,1
+Demnac…,Demnac…,ORG,0.0,0.0,de,1
+Rechenzentrum,Rechenzentrum,ORG,0.7,0.0,de,1
+Web Service,Web Service,ORG,0.7,0.0,de,1
+SPD-Basis,SPD-Basis,ORG,-0.7,0.0,de,1
+BILD,BILD,ORG,0.0,0.0,de,1
 Beka…,Beka…,ORG,0.0,0.0,de,1
-Universität,Universität,ORG,0.7,0.0,de,1
-Verteidigungsministerium,Verteidigungsministerium,ORG,0.0,0.0,de,1
-US-Sondergesandten,US-Sondergesandten,ORG,0.0,0.0,de,1
-KI-Chefs,KI-Chefs,ORG,0.0,0.0,de,1
-Kre…,Kre…,ORG,0.0,0.0,de,1
-ASSOCIATED PRESS,ASSOCIATED PRESS,ORG,0.0,0.0,de,1
-Vereinten Nationen bes…,Vereinten Nationen bes…,ORG,0.0,0.0,de,1
-Die europäische Alternative zu Starlink,Die europäische Alternative zu Starlink,ORG,0.0,0.0,de,1
-Ran…,Ran…,ORG,0.0,0.0,de,1
-YONHAPNEWS AGENCY,YONHAPNEWS AGENCY,ORG,0.0,0.0,de,1
-Videotelefonie-Technologie Google Beam,Videotelefonie-Technologie Google Beam,ORG,0.0,0.0,de,1
-Helsing,Helsing,ORG,0.15000000000000002,0.0,de,1
-ungewö…,ungewö…,ORG,0.0,0.0,de,1
-Istanbul +++,Istanbul +++,ORG,0.0,0.0,de,1
-Grenze +++,Grenze +++,ORG,0.0,0.0,de,1
-Saudi-Arabien +++,Saudi-Arabien +++,ORG,0.0,0.0,de,1
-US-Senatoren,US-Senatoren,ORG,0.0,0.0,de,1
-Nato Support and Procurement Agency,Nato Support and Procurement Agency,ORG,0.0,0.0,de,1
-NSPA,NSPA,ORG,0.0,0.0,de,1
-Weltfußball…,Weltfußball…,ORG,0.0,0.0,de,1
-Google Beam,Google Beam,ORG,0.0,0.0,de,1
-US-Rüstungskonzern,US-Rüstungskonzern,ORG,0.0,0.0,de,1
-F-16-Version,F-16-Version,ORG,0.0,0.0,de,1
-Freitag morgen,Freitag morgen,ORG,0.0,0.0,de,1
-Fernduell a…,Fernduell a…,ORG,0.7,0.0,de,1
-sic,sic,ORG,0.0,0.0,de,1
-Sanktionspake…,Sanktionspake…,ORG,0.0,0.0,de,1
-Kommunikationssystems +++ Selenskyj,Kommunikationssystems +++ Selenskyj,ORG,0.0,0.0,de,1
-norwegischen Rundfunk,norwegischen Rundfunk,ORG,0.0,0.0,de,1
-US-Flugzeug,US-Flugzeug,ORG,0.7,0.0,de,1
-US-Marine,US-Marine,ORG,0.0,0.0,de,1
-Stocktrek Images,Stocktrek Images,ORG,0.0,0.0,de,1
-US-Sonde…,US-Sonde…,ORG,0.0,0.0,de,1
-di…,di…,ORG,0.0,0.0,de,1
-SpaceX-Chef Musk,SpaceX-Chef Musk,ORG,0.0,0.0,de,1
-US-Medien,US-Medien,ORG,0.0,0.0,de,1
-Photo/Julia Demaree Nikhinson,Photo/Julia Demaree Nikhinson,ORG,0.0,0.0,de,1
-Verwirrsp…,Verwirrsp…,ORG,0.0,0.0,de,1
-Russland +++,Russland +++,ORG,0.0,0.0,de,1
-Sipa USA,Sipa USA,ORG,0.0,0.0,de,1
-US-Vermittler,US-Vermittler,ORG,0.0,0.0,de,1
-Internes Papier,Internes Papier,ORG,1.0,0.0,de,1
-BfV,BfV,ORG,0.0,0.0,de,1
-IMAGO/ZUMA Press,IMAGO/ZUMA Press,ORG,0.0,0.0,de,1
-zut…,zut…,ORG,0.0,0.0,de,1
-Ru…,Ru…,ORG,0.0,0.0,de,1
-Europäischen Union heuer,Europäischen Union heuer,ORG,0.0,0.0,de,1
-drastis…,drastis…,ORG,0.0,0.0,de,1
-IMAGO/ZUMA Press…,IMAGO/ZUMA Press…,ORG,0.0,0.0,de,1
-Lan…,Lan…,ORG,0.0,0.0,de,1
-israelische Regierung,israelische Regierung,ORG,0.0,0.0,de,1
-pi…,pi…,ORG,0.0,0.0,de,1
-SK Hynix,SK Hynix,ORG,-0.7,0.0,de,1
-Drohnen-Produktion +++,Drohnen-Produktion +++,ORG,0.0,0.0,de,1
+LInke,LInke,ORG,0.0,0.0,de,1
+Berliner Grünen,Berliner Grünen,ORG,0.0,0.0,de,1
+Özdemir in Not,Özdemir in Not,ORG,0.0,0.0,de,1
+Akademie der Wissenschaften der Ukraine,Akademie der Wissenschaften der Ukraine,ORG,0.0,0.0,de,1
+Charkiw +++,Charkiw +++,ORG,0.0,0.0,de,1
+tei…,tei…,ORG,-1.0,0.0,de,1
+Akademie,Akademie,ORG,0.0,0.0,de,1
+US-Parteien,US-Parteien,ORG,0.0,0.0,de,1
+Regierung plane,Regierung plane,ORG,0.0,0.0,de,1
+Russlands Bewohner,Russlands Bewohner,ORG,0.0,0.0,de,1
+Ve…,Ve…,ORG,0.0,0.0,de,1
+Bün…,Bün…,ORG,0.0,0.0,de,1
+Nasams,Nasams,ORG,0.7,0.0,de,1
+US-Freigabe,US-Freigabe,ORG,0.0,0.0,de,1
+Ministerium,Ministerium,ORG,0.0,0.0,de,1
+Oscar-Hoffnung,Oscar-Hoffnung,ORG,0.0,0.0,de,1
+englische Nationalmannschaft,englische Nationalmannschaft,ORG,0.0,0.0,de,1
+Palästinensische Autonomiebehörde,Palästinensische Autonomiebehörde,ORG,-0.7,0.0,de,1
+Westjordanland +++ Bericht,Westjordanland +++ Bericht,ORG,0.0,0.0,de,1
+US-Diplomaten,US-Diplomaten,ORG,0.0,0.0,de,1
+Westjord…,Westjord…,ORG,0.0,0.0,de,1
+Abwehrraketen +++,Abwehrraketen +++,ORG,0.0,0.0,de,1
+Kroatien,Kroatien,ORG,0.0,0.0,de,1
+Starlink-Nutzung,Starlink-Nutzung,ORG,0.0,0.0,de,1
+Tuchels Team,Tuchels Team,ORG,0.0,0.0,de,1
+international…,international…,ORG,0.0,0.0,de,1
+EU-Freizügigkeit,EU-Freizügigkeit,ORG,0.0,0.0,de,1
+Airbus…,Airbus…,ORG,0.0,0.0,de,1
 Linke Enteignungspläne,Linke Enteignungspläne,ORG,-0.85,0.0,de,1
 "Linken, Grünen","Linken, Grünen",ORG,-0.7,0.0,de,1
 Starlink-Störung,Starlink-Störung,ORG,0.0,0.0,de,1
@@ -1028,151 +1021,165 @@ UN-Generalsekretär,UN-Generalsekretär,ORG,0.0,0.0,de,1
 Su-30-Kampfflugzeug,Su-30-Kampfflugzeug,ORG,0.0,0.0,de,1
 russische Verteidigungsministerium,russische Verteidigungsministerium,ORG,0.0,0.0,de,1
 S…,S…,ORG,0.0,0.0,de,1
-UN-Woche,UN-Woche,ORG,0.0,0.0,de,1
+Kane,Kane,ORG,0.0,0.0,de,1
 Siemens,Siemens,ORG,0.0,0.0,de,1
-Radiant World,Radiant World,ORG,0.0,0.0,de,1
-Ministerium,Ministerium,ORG,0.0,0.0,de,1
-US-Freigabe,US-Freigabe,ORG,0.0,0.0,de,1
-Nasams,Nasams,ORG,0.7,0.0,de,1
-+++ Kiew,+++ Kiew,ORG,0.7,0.0,de,1
-Polizei bundesweit auf die Proteste,Polizei bundesweit auf die Proteste,ORG,0.0,0.0,de,1
-KI-Sexpuppen,KI-Sexpuppen,ORG,0.0,0.0,de,1
-Rin…,Rin…,ORG,0.0,0.0,de,1
-Demnac…,Demnac…,ORG,0.0,0.0,de,1
-Rechenzentrum,Rechenzentrum,ORG,0.7,0.0,de,1
-Web Service,Web Service,ORG,0.7,0.0,de,1
-SPD-Basis,SPD-Basis,ORG,-0.7,0.0,de,1
-BILD,BILD,ORG,0.0,0.0,de,1
-EU-Freizügigkeit,EU-Freizügigkeit,ORG,0.0,0.0,de,1
-Oscar-Hoffnung,Oscar-Hoffnung,ORG,0.0,0.0,de,1
-international…,international…,ORG,0.0,0.0,de,1
-österreichischen…,österreichischen…,ORG,0.0,0.0,de,1
-Azhari TV,Azhari TV,ORG,0.0,0.0,de,1
-ägyptischen Fernsehen,ägyptischen Fernsehen,ORG,0.0,0.0,de,1
-Instag…,Instag…,ORG,0.0,0.0,de,1
-Landtagswahl in Sachsen-Anhalt,Landtagswahl in Sachsen-Anhalt,ORG,0.0,0.0,de,1
-Ministerium für digitale Transformation,Ministerium für digitale Transformation,ORG,0.0,0.0,de,1
-ChatGPT-Entwicklers,ChatGPT-Entwicklers,ORG,0.7,0.0,de,1
-Kyjiw,Kyjiw,ORG,0.0,0.0,de,1
-nan Indien,nan Indien,ORG,0.0,0.0,de,1
-russischen Gesellschaft Rasperia,russischen Gesellschaft Rasperia,ORG,0.7,0.0,de,1
-Raiffeisen Bank International,Raiffeisen Bank International,ORG,0.7,0.0,de,1
-Griechenland,Griechenland,ORG,0.0,0.0,de,1
-Reko…,Reko…,ORG,0.0,0.0,de,1
-Social Media,Social Media,ORG,0.0,0.0,de,1
+DRK,DRK,ORG,-0.7,0.0,de,1
+Versorgu…,Versorgu…,ORG,0.0,0.0,de,1
 Plattfo…,Plattfo…,ORG,0.0,0.0,de,1
+Stadtführer,Stadtführer,ORG,0.0,0.0,de,1
+gewä…,gewä…,ORG,0.7,0.0,de,1
+Freihandels-Netzwerk,Freihandels-Netzwerk,ORG,0.0,0.0,de,1
+Goog…,Goog…,ORG,0.0,0.0,de,1
+Partei des ukr…,Partei des ukr…,ORG,0.0,0.0,de,1
+Deutsche Staatsschulden,Deutsche Staatsschulden,ORG,0.0,0.0,de,1
+polnische Polizei,polnische Polizei,ORG,-0.7,0.0,de,1
+DWD…,DWD…,ORG,0.0,0.0,de,1
+schweizeris…,schweizeris…,ORG,0.0,0.0,de,1
+US-Außenministerium,US-Außenministerium,ORG,1.0,0.0,de,1
+Linke-Parteichefs,Linke-Parteichefs,ORG,0.7,0.0,de,1
+Traumata,Traumata,ORG,0.0,0.0,de,1
+Deutsche Poker-Festspiele,Deutsche Poker-Festspiele,ORG,0.0,0.0,de,1
+Geisterst…,Geisterst…,ORG,0.0,0.0,de,1
+Tusk,Tusk,ORG,0.0,0.0,de,1
+US-Firma,US-Firma,ORG,0.0,0.0,de,1
+Heimf…,Heimf…,ORG,0.7,0.0,de,1
+Präsidiala…,Präsidiala…,ORG,0.0,0.0,de,1
+Presse Sport,Presse Sport,ORG,0.0,0.0,de,1
+Metro +++,Metro +++,ORG,-1.0,0.0,de,1
+abschütt…,abschütt…,ORG,-0.35,0.0,de,1
+Russischer FSB,Russischer FSB,ORG,0.0,0.0,de,1
+Gebäudes der Akademie der Wissenschaften,Gebäudes der Akademie der Wissenschaften,ORG,-0.85,0.0,de,1
+MEZ,MEZ,ORG,0.0,0.0,de,1
+Dnipro +++,Dnipro +++,ORG,0.5,0.0,de,1
+OMV,OMV,ORG,1.0,0.0,de,1
+Donnersta…,Donnersta…,ORG,1.0,0.0,de,1
+EU-Verhandlungsprozesses,EU-Verhandlungsprozesses,ORG,0.0,0.0,de,1
+Moskau + Der Newsblog,Moskau + Der Newsblog,ORG,0.7,0.0,de,1
+Ukraine + Waffenruhe,Ukraine + Waffenruhe,ORG,0.0,0.0,de,1
+Ukraine + Der Newsblog,Ukraine + Der Newsblog,ORG,-0.7,0.0,de,1
+Israel-Wahl für Deutschland,Israel-Wahl für Deutschland,ORG,0.0,0.0,de,1
+Rassem…,Rassem…,ORG,0.5,0.0,de,1
+Tempo,Tempo,ORG,1.0,0.0,de,1
+++ Netanjahu,++ Netanjahu,ORG,0.0,0.0,de,1
+KI-Alpamayo,KI-Alpamayo,ORG,1.0,0.0,de,1
+auszusch…,auszusch…,ORG,0.0,0.0,de,1
+Exklusiv!,Exklusiv!,ORG,0.0,0.0,de,1
+EU-Beitrittspläne,EU-Beitrittspläne,ORG,0.0,0.0,de,1
+Shell,Shell,ORG,1.0,0.0,de,1
+Burnhams Regierung,Burnhams Regierung,ORG,0.0,0.0,de,1
+APK,APK,ORG,0.0,0.0,de,1
+East Side Stories,East Side Stories,ORG,0.0,0.0,de,1
+belaru…,belaru…,ORG,0.0,0.0,de,1
+IMAGO/ZUMA…,IMAGO/ZUMA…,ORG,0.0,0.0,de,1
+Vereinten Nationen für Palästina,Vereinten Nationen für Palästina,ORG,0.0,0.0,de,1
+ukrainische Widerstandskraft,ukrainische Widerstandskraft,ORG,0.0,0.0,de,1
+Airbus,Airbus,ORG,0.0,0.0,de,1
+britischen Marine,britischen Marine,ORG,-0.7,0.0,de,1
+Estlands Regierung,Estlands Regierung,ORG,0.0,0.0,de,1
 Gener…,Gener…,ORG,0.0,0.0,de,1
-UNO-Genera…,UNO-Genera…,ORG,0.0,0.0,de,1
-Palästinensische Autonomiebehörde,Palästinensische Autonomiebehörde,ORG,-0.7,0.0,de,1
-Westjordanland +++ Bericht,Westjordanland +++ Bericht,ORG,0.0,0.0,de,1
-US-Diplomaten,US-Diplomaten,ORG,0.0,0.0,de,1
-Westjord…,Westjord…,ORG,0.0,0.0,de,1
-Abwehrraketen +++,Abwehrraketen +++,ORG,0.0,0.0,de,1
-Starlink-Nutzung,Starlink-Nutzung,ORG,0.0,0.0,de,1
-KI-Aktien,KI-Aktien,ORG,0.0,0.0,de,1
-ASSOCIATED,ASSOCIATED,ORG,0.0,0.0,de,1
-Babyhsambles,Babyhsambles,ORG,0.0,0.0,de,1
-WZB,WZB,ORG,0.0,0.0,de,1
-nan,nan,ORG,0.0,0.0,de,1
-Vertret…,Vertret…,ORG,0.0,0.0,de,1
-Ukraine +++ Trump,Ukraine +++ Trump,ORG,-0.7,0.0,de,1
-Nord-Stream-Sabotagegruppe,Nord-Stream-Sabotagegruppe,ORG,-1.0,0.0,de,1
-Frankreichs Marine,Frankreichs Marine,ORG,0.0,0.0,de,1
-SPD …,SPD …,ORG,0.0,0.0,de,1
-mit Grünen,mit Grünen,ORG,0.0,0.0,de,1
-Viktoria…,Viktoria…,ORG,0.0,0.0,de,1
-Polizei,Polizei,ORG,0.0,0.0,de,1
-SVP,SVP,ORG,0.0,0.0,de,1
-Gegenw…,Gegenw…,ORG,0.0,0.0,de,1
-Außenseiter-Chancen,Außenseiter-Chancen,ORG,0.0,0.0,de,1
-BBC-Empfang,BBC-Empfang,ORG,-1.0,0.0,de,1
-Taliban-Regime,Taliban-Regime,ORG,0.0,0.0,de,1
-Vo…,Vo…,ORG,0.0,0.0,de,1
-EU-Grenzschutzagentur,EU-Grenzschutzagentur,ORG,0.0,0.0,de,1
-Williams,Williams,ORG,0.7,0.0,de,1
-Tag +++,Tag +++,ORG,0.0,0.0,de,1
-Putin +++ Selenskyj,Putin +++ Selenskyj,ORG,0.0,0.0,de,1
-Air France-KLM,Air France-KLM,ORG,0.0,0.0,de,1
-Lufthansa …,Lufthansa …,ORG,0.0,0.0,de,1
-US-Botscha…,US-Botscha…,ORG,0.0,0.0,de,1
-po…,po…,ORG,0.0,0.0,de,1
-Existenzr…,Existenzr…,ORG,0.0,0.0,de,1
-BTA,BTA,ORG,0.0,0.0,de,1
-NATO-Landes,NATO-Landes,ORG,0.0,0.0,de,1
-Co.,Co.,ORG,0.0,0.0,de,1
-EU-Digitalisierungsranking des,EU-Digitalisierungsranking des,ORG,0.0,0.0,de,1
-Internationalen Gitarrenwettbewerb und Festival Berlin,Internationalen Gitarrenwettbewerb und Festival Berlin,ORG,0.0,0.0,de,1
-Weltgesundheitsorganisati…,Weltgesundheitsorganisati…,ORG,0.0,0.0,de,1
-Putins Schattenkrieg,Putins Schattenkrieg,ORG,0.0,0.0,de,1
-BUND,BUND,ORG,0.0,0.0,de,1
-WhatsApp,WhatsApp,ORG,0.0,0.0,de,1
-Bund für Umwelt und Naturschutz Deutschland,Bund für Umwelt und Naturschutz Deutschland,ORG,0.0,0.0,de,1
-FC Augsburg,FC Augsburg,ORG,0.0,0.0,de,1
-Tag der Deutschen Einheit,Tag der Deutschen Einheit,ORG,0.0,0.0,de,1
-Maronen &amp,Maronen &amp,ORG,0.0,0.0,de,1
-Opinel-Messer,Opinel-Messer,ORG,0.0,0.0,de,1
-Hamas-Kämpfer,Hamas-Kämpfer,ORG,0.0,0.0,de,1
-empfa…,empfa…,ORG,0.0,0.0,de,1
-Truth Social,Truth Social,ORG,0.0,0.0,de,1
-Energie-Waffenruhe,Energie-Waffenruhe,ORG,0.0,0.0,de,1
-Europa…,Europa…,ORG,0.0,0.0,de,1
-un…,un…,ORG,0.85,0.0,de,1
-Haftbefehl-Konzert,Haftbefehl-Konzert,ORG,0.0,0.0,de,1
-Europäische Regierungen,Europäische Regierungen,ORG,-0.7,0.0,de,1
-NATO-Oberbefehlshaber,NATO-Oberbefehlshaber,ORG,0.0,0.0,de,1
-israelischen Armee,israelischen Armee,ORG,0.0,0.0,de,1
-ge…,ge…,ORG,0.0,0.0,de,1
-BSW-Bundesspitze,BSW-Bundesspitze,ORG,0.0,0.0,de,1
-Fra…,Fra…,ORG,-0.85,0.0,de,1
-Frankfurter Allgemeine Zeitung,Frankfurter Allgemeine Zeitung,ORG,0.0,0.0,de,1
-europäischen Streitkräften,europäischen Streitkräften,ORG,0.0,0.0,de,1
-Drohnenangriffe,Drohnenangriffe,ORG,0.0,0.0,de,1
-New Yorker Polizei,New Yorker Polizei,ORG,0.0,0.0,de,1
-Irans Regierung,Irans Regierung,ORG,-1.0,0.0,de,1
-Besatzun…,Besatzun…,ORG,0.0,0.0,de,1
-Vertrauenskr…,Vertrauenskr…,ORG,0.0,0.0,de,1
-Iceye,Iceye,ORG,0.0,0.0,de,1
-uk…,uk…,ORG,0.0,0.0,de,1
-ukrainische Marine,ukrainische Marine,ORG,0.0,0.0,de,1
-Luftwaffe,Luftwaffe,ORG,0.0,0.0,de,1
-get…,get…,ORG,0.0,0.0,de,1
-Russlands,Russlands,ORG,0.0,0.0,de,1
-US-Außenminister,US-Außenminister,ORG,0.0,0.0,de,1
-Selenskyj +++ Trump,Selenskyj +++ Trump,ORG,0.0,0.0,de,1
-Will Russland,Will Russland,ORG,0.0,0.0,de,1
-Rumänische F-16-Kampfflugzeuge,Rumänische F-16-Kampfflugzeuge,ORG,0.0,0.0,de,1
-Rumänische F-16-Kampfjets,Rumänische F-16-Kampfjets,ORG,0.0,0.0,de,1
-Linke-Regierung,Linke-Regierung,ORG,0.0,0.0,de,1
-Iranische Regierung,Iranische Regierung,ORG,0.0,0.0,de,1
+Social Media,Social Media,ORG,0.0,0.0,de,1
+gehö…,gehö…,ORG,0.0,0.0,de,1
+Deutschlands Marine,Deutschlands Marine,ORG,-0.7,0.0,de,1
+Reformen ++ Vereitelter,Reformen ++ Vereitelter,ORG,0.0,0.0,de,1
 Raketenabwehr,Raketenabwehr,ORG,0.7,0.0,de,1
 finn…,finn…,ORG,0.0,0.0,de,1
 US-Republikaner,US-Republikaner,ORG,0.0,0.0,de,1
 Ukraine…,Ukraine…,ORG,0.0,0.0,de,1
 gesellschaft…,gesellschaft…,ORG,0.0,0.0,de,1
-MELDUNGEN POLIZEI,MELDUNGEN POLIZEI,ORG,0.0,0.0,de,1
-UN-Doku,UN-Doku,ORG,0.0,0.0,de,1
-Weltbank,Weltbank,ORG,-0.7,0.0,de,1
-Direktorium…,Direktorium…,ORG,0.0,0.0,de,1
-SIAL For Change-Wettbewerbs,SIAL For Change-Wettbewerbs,ORG,0.7,0.0,de,1
-COLOMBO,COLOMBO,ORG,0.7,0.0,de,1
-Sprudeltee-Kollek…,Sprudeltee-Kollek…,ORG,0.0,0.0,de,1
-AFP,AFP,ORG,0.0,0.0,de,1
-EU-Ebene,EU-Ebene,ORG,0.7,0.0,de,1
-Nir Oz,Nir Oz,ORG,0.0,0.0,de,1
-Europäische Zentralbank,Europäische Zentralbank,ORG,0.0,0.0,de,1
-Klingbeil,Klingbeil,ORG,0.0,0.0,de,1
-Russland ++++ Ukraine,Russland ++++ Ukraine,ORG,-0.07500000000000001,0.0,de,1
-EZB,EZB,ORG,1.0,0.0,de,1
-Deutschland u… Deutschland,Deutschland u… Deutschland,ORG,0.0,0.0,de,1
-IWF,IWF,ORG,-0.7,0.0,de,1
-Herstell…,Herstell…,ORG,0.0,0.0,de,1
-Herr Minister Wadephul,Herr Minister Wadephul,ORG,0.0,0.0,de,1
-Weimarer Republik,Weimarer Republik,ORG,0.0,0.0,de,1
-Deutschen Wetterdienstes,Deutschen Wetterdienstes,ORG,0.0,0.0,de,1
-katholischen Kirche,katholischen Kirche,ORG,0.0,0.0,de,1
-gehö…,gehö…,ORG,0.0,0.0,de,1
+Frankfurter Allgemeine Zeitung,Frankfurter Allgemeine Zeitung,ORG,0.0,0.0,de,1
+ASSOCIATED,ASSOCIATED,ORG,0.0,0.0,de,1
+SK Hynix,SK Hynix,ORG,-0.7,0.0,de,1
+KI-Aktien,KI-Aktien,ORG,0.0,0.0,de,1
+norwegischen Rundfunk,norwegischen Rundfunk,ORG,0.0,0.0,de,1
+US-Flugzeug,US-Flugzeug,ORG,0.7,0.0,de,1
+US-Marine,US-Marine,ORG,0.0,0.0,de,1
+Reformen ++ Vereitelter Anschlag,Reformen ++ Vereitelter Anschlag,ORG,0.0,0.0,de,1
+britischen Regierung,britischen Regierung,ORG,-0.7,0.0,de,1
+Stocktrek Images,Stocktrek Images,ORG,0.0,0.0,de,1
+US-Sonde…,US-Sonde…,ORG,0.0,0.0,de,1
+di…,di…,ORG,0.0,0.0,de,1
+SpaceX-Chef Musk,SpaceX-Chef Musk,ORG,0.0,0.0,de,1
+Demokratische Volksrepublik…,Demokratische Volksrepublik…,ORG,0.35,0.0,de,1
+Photo/Julia Demaree Nikhinson,Photo/Julia Demaree Nikhinson,ORG,0.0,0.0,de,1
+Verwirrsp…,Verwirrsp…,ORG,0.0,0.0,de,1
+Kommunikationssystems +++ Selenskyj,Kommunikationssystems +++ Selenskyj,ORG,0.0,0.0,de,1
+Deutschen Wett,Deutschen Wett,ORG,0.0,0.0,de,1
+Rumänische F-16-Kampfjets,Rumänische F-16-Kampfjets,ORG,0.0,0.0,de,1
+Rumänische F-16-Kampfflugzeuge,Rumänische F-16-Kampfflugzeuge,ORG,0.0,0.0,de,1
+Vertrauenskr…,Vertrauenskr…,ORG,0.0,0.0,de,1
 STRG_F …,STRG_F …,ORG,0.0,0.0,de,1
 EU-Topf,EU-Topf,ORG,0.5,0.0,de,1
 UK Green Party,UK Green Party,ORG,0.0,0.0,de,1
 britischen Grünen,britischen Grünen,ORG,0.0,0.0,de,1
-vorüberge…,vorüberge…,ORG,0.0,0.0,de,1
+IWF,IWF,ORG,-0.7,0.0,de,1
+Weltbank,Weltbank,ORG,-0.7,0.0,de,1
+MELDUNGEN POLIZEI,MELDUNGEN POLIZEI,ORG,0.0,0.0,de,1
+Drohnenangriffe,Drohnenangriffe,ORG,0.0,0.0,de,1
+Irans Regierung,Irans Regierung,ORG,-1.0,0.0,de,1
+Besatzun…,Besatzun…,ORG,0.0,0.0,de,1
+Iceye,Iceye,ORG,0.0,0.0,de,1
+Russland-Bild,Russland-Bild,ORG,1.0,0.0,de,1
+uk…,uk…,ORG,0.0,0.0,de,1
+Radiant World,Radiant World,ORG,0.0,0.0,de,1
+voranzutr…,voranzutr…,ORG,-0.7,0.0,de,1
+Russlands,Russlands,ORG,0.0,0.0,de,1
+ukrainische Marine,ukrainische Marine,ORG,0.0,0.0,de,1
+Luftwaffe,Luftwaffe,ORG,0.0,0.0,de,1
+get…,get…,ORG,0.0,0.0,de,1
+US-Außenminister,US-Außenminister,ORG,0.0,0.0,de,1
+Selenskyj +++ Trump,Selenskyj +++ Trump,ORG,0.0,0.0,de,1
+Will Russland,Will Russland,ORG,0.0,0.0,de,1
+Russland +++,Russland +++,ORG,0.0,0.0,de,1
+Onlinebank Revolut,Onlinebank Revolut,ORG,0.0,0.0,de,1
+Griechenland,Griechenland,ORG,0.0,0.0,de,1
+Neobank Revolut,Neobank Revolut,ORG,1.0,0.0,de,1
+Grenze +++,Grenze +++,ORG,0.0,0.0,de,1
+Saudi-Arabien +++,Saudi-Arabien +++,ORG,0.0,0.0,de,1
+US-Senatoren,US-Senatoren,ORG,0.0,0.0,de,1
+Nato Support and Procurement Agency,Nato Support and Procurement Agency,ORG,0.0,0.0,de,1
+NSPA,NSPA,ORG,0.0,0.0,de,1
+Weltfußball…,Weltfußball…,ORG,0.0,0.0,de,1
+Tätern,Tätern,ORG,0.0,0.0,de,1
+US-Rüstungskonzern,US-Rüstungskonzern,ORG,0.0,0.0,de,1
+F-16-Version,F-16-Version,ORG,0.0,0.0,de,1
+Freitag morgen,Freitag morgen,ORG,0.0,0.0,de,1
+israelische Regierung,israelische Regierung,ORG,0.0,0.0,de,1
+zugl…,zugl…,ORG,0.0,0.0,de,1
+pi…,pi…,ORG,0.0,0.0,de,1
+Azhari TV,Azhari TV,ORG,0.0,0.0,de,1
+ägyptischen Fernsehen,ägyptischen Fernsehen,ORG,0.0,0.0,de,1
+Instag…,Instag…,ORG,0.0,0.0,de,1
+Right Livelihood Award,Right Livelihood Award,ORG,0.0,0.0,de,1
+KI-Konzernen,KI-Konzernen,ORG,0.0,0.0,de,1
+Hamas-Angrif…,Hamas-Angrif…,ORG,0.0,0.0,de,1
+Te…,Te…,ORG,0.0,0.0,de,1
+russischen Gesellschaft Rasperia,russischen Gesellschaft Rasperia,ORG,0.7,0.0,de,1
+Raiffeisen Bank International,Raiffeisen Bank International,ORG,0.7,0.0,de,1
+österreichischen…,österreichischen…,ORG,0.0,0.0,de,1
+Istanbul +++,Istanbul +++,ORG,0.0,0.0,de,1
+ungewö…,ungewö…,ORG,0.0,0.0,de,1
+Helsing,Helsing,ORG,0.15000000000000002,0.0,de,1
+EU“,EU“,ORG,0.0,0.0,de,1
+Internes Papier,Internes Papier,ORG,1.0,0.0,de,1
+Außenministerium,Außenministerium,ORG,0.0,0.0,de,1
+zut…,zut…,ORG,0.0,0.0,de,1
+Ru…,Ru…,ORG,0.0,0.0,de,1
+Europäischen Union heuer,Europäischen Union heuer,ORG,0.0,0.0,de,1
+drastis…,drastis…,ORG,0.0,0.0,de,1
+IMAGO/ZUMA Press…,IMAGO/ZUMA Press…,ORG,0.0,0.0,de,1
+Lan…,Lan…,ORG,0.0,0.0,de,1
+Sipa USA,Sipa USA,ORG,0.0,0.0,de,1
+Sanktionspake…,Sanktionspake…,ORG,0.0,0.0,de,1
+sic,sic,ORG,0.0,0.0,de,1
+Hells Angels,Hells Angels,ORG,0.7,0.0,de,1
+Ges…,Ges…,ORG,1.0,0.0,de,1
+PTBS,PTBS,ORG,-1.0,0.0,de,1
+Verteidigungsministerium,Verteidigungsministerium,ORG,0.0,0.0,de,1
+US-Sondergesandten,US-Sondergesandten,ORG,0.0,0.0,de,1
+Right Livelihood Stiftung,Right Livelihood Stiftung,ORG,0.0,0.0,de,1
+Kre…,Kre…,ORG,0.0,0.0,de,1
+ASSOCIATED PRESS,ASSOCIATED PRESS,ORG,0.0,0.0,de,1
+Die europäische Alternative zu Starlink,Die europäische Alternative zu Starlink,ORG,0.0,0.0,de,1
+Nobu,Nobu,ORG,-0.7,0.0,de,1
+YONHAPNEWS AGENCY,YONHAPNEWS AGENCY,ORG,0.0,0.0,de,1
+Atomprogramms,Atomprogramms,ORG,0.0,0.0,de,1

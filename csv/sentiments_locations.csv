@@ -1,1504 +1,1106 @@
 ,phrase,label,sentiment,subjectivity,language,count
-Russland,Russland,LOC,-0.004075774971297374,0.051913509376195946,de,871
-Ukraine,Ukraine,LOC,0.019841269841269837,0.035135135135135144,de,777
-Berlin,Berlin,LOC,-0.010166177908113392,0.02150537634408602,de,341
-USA,USA,LOC,-0.0166015625,0.07421875,de,256
-Moskau,Moskau,LOC,-0.08657965194109772,0.015327978580990628,de,249
-Deutschland,Deutschland,LOC,0.03855013550135502,0.06233062330623306,de,246
+Russland,Russland,LOC,0.0010907003444316716,0.05398009950248756,de,871
+Ukraine,Ukraine,LOC,0.018385477018153722,0.04606025492468135,de,863
+Berlin,Berlin,LOC,0.00202169625246548,0.021696252465483234,de,338
+USA,USA,LOC,-0.012845849802371542,0.07509881422924901,de,253
+Moskau,Moskau,LOC,-0.08051128818061092,0.023173970783532536,de,251
+Deutschland,Deutschland,LOC,0.035850340136054426,0.07482993197278913,de,245
+Kiew,Kiew,LOC,-0.08399014778325123,0.027093596059113302,de,203
 Israel,Israel,LOC,-0.0225,0.024,de,200
-Europa,Europa,LOC,-0.035359116022099436,0.09079189686924494,de,181
-Kiew,Kiew,LOC,-0.06731843575418994,0.025139664804469275,de,179
-Russlands,Russlands,LOC,-0.030633802816901406,0.02464788732394366,de,142
-US-Präsident,US-Präsident,LOC,0.024193548387096774,0.012096774193548387,de,124
-Sibirien,Sibirien,LOC,-0.061009174311926595,0.045871559633027525,de,109
-China,China,LOC,0.08080808080808081,0.015151515151515152,de,99
-Polen,Polen,LOC,0.013230240549828173,0.02577319587628866,de,97
-Oleschky,Oleschky,LOC,-0.0651685393258427,0.06179775280898876,de,89
-Sachsen-Anhalt,Sachsen-Anhalt,LOC,0.14938271604938272,0.030864197530864196,de,81
-Frankreich,Frankreich,LOC,0.08513513513513513,0.02702702702702703,de,74
-New York,New York,LOC,0.01301369863013698,0.0547945205479452,de,73
+Europa,Europa,LOC,-0.03920454545454544,0.09090909090909091,de,176
+Russlands,Russlands,LOC,-0.007843137254901959,0.03594771241830065,de,153
+US-Präsident,US-Präsident,LOC,0.05583333333333334,0.029166666666666667,de,120
+Sibirien,Sibirien,LOC,-0.07815533980582524,0.04854368932038835,de,103
+China,China,LOC,0.09849999999999999,0.015,de,100
+Polen,Polen,LOC,0.0060763888888888855,0.026041666666666668,de,96
+Oleschky,Oleschky,LOC,-0.06744186046511627,0.06395348837209303,de,86
+Sachsen-Anhalt,Sachsen-Anhalt,LOC,0.1475609756097561,0.03048780487804878,de,82
+Frankreich,Frankreich,LOC,0.10555555555555557,0.027777777777777776,de,72
+Kreml,Kreml,LOC,-0.10588235294117646,0.04411764705882353,de,68
 Ostsee,Ostsee,LOC,0.06470588235294115,0.0,de,68
-Kreml,Kreml,LOC,-0.048484848484848485,0.045454545454545456,de,66
-Kaliningrad,Kaliningrad,LOC,0.07833333333333334,0.11666666666666667,de,60
-Iran,Iran,LOC,-0.016363636363636365,0.0,de,55
-Kyjiw,Kyjiw,LOC,0.037735849056603765,0.0,de,53
-Afrika,Afrika,LOC,0.07211538461538461,0.04743589743589744,de,52
-Washington,Washington,LOC,-0.0196078431372549,0.0196078431372549,de,51
+New York,New York,LOC,0.01893939393939393,0.06060606060606061,de,66
+Kaliningrad,Kaliningrad,LOC,0.084375,0.109375,de,64
+Kyjiw,Kyjiw,LOC,0.05294117647058822,0.0,de,51
+Washington,Washington,LOC,0.019607843137254895,0.0196078431372549,de,51
+Iran,Iran,LOC,0.0020408163265306094,0.0,de,49
 Großbritannien,Großbritannien,LOC,0.0013888888888888794,0.08333333333333333,de,48
-Union,Union,LOC,-0.026811594202898553,0.0,de,46
+Belarus,Belarus,LOC,-0.034374999999999996,0.010416666666666666,de,48
+Afrika,Afrika,LOC,0.048958333333333326,0.051388888888888894,de,48
 Abu Dhabi,Abu Dhabi,LOC,0.051086956521739134,0.05434782608695652,de,46
-Krim-Brücke,Krim-Brücke,LOC,0.01097560975609756,0.0,de,41
+Union,Union,LOC,-0.026811594202898553,0.0,de,46
+Krim-Brücke,Krim-Brücke,LOC,0.032222222222222215,0.0,de,45
+Pakistan,Pakistan,LOC,0.14204545454545456,0.011363636363636364,de,44
+Saporischschja,Saporischschja,LOC,-0.2154761904761904,0.011904761904761904,de,42
 Südkorea,Südkorea,LOC,0.017886178861788615,0.07317073170731707,de,41
-…,…,LOC,-0.01875000000000001,0.0375,de,40
+…,…,LOC,0.018292682926829267,0.024390243902439025,de,41
+den USA,den USA,LOC,0.021052631578947368,0.013157894736842105,de,38
 Irkutsk,Irkutsk,LOC,-0.4243243243243243,0.05405405405405406,de,37
-den USA,den USA,LOC,0.022857142857142857,0.014285714285714285,de,35
-St. Petersburg,St. Petersburg,LOC,0.10294117647058823,0.23529411764705882,de,34
-Belarus,Belarus,LOC,-0.07941176470588236,0.0,de,34
-Saporischschja,Saporischschja,LOC,-0.3151515151515151,0.0,de,33
-Brüssel,Brüssel,LOC,-0.053125,0.03125,de,32
-Asien,Asien,LOC,0.02812500000000001,0.0625,de,32
-Dnipro,Dnipro,LOC,-0.020833333333333336,0.015625,de,32
+Dnipro,Dnipro,LOC,0.0009803921568627416,0.014705882352941176,de,34
+Afghanistan,Afghanistan,LOC,0.042647058823529406,0.04411764705882353,de,34
+Brüssel,Brüssel,LOC,-0.020588235294117647,0.029411764705882353,de,34
+St. Petersburg,St. Petersburg,LOC,0.109375,0.25,de,32
+Türkei,Türkei,LOC,0.02258064516129032,0.03225806451612903,de,31
 Nordkorea,Nordkorea,LOC,-0.04032258064516129,0.04838709677419355,de,31
-Türkei,Türkei,LOC,0.02413793103448276,0.034482758620689655,de,29
-Lettland,Lettland,LOC,0.06666666666666667,0.0,de,28
-Finnland,Finnland,LOC,0.04285714285714285,0.017857142857142856,de,28
-Europas,Europas,LOC,0.1910714285714286,0.07142857142857142,de,28
-Litauen,Litauen,LOC,0.022222222222222227,0.0,de,27
-Afghanistan,Afghanistan,LOC,0.05576923076923076,0.019230769230769232,de,26
-Oslo,Oslo,LOC,0.11538461538461539,0.0,de,26
+Lettland,Lettland,LOC,0.027956989247311822,0.0,de,31
+Litauen,Litauen,LOC,0.041935483870967745,0.06451612903225806,de,31
+Asien,Asien,LOC,0.006451612903225805,0.06451612903225806,de,31
+Finnland,Finnland,LOC,0.06551724137931032,0.017241379310344827,de,29
+Stadt,Stadt,LOC,-0.09642857142857143,0.0,de,28
+Indien,Indien,LOC,0.23214285714285715,0.07142857142857142,de,28
+Serbien,Serbien,LOC,-0.10714285714285714,0.0,de,28
+Schweiz,Schweiz,LOC,-0.018749999999999996,0.05357142857142857,de,28
 Estland,Estland,LOC,-0.038461538461538464,0.0,de,26
-Spanien,Spanien,LOC,-0.022916666666666665,0.0,de,24
-Stadt,Stadt,LOC,-0.1125,0.0,de,24
-Privacy Center,Privacy Center,LOC,0.0,0.0,de,24
-Deutschlands,Deutschlands,LOC,-0.04347826086956521,0.010869565217391304,de,23
-Istanbul,Istanbul,LOC,0.09130434782608694,0.0,de,23
+Oslo,Oslo,LOC,0.11538461538461539,0.0,de,26
+Europas,Europas,LOC,0.17884615384615385,0.07692307692307693,de,26
+Spanien,Spanien,LOC,0.018000000000000002,0.0,de,25
+Privacy Center,Privacy Center,LOC,0.0,0.0,de,22
 Lungenpest,Lungenpest,LOC,-0.3181818181818182,0.0,de,22
-Schweiz,Schweiz,LOC,-0.0715909090909091,0.045454545454545456,de,22
-Brandenburg,Brandenburg,LOC,0.09090909090909091,0.0,de,22
-Hamburg,Hamburg,LOC,0.10909090909090909,0.0,de,22
-Australien,Australien,LOC,-0.08,0.175,de,20
-London,London,LOC,0.021052631578947364,0.0,de,19
-Staaten,Staaten,LOC,0.0611111111111111,0.16666666666666666,de,18
-Pakistan,Pakistan,LOC,0.09722222222222222,0.027777777777777776,de,18
+Deutschlands,Deutschlands,LOC,-0.09523809523809522,0.011904761904761904,de,21
+Brandenburg,Brandenburg,LOC,0.10526315789473684,0.0,de,19
+Istanbul,Istanbul,LOC,0.07368421052631578,0.0,de,19
+US-Regierung,US-Regierung,LOC,-0.07222222222222223,0.0,de,18
+Saudi-Arabien,Saudi-Arabien,LOC,0.1388888888888889,0.0,de,18
+München,München,LOC,0.0,0.0,de,18
+Hamburg,Hamburg,LOC,0.05555555555555555,0.0,de,18
+Miami,Miami,LOC,-0.01666666666666667,0.05555555555555555,de,18
+London,London,LOC,-0.058823529411764705,0.0,de,17
 Straße von Hormus,Straße von Hormus,LOC,0.02352941176470588,0.0,de,17
-München,München,LOC,0.058823529411764705,0.0,de,17
-Moldau,Moldau,LOC,0.08823529411764706,0.029411764705882353,de,17
-Riad,Riad,LOC,-0.0625,0.0,de,16
-Schwarzen Meer,Schwarzen Meer,LOC,0.2625,0.0,de,16
-Paris,Paris,LOC,0.15000000000000002,0.0625,de,16
-Selenskyj,Selenskyj,LOC,0.0875,0.0625,de,16
-Italien,Italien,LOC,0.125,0.0,de,16
-US-Regierung,US-Regierung,LOC,-0.08125,0.0,de,16
-Wien,Wien,LOC,-0.10625,0.0,de,16
+Paris,Paris,LOC,0.14117647058823532,0.058823529411764705,de,17
+Wien,Wien,LOC,-0.09999999999999999,0.0,de,17
+Dänemark,Dänemark,LOC,0.1411764705882353,0.0,de,17
+Schwarzen Meer,Schwarzen Meer,LOC,0.19705882352941176,0.0,de,17
+Peking,Peking,LOC,0.3125,0.0,de,16
+Staaten,Staaten,LOC,0.024999999999999994,0.1875,de,16
+Landes,Landes,LOC,0.06874999999999999,0.0,de,16
 Eritrea,Eritrea,LOC,-0.0625,0.0,de,16
-Äthiopien,Äthiopien,LOC,-0.06666666666666667,0.0,de,15
-Dänemark,Dänemark,LOC,0.11333333333333333,0.0,de,15
 Tel Aviv,Tel Aviv,LOC,-0.020000000000000004,0.0,de,15
-Indien,Indien,LOC,0.22666666666666666,0.13333333333333333,de,15
+Äthiopien,Äthiopien,LOC,-0.06666666666666667,0.0,de,15
+Australien,Australien,LOC,-0.10666666666666667,0.23333333333333334,de,15
+Österreich,Österreich,LOC,-0.020000000000000004,0.0,de,15
 Japan,Japan,LOC,0.04666666666666666,0.2,de,15
-Saudi-Arabien,Saudi-Arabien,LOC,0.06333333333333332,0.0,de,15
-Trump,Trump,LOC,-0.04666666666666666,0.06666666666666667,de,15
+Riad,Riad,LOC,-0.07142857142857142,0.0,de,14
+Krim,Krim,LOC,0.07857142857142856,0.14285714285714285,de,14
+Moldau,Moldau,LOC,0.10714285714285714,0.03571428571428571,de,14
 Mittelmeer,Mittelmeer,LOC,0.060714285714285714,0.0,de,14
 Griechenland,Griechenland,LOC,0.14999999999999997,0.0,de,14
-Krim,Krim,LOC,0.0846153846153846,0.15384615384615385,de,13
-Landes,Landes,LOC,-0.02307692307692308,0.0,de,13
+Selenskyj,Selenskyj,LOC,0.09999999999999999,0.07142857142857142,de,14
+Kuba,Kuba,LOC,0.1423076923076923,0.0,de,13
+Charkiw,Charkiw,LOC,-0.35,0.0,de,13
 Seoul,Seoul,LOC,-0.06923076923076922,0.038461538461538464,de,13
-Brasilien,Brasilien,LOC,0.17820512820512818,0.10256410256410256,de,13
-Kanada,Kanada,LOC,0.39230769230769236,0.0,de,13
-Cherson,Cherson,LOC,-0.22051282051282048,0.0641025641025641,de,13
-Leipzig,Leipzig,LOC,-0.10769230769230768,0.0,de,13
-Finnischen Meerbusen,Finnischen Meerbusen,LOC,-0.08333333333333333,0.0,de,12
-Rom,Rom,LOC,0.16666666666666666,0.0,de,12
 Israels,Israels,LOC,-0.08333333333333333,0.08333333333333333,de,12
-Peking,Peking,LOC,0.25,0.0,de,12
-Österreich,Österreich,LOC,0.05833333333333333,0.0,de,12
-Kabul,Kabul,LOC,-0.08333333333333333,0.0,de,12
+Leipzig,Leipzig,LOC,-0.11666666666666665,0.0,de,12
+Brasilien,Brasilien,LOC,0.19305555555555554,0.027777777777777776,de,12
+Italien,Italien,LOC,0.16666666666666666,0.0,de,12
 Afrikas,Afrikas,LOC,0.2125,0.041666666666666664,de,12
-Landtag,Landtag,LOC,0.0,0.09090909090909091,de,11
-Libyen,Libyen,LOC,-0.12727272727272726,0.0,de,11
-Irland,Irland,LOC,0.07727272727272727,0.0,de,11
-Warschau,Warschau,LOC,0.09090909090909091,0.0,de,11
-Münster,Münster,LOC,-0.09090909090909091,0.0,de,11
+Trump,Trump,LOC,-0.05833333333333333,0.08333333333333333,de,12
+Kabul,Kabul,LOC,-0.08333333333333333,0.0,de,12
+Finnischen Meerbusen,Finnischen Meerbusen,LOC,-0.08333333333333333,0.0,de,12
+Irland,Irland,LOC,0.07083333333333333,0.0,de,12
 US-Präsidenten,US-Präsidenten,LOC,0.18181818181818182,0.09090909090909091,de,11
-Kuba,Kuba,LOC,-0.015000000000000003,0.0,de,10
-Brand,Brand,LOC,0.1,0.0,de,10
-Moskaus,Moskaus,LOC,0.034999999999999996,0.15,de,10
-Briten,Briten,LOC,0.0,0.0,de,10
-Gazastreifen,Gazastreifen,LOC,-0.43,0.0,de,10
+Rom,Rom,LOC,0.18181818181818182,0.0,de,11
+Münster,Münster,LOC,-0.09090909090909091,0.0,de,11
+Cherson,Cherson,LOC,-0.07878787878787878,0.07575757575757575,de,11
+Libyen,Libyen,LOC,-0.12727272727272726,0.0,de,11
+Warschau,Warschau,LOC,0.09090909090909091,0.0,de,11
 Athen,Athen,LOC,-0.22666666666666666,0.0,de,10
-Jemen,Jemen,LOC,-0.06000000000000001,0.0,de,10
-Westjordanland,Westjordanland,LOC,-0.07777777777777778,0.0,de,9
-Indonesien,Indonesien,LOC,-0.1111111111111111,0.0,de,9
-Shenzhen,Shenzhen,LOC,0.22777777777777775,0.05555555555555555,de,9
-Rumänien,Rumänien,LOC,-0.01666666666666667,0.0,de,9
-Singapur,Singapur,LOC,0.1111111111111111,0.3333333333333333,de,9
-Bulgarien,Bulgarien,LOC,0.07777777777777778,0.0,de,9
-Odessa,Odessa,LOC,0.0,0.0,de,9
-Serbien,Serbien,LOC,0.0,0.0,de,9
-Montenegro,Montenegro,LOC,0.0,0.0,de,9
-Behördenangaben,Behördenangaben,LOC,-0.6055555555555556,0.0,de,9
-Weißen Haus,Weißen Haus,LOC,0.03888888888888889,0.05555555555555555,de,9
+Gazastreifen,Gazastreifen,LOC,-0.43,0.0,de,10
+Brand,Brand,LOC,0.1,0.0,de,10
+Behördenangaben,Behördenangaben,LOC,-0.7,0.0,de,10
+Weltverband,Weltverband,LOC,0.0,0.0,de,10
+Briten,Briten,LOC,0.0,0.0,de,10
+Norwegen,Norwegen,LOC,0.41,0.0,de,10
+Amerikaner,Amerikaner,LOC,0.16499999999999998,0.05,de,10
+Odessa,Odessa,LOC,0.0,0.0,de,10
+Moskaus,Moskaus,LOC,0.03888888888888889,0.05555555555555555,de,9
 Gaza,Gaza,LOC,-0.1111111111111111,0.2222222222222222,de,9
-Schweden,Schweden,LOC,0.26666666666666666,0.1111111111111111,de,9
-Nato-Staaten,Nato-Staaten,LOC,0.125,0.0,de,8
-Frankfurt,Frankfurt,LOC,0.175,0.125,de,8
-Amerikaner,Amerikaner,LOC,-0.04375,0.0625,de,8
-Norwegen,Norwegen,LOC,0.5125,0.0,de,8
-Kiews,Kiews,LOC,-0.04375,0.0625,de,8
-Kremlchef,Kremlchef,LOC,0.037500000000000006,0.0,de,8
+Jemen,Jemen,LOC,-0.06666666666666668,0.0,de,9
+Westjordanland,Westjordanland,LOC,-0.07777777777777778,0.0,de,9
+Shenzhen,Shenzhen,LOC,0.22777777777777775,0.05555555555555555,de,9
+Montenegro,Montenegro,LOC,0.0,0.0,de,9
+Bayern,Bayern,LOC,-0.07777777777777778,0.0,de,9
+Belgrad,Belgrad,LOC,0.04444444444444443,0.0,de,9
+Singapur,Singapur,LOC,0.1111111111111111,0.3333333333333333,de,9
+Russen,Russen,LOC,-0.30000000000000004,0.0,de,9
+Putins,Putins,LOC,0.0875,0.0,de,8
+Kanada,Kanada,LOC,0.42500000000000004,0.0,de,8
 Hamas,Hamas,LOC,0.125,0.0,de,8
-Charkiw,Charkiw,LOC,-0.4625,0.0,de,8
-Weiße Haus,Weiße Haus,LOC,-0.1625,0.0,de,8
+Nato-Staaten,Nato-Staaten,LOC,0.125,0.0,de,8
+Bulgarien,Bulgarien,LOC,0.0875,0.0,de,8
+Frankfurt,Frankfurt,LOC,0.175,0.125,de,8
+Florida,Florida,LOC,0.175,0.0,de,8
+Rumänien,Rumänien,LOC,-0.018750000000000003,0.0,de,8
+Slowakei,Slowakei,LOC,0.32499999999999996,0.0,,8
+England,England,LOC,0.0875,0.0,de,8
+Landtag,Landtag,LOC,0.0,0.125,de,8
+Kremlchef,Kremlchef,LOC,0.037500000000000006,0.0,de,8
 Tigray,Tigray,LOC,0.32916666666666666,0.08333333333333333,de,8
-Weltverband,Weltverband,LOC,0.0,0.0,de,8
-Russen,Russen,LOC,-0.2125,0.0,de,8
-UN-Generaldebatte,UN-Generaldebatte,LOC,0.0,0.0,de,7
-Slowakei,Slowakei,LOC,0.0,0.0,de,7
-Georgien,Georgien,LOC,-0.14285714285714285,0.0,de,7
 Stockholm,Stockholm,LOC,0.19999999999999998,0.0,de,7
 Libanon,Libanon,LOC,-0.2857142857142857,0.0,de,7
-US-Außenminister,US-Außenminister,LOC,-0.12142857142857143,0.0,de,7
-Panama,Panama,LOC,0.19999999999999996,0.08571428571428572,de,7
-England,England,LOC,0.09999999999999999,0.0,de,7
-Flughafen,Flughafen,LOC,-0.2857142857142857,0.0,de,7
-Frontstadt,Frontstadt,LOC,0.14285714285714285,0.0,de,7
-Quarantäne,Quarantäne,LOC,-0.14285714285714285,0.0,de,7
-Ägypten,Ägypten,LOC,0.0,0.0,de,7
-Fairford,Fairford,LOC,0.0,0.0,de,7
-Grönland,Grönland,LOC,0.09999999999999999,0.0,de,7
-Togo,Togo,LOC,0.39999999999999997,0.0,de,7
 Ostseeraum,Ostseeraum,LOC,0.0,0.0,de,7
-Todesfall,Todesfall,LOC,0.0,0.14285714285714285,de,7
 Senegal,Senegal,LOC,-0.18571428571428572,0.0,de,7
-Vereinigten Staaten,Vereinigten Staaten,LOC,0.11666666666666665,0.16666666666666666,de,6
-Nigeria,Nigeria,LOC,0.0,0.0,de,6
-Neuseeland,Neuseeland,LOC,-0.16666666666666666,0.0,de,6
-Miami,Miami,LOC,0.11666666666666665,0.0,de,6
-Chinas,Chinas,LOC,-0.19166666666666665,0.16666666666666666,de,6
+Flughafen,Flughafen,LOC,-0.2857142857142857,0.0,de,7
+Quarantäne,Quarantäne,LOC,-0.14285714285714285,0.0,de,7
+Togo,Togo,LOC,0.39999999999999997,0.0,de,7
+Georgien,Georgien,LOC,-0.14285714285714285,0.0,de,7
+Ägypten,Ägypten,LOC,0.0,0.0,de,7
+Vereinigten Staaten,Vereinigten Staaten,LOC,0.09999999999999999,0.14285714285714285,de,7
+Weißen Haus,Weißen Haus,LOC,0.19285714285714287,0.07142857142857142,de,7
+Weiße Haus,Weiße Haus,LOC,-0.18571428571428572,0.0,de,7
+Todesfall,Todesfall,LOC,0.0,0.14285714285714285,de,7
+Fairford,Fairford,LOC,0.0,0.0,de,7
+Frontstadt,Frontstadt,LOC,0.14285714285714285,0.0,de,7
+Panama,Panama,LOC,0.19999999999999996,0.08571428571428572,de,7
+US-Außenminister,US-Außenminister,LOC,-0.12142857142857143,0.0,de,7
+Chinas,Chinas,LOC,-0.16428571428571428,0.14285714285714285,de,7
 Ukraine-Gesprächen,Ukraine-Gesprächen,LOC,0.0,0.0,de,6
-Indischen Ozean,Indischen Ozean,LOC,-0.4666666666666666,0.0,de,6
-Bayern,Bayern,LOC,0.05000000000000001,0.0,de,6
-Nato-Gebiet,Nato-Gebiet,LOC,0.16666666666666666,0.0,de,6
-Jakarta,Jakarta,LOC,0.0,0.0,de,6
-Teheran,Teheran,LOC,-0.16666666666666666,0.0,de,6
-Sri Lanka,Sri Lanka,LOC,0.45,0.0,de,6
-Sachsen,Sachsen,LOC,0.0,0.0,de,6
-Mecklenburg-Vorpommern,Mecklenburg-Vorpommern,LOC,0.0,0.0,de,6
+Schweden,Schweden,LOC,0.11666666666666665,0.16666666666666666,de,6
 Ruanda,Ruanda,LOC,-0.3333333333333333,0.0,de,6
-Donezk,Donezk,LOC,0.16666666666666666,0.0,de,6
+Magdeburg,Magdeburg,LOC,-0.3333333333333333,0.0,de,6
+Nigeria,Nigeria,LOC,0.0,0.0,de,6
 Antalya,Antalya,LOC,-0.16666666666666666,0.16666666666666666,de,6
-Südafrika,Südafrika,LOC,0.0,0.2,de,5
-Guinea-Bissau,Guinea-Bissau,LOC,0.2,0.0,de,5
-Atlantik,Atlantik,LOC,0.6199999999999999,0.0,de,5
-Portugal,Portugal,LOC,0.54,0.0,de,5
-Starlink-Station,Starlink-Station,LOC,-0.45999999999999996,0.0,de,5
-Hebron,Hebron,LOC,0.0,0.0,de,5
-Dubai,Dubai,LOC,-0.2,0.0,de,5
-Flughafen BER,Flughafen BER,LOC,0.0,0.2,de,5
-d…,d…,LOC,0.2,0.0,de,5
-Oleschki,Oleschki,LOC,0.2,0.0,de,5
-Bulgariens,Bulgariens,LOC,0.13999999999999999,0.0,de,5
-Nord-,Nord-,LOC,0.13999999999999999,0.0,de,5
-Landtag von Sachsen-Anhalt,Landtag von Sachsen-Anhalt,LOC,-0.16999999999999998,0.0,de,5
-Kraft,Kraft,LOC,0.0,0.0,de,5
-Kenia,Kenia,LOC,0.33999999999999997,0.2,de,5
-US-Amerikaner,US-Amerikaner,LOC,0.8,0.06666666666666667,de,5
+Barič,Barič,LOC,0.0,0.0,de,6
+Indischen Ozean,Indischen Ozean,LOC,-0.4666666666666666,0.0,de,6
+Kiews,Kiews,LOC,-0.05833333333333333,0.08333333333333333,de,6
+Teheran,Teheran,LOC,-0.16666666666666666,0.0,de,6
+Neuseeland,Neuseeland,LOC,-0.16666666666666666,0.0,de,6
 Madrid,Madrid,LOC,0.0,0.0,de,5
-Tag,Tag,LOC,0.0,0.0,de,5
-Pazifik,Pazifik,LOC,0.27999999999999997,0.0,de,5
-Olympia,Olympia,LOC,0.0,0.0,de,5
-Schelechow,Schelechow,LOC,-0.8,0.0,de,5
-BND-Chef,BND-Chef,LOC,-0.16999999999999998,0.0,de,5
-Magdeburg,Magdeburg,LOC,-0.2,0.0,de,5
+Landtag von Sachsen-Anhalt,Landtag von Sachsen-Anhalt,LOC,-0.16999999999999998,0.0,de,5
 Südbrücke,Südbrücke,LOC,0.13999999999999999,0.0,de,5
-Huthis,Huthis,LOC,0.0,0.0,de,5
+Oleschki,Oleschki,LOC,0.2,0.0,de,5
+Südafrika,Südafrika,LOC,0.0,0.2,de,5
+Nord-,Nord-,LOC,0.13999999999999999,0.0,de,5
+Grönland,Grönland,LOC,0.13999999999999999,0.0,de,5
+Kertsch-Brücke,Kertsch-Brücke,LOC,-0.06000000000000001,0.0,de,5
+Tag,Tag,LOC,0.0,0.0,de,5
+Kenia,Kenia,LOC,0.33999999999999997,0.2,de,5
+Portugal,Portugal,LOC,0.54,0.0,de,5
 Beirut,Beirut,LOC,-0.26,0.0,de,5
-Karibik,Karibik,LOC,-0.16666666666666669,0.06666666666666667,de,5
-Putins,Putins,LOC,0.13999999999999999,0.0,de,5
+Flughafen BER,Flughafen BER,LOC,0.0,0.2,de,5
+Starlink-Station,Starlink-Station,LOC,-0.45999999999999996,0.0,de,5
+Nato-Gebiet,Nato-Gebiet,LOC,0.2,0.0,de,5
+Olympia,Olympia,LOC,0.0,0.0,de,5
 Sicherheitsgründen,Sicherheitsgründen,LOC,0.0,0.0,de,5
-Artemis II,Artemis II,LOC,0.0,0.0,de,4
-Ceuta,Ceuta,LOC,0.5249999999999999,0.0,de,4
-Bund,Bund,LOC,0.0,0.25,de,4
-Starlink,Starlink,LOC,-0.07500000000000001,0.0,de,4
-Suwałki-Korridor,Suwałki-Korridor,LOC,0.0,0.0,de,4
-Bundesrepublik,Bundesrepublik,LOC,0.0,0.0,de,4
-Tokio,Tokio,LOC,0.25,0.0,de,4
-Hamburgs,Hamburgs,LOC,-0.5249999999999999,0.0,de,4
-Land,Land,LOC,0.175,0.0,de,4
-Äthiopiens,Äthiopiens,LOC,0.4083333333333333,0.16666666666666666,de,4
-Belgien,Belgien,LOC,-0.175,0.0,de,4
-Oberste Gericht,Oberste Gericht,LOC,0.0,0.0,de,4
-Estlands,Estlands,LOC,-0.2125,0.0,de,4
-Bahamas,Bahamas,LOC,0.175,0.0,de,4
-Baltijsk,Baltijsk,LOC,-0.7,0.0,de,4
+Karibik,Karibik,LOC,-0.16666666666666669,0.06666666666666667,de,5
+d…,d…,LOC,0.2,0.0,de,5
+Pazifik,Pazifik,LOC,0.27999999999999997,0.0,de,5
+Dubai,Dubai,LOC,-0.2,0.0,de,5
+Guinea-Bissau,Guinea-Bissau,LOC,0.2,0.0,de,5
+Schelechow,Schelechow,LOC,-0.8,0.0,de,5
+Hebron,Hebron,LOC,0.0,0.0,de,5
+Bulgariens,Bulgariens,LOC,0.13999999999999999,0.0,de,5
+KI,KI,LOC,0.41999999999999993,0.0,de,5
+US-Amerikaner,US-Amerikaner,LOC,0.8,0.06666666666666667,de,5
+Sri Lanka,Sri Lanka,LOC,0.54,0.0,de,5
+BND-Chef,BND-Chef,LOC,-0.16999999999999998,0.0,de,5
+Mexiko,Mexiko,LOC,0.25,0.0,de,4
+Kraft,Kraft,LOC,0.0,0.0,de,4
+Tallinn,Tallinn,LOC,0.0,0.0,de,4
 Düsseldorf,Düsseldorf,LOC,-0.25,0.0,de,4
-Militärgerät,Militärgerät,LOC,-0.7,0.0,de,4
-Venezuela,Venezuela,LOC,0.0,0.0,de,4
-Bundesverfassungsgericht,Bundesverfassungsgericht,LOC,-0.175,0.0,de,4
-Wedding,Wedding,LOC,0.0,0.0,de,4
+Starlink,Starlink,LOC,-0.07500000000000001,0.0,de,4
+UN-Generaldebatte,UN-Generaldebatte,LOC,0.0,0.0,de,4
+Finnlands,Finnlands,LOC,0.0,0.0,de,4
+Tschechien,Tschechien,LOC,0.0,0.0,de,4
+Bund,Bund,LOC,0.0,0.25,de,4
+Land,Land,LOC,0.175,0.0,de,4
+Starshield,Starshield,LOC,0.0,0.0,de,4
+Venedig,Venedig,LOC,0.5,0.0,de,4
 Köln,Köln,LOC,0.25,0.0,de,4
 Verbrenner-Aus,Verbrenner-Aus,LOC,-0.175,0.25,de,4
-Atlanta,Atlanta,LOC,0.0,0.0,de,4
-Nato-Territorium,Nato-Territorium,LOC,0.5,0.0,de,4
-Texas,Texas,LOC,-0.325,0.0,de,4
-Venedig,Venedig,LOC,0.5,0.0,de,4
-Flughafen Shannon,Flughafen Shannon,LOC,0.0,0.0,de,4
-Moskauer,Moskauer,LOC,0.0875,0.125,de,4
-Finnlands,Finnlands,LOC,0.0,0.0,de,4
-Vatikan,Vatikan,LOC,0.175,0.0,de,4
-KI,KI,LOC,0.5249999999999999,0.0,de,4
-Putins Vorstoß,Putins Vorstoß,LOC,0.0,0.0,de,4
-Monaten,Monaten,LOC,0.0,0.0,de,4
-Tschechien,Tschechien,LOC,0.0,0.0,de,4
+Ceuta,Ceuta,LOC,0.5249999999999999,0.0,de,4
 Pjöngjang,Pjöngjang,LOC,0.0,0.0,de,4
-Starshield,Starshield,LOC,0.0,0.0,de,4
-Huthi-Miliz,Huthi-Miliz,LOC,0.0,0.0,de,4
-Duma-Wahl,Duma-Wahl,LOC,-0.175,0.25,de,4
-Tallinn,Tallinn,LOC,0.0,0.0,de,4
+Bundesrepublik,Bundesrepublik,LOC,0.0,0.0,de,4
+Tokio,Tokio,LOC,0.25,0.0,de,4
+Italiens,Italiens,LOC,-0.5,0.0,de,4
+Bahamas,Bahamas,LOC,0.175,0.0,de,4
+Ukraine-Hilfe,Ukraine-Hilfe,LOC,-0.25,0.0,de,4
+Äthiopiens,Äthiopiens,LOC,0.4083333333333333,0.16666666666666666,de,4
+Atlanta,Atlanta,LOC,0.0,0.0,de,4
+Armenien,Armenien,LOC,0.0,0.0,de,4
+Vatikan,Vatikan,LOC,0.175,0.0,de,4
+Hamburgs,Hamburgs,LOC,-0.5249999999999999,0.0,de,4
+Huthis,Huthis,LOC,0.175,0.0,de,4
+Artemis II,Artemis II,LOC,0.0,0.0,de,4
+Suwałki-Korridor,Suwałki-Korridor,LOC,0.0,0.0,de,4
+Dnipropetrowsk,Dnipropetrowsk,LOC,-0.175,0.0,de,4
+Donbass,Donbass,LOC,0.5,0.0,de,4
+Belgien,Belgien,LOC,-0.175,0.0,de,4
+Oberste Gericht,Oberste Gericht,LOC,0.0,0.0,de,4
+Flughafen Shannon,Flughafen Shannon,LOC,0.0,0.0,de,4
+Sachsen,Sachsen,LOC,0.0,0.0,de,4
+Donezk,Donezk,LOC,0.25,0.0,de,4
+Bundesverfassungsgericht,Bundesverfassungsgericht,LOC,-0.175,0.0,de,4
+Putins Vorstoß,Putins Vorstoß,LOC,0.0,0.0,de,4
+Venezuela,Venezuela,LOC,0.0,0.0,de,4
+Estlands,Estlands,LOC,-0.2125,0.0,de,4
+Regierungsangaben,Regierungsangaben,LOC,0.0,0.0,de,4
+Baltijsk,Baltijsk,LOC,-0.7,0.0,de,4
+Militärgerät,Militärgerät,LOC,-0.7,0.0,de,4
 Republik Moldau,Republik Moldau,LOC,-0.25,0.0,de,4
-Potsdam,Potsdam,LOC,0.0,0.0,de,3
-Shenzen,Shenzen,LOC,0.0,0.0,de,3
-Tech-Aktien,Tech-Aktien,LOC,-0.3333333333333333,0.0,de,3
-Algerien,Algerien,LOC,0.0,0.0,de,3
-Israelis,Israelis,LOC,0.0,0.6666666666666666,de,3
-Krimbrücke,Krimbrücke,LOC,0.0,0.0,de,3
-Kibbuz,Kibbuz,LOC,0.0,0.0,de,3
-Massaker,Massaker,LOC,0.2333333333333333,0.0,de,3
-Ukraine-Verhandlungen,Ukraine-Verhandlungen,LOC,-0.2333333333333333,0.0,de,3
-Asmara,Asmara,LOC,0.0,0.0,de,3
-Panzerbrigade 45,Panzerbrigade 45,LOC,0.0,0.0,de,3
-Donbass,Donbass,LOC,0.6666666666666666,0.0,de,3
-Erreger,Erreger,LOC,0.4666666666666666,0.26666666666666666,de,3
-Hamas-Massakers,Hamas-Massakers,LOC,-0.11666666666666665,0.16666666666666666,de,3
-Kertsch-Brücke,Kertsch-Brücke,LOC,0.2333333333333333,0.0,de,3
-Berliner Abgeordnetenhaus,Berliner Abgeordnetenhaus,LOC,0.0,0.0,de,3
-Brandenburger Tor,Brandenburger Tor,LOC,-0.2333333333333333,0.0,de,3
-Monaco,Monaco,LOC,-0.3333333333333333,0.0,de,3
-Philippinen,Philippinen,LOC,0.0,0.0,de,3
-Dortmund,Dortmund,LOC,0.6666666666666666,0.0,de,3
-Westfälischen Friedenspreis,Westfälischen Friedenspreis,LOC,0.0,0.0,de,3
-Clay-Kaserne,Clay-Kaserne,LOC,-0.11666666666666665,0.16666666666666666,de,3
-Italiens,Italiens,LOC,-0.3333333333333333,0.0,de,3
-Island,Island,LOC,0.0,0.0,de,3
-Kroatien,Kroatien,LOC,0.0,0.0,de,3
-Dublin,Dublin,LOC,0.3333333333333333,0.0,de,3
-Jaroslawl,Jaroslawl,LOC,0.0,0.0,de,3
-Albanien,Albanien,LOC,-0.7999999999999999,0.0,de,3
-Regierungsangaben,Regierungsangaben,LOC,0.0,0.0,de,3
-Koalitionspartner,Koalitionspartner,LOC,0.2333333333333333,0.3333333333333333,de,3
-Fehmarn,Fehmarn,LOC,0.0,0.0,de,3
-Florida,Florida,LOC,0.2333333333333333,0.0,de,3
-Kontinents,Kontinents,LOC,0.4666666666666666,0.3333333333333333,de,3
-Dnipropetrowsk,Dnipropetrowsk,LOC,0.0,0.0,de,3
+Islamabad,Islamabad,LOC,0.3333333333333333,0.0,de,3
+Schwarze Meer,Schwarze Meer,LOC,0.45,0.16666666666666666,de,3
 Bretagne,Bretagne,LOC,0.0,0.0,de,3
-Raffinerien,Raffinerien,LOC,-0.3333333333333333,0.0,de,3
-nan Frankreich,nan Frankreich,LOC,0.2333333333333333,0.0,de,3
 Pentagon,Pentagon,LOC,0.3333333333333333,0.0,de,3
-Ostsibirien,Ostsibirien,LOC,-1.0,0.0,de,3
-Lemberg,Lemberg,LOC,-0.6666666666666666,0.0,de,3
-Ankara,Ankara,LOC,-0.2333333333333333,0.0,de,3
+nan Frankreich,nan Frankreich,LOC,0.2333333333333333,0.0,de,3
 US-Botschafterin,US-Botschafterin,LOC,-0.3333333333333333,0.0,de,3
+Lemberg,Lemberg,LOC,-0.6666666666666666,0.0,de,3
+Gambia,Gambia,LOC,0.0,0.0,de,3
+Dnipro-Brücken,Dnipro-Brücken,LOC,0.0,0.0,de,3
+Lugano,Lugano,LOC,0.21666666666666667,0.16666666666666666,de,3
+Israelis,Israelis,LOC,0.0,0.6666666666666666,de,3
+Westfälischen Friedenspreis,Westfälischen Friedenspreis,LOC,0.0,0.0,de,3
+Moskauer,Moskauer,LOC,0.11666666666666665,0.16666666666666666,de,3
+Raffinerien,Raffinerien,LOC,-0.3333333333333333,0.0,de,3
+Massaker,Massaker,LOC,0.2333333333333333,0.0,de,3
+Ostsibirien,Ostsibirien,LOC,-1.0,0.0,de,3
+Asmara,Asmara,LOC,0.0,0.0,de,3
+Fehmarn,Fehmarn,LOC,0.0,0.0,de,3
 Kiewer,Kiewer,LOC,0.6166666666666667,0.0,de,3
-Geheimdienstmitarbeiter,Geheimdienstmitarbeiter,LOC,-1.0,0.0,de,3
-San Juan,San Juan,LOC,0.43333333333333335,0.0,de,3
-Knesset-Wahl,Knesset-Wahl,LOC,0.0,0.0,de,3
-russischen Regierung,russischen Regierung,LOC,0.3333333333333333,0.0,de,3
-Uganda,Uganda,LOC,0.0,0.0,de,3
-Amerika,Amerika,LOC,0.0,0.0,de,3
-Rubio,Rubio,LOC,0.0,0.0,de,3
-Flughafen Leipzig/Halle,Flughafen Leipzig/Halle,LOC,0.0,0.0,de,3
-Irak,Irak,LOC,0.2333333333333333,0.6666666666666666,de,3
-Huthi,Huthi,LOC,-1.0,0.0,de,3
-Russland-Sanktionen,Russland-Sanktionen,LOC,0.0,0.0,de,3
-Sofia,Sofia,LOC,0.3333333333333333,0.0,de,3
 Kaliforniens,Kaliforniens,LOC,-0.9,0.0,de,3
-Ukraine-Hilfen,Ukraine-Hilfen,LOC,0.0,0.0,de,3
-Mali,Mali,LOC,0.0,0.0,de,3
-Gewichtheber-Weltverband,Gewichtheber-Weltverband,LOC,0.6999999999999998,0.0,de,3
-portugiesische Regierung,portugiesische Regierung,LOC,0.0,0.0,de,3
-Kigali,Kigali,LOC,0.0,0.0,de,3
-Nairobi,Nairobi,LOC,0.3333333333333333,0.0,de,3
-Erklärungsnot,Erklärungsnot,LOC,0.0,0.0,de,3
-Bärenangriffen,Bärenangriffen,LOC,0.0,0.0,de,3
-Pune,Pune,LOC,0.4666666666666666,0.0,de,3
-polnischen Grenze,polnischen Grenze,LOC,0.0,0.0,de,3
-Salzburg,Salzburg,LOC,0.2222222222222222,0.1111111111111111,de,3
-Spaniens,Spaniens,LOC,0.225,0.08333333333333333,de,3
-Nordkoreaner,Nordkoreaner,LOC,0.0,0.0,de,3
-US-Verteidigungsminister,US-Verteidigungsminister,LOC,0.0,0.0,de,3
+Ostukraine,Ostukraine,LOC,0.0,0.0,de,3
+Island,Island,LOC,0.0,0.0,de,3
+Brandenburger Tor,Brandenburger Tor,LOC,-0.2333333333333333,0.0,de,3
+Berliner Abgeordnetenhaus,Berliner Abgeordnetenhaus,LOC,0.0,0.0,de,3
+Erreger,Erreger,LOC,0.4666666666666666,0.26666666666666666,de,3
+Kibbuz,Kibbuz,LOC,0.0,0.0,de,3
+Monaco,Monaco,LOC,-0.3333333333333333,0.0,de,3
+Kontinents,Kontinents,LOC,0.4666666666666666,0.3333333333333333,de,3
+Atlantik,Atlantik,LOC,0.4666666666666666,0.0,de,3
+Lwiw,Lwiw,LOC,-0.6666666666666666,0.0,de,3
+Geheimdienstmitarbeiter,Geheimdienstmitarbeiter,LOC,-1.0,0.0,de,3
+Kongo,Kongo,LOC,-0.2333333333333333,0.0,de,3
+Ukraine-Verhandlungen,Ukraine-Verhandlungen,LOC,-0.2333333333333333,0.0,de,3
+europäischen Ländern,europäischen Ländern,LOC,0.4666666666666666,0.0,de,3
+Texas,Texas,LOC,-0.43333333333333335,0.0,de,3
+Knesset-Wahl,Knesset-Wahl,LOC,0.0,0.0,de,3
 Herbstferien,Herbstferien,LOC,0.11666666666666665,0.16666666666666666,de,3
 Atommüll-Endlager,Atommüll-Endlager,LOC,0.0,0.3333333333333333,de,3
 Schwarzmeer-Stadt,Schwarzmeer-Stadt,LOC,0.0,0.0,de,3
 Anapa,Anapa,LOC,0.0,0.0,de,3
-Guatemala,Guatemala,LOC,0.0,0.0,de,3
-Bangkok,Bangkok,LOC,0.0,0.0,de,3
-europäischen Ländern,europäischen Ländern,LOC,0.4666666666666666,0.0,de,3
-Kongo,Kongo,LOC,-0.2333333333333333,0.0,de,3
-Lwiw,Lwiw,LOC,-0.6666666666666666,0.0,de,3
-Perth,Perth,LOC,-0.7166666666666667,0.0,de,3
+Neuwahlen,Neuwahlen,LOC,0.0,0.0,de,3
 Waffenruhe,Waffenruhe,LOC,0.4666666666666666,0.0,de,3
-Gambia,Gambia,LOC,0.0,0.0,de,3
-Fortschritte,Fortschritte,LOC,0.0,0.0,de,3
 Niederlanden,Niederlanden,LOC,-0.11666666666666665,0.16666666666666666,de,3
-Chisinau,Chisinau,LOC,0.6666666666666666,0.0,de,3
 Bewohner,Bewohner,LOC,-0.16666666666666666,0.16666666666666666,de,3
+Salzburg,Salzburg,LOC,0.2222222222222222,0.1111111111111111,de,3
+Clay-Kaserne,Clay-Kaserne,LOC,-0.11666666666666665,0.16666666666666666,de,3
+Monaten,Monaten,LOC,0.0,0.0,de,3
+Dortmund,Dortmund,LOC,0.6666666666666666,0.0,de,3
+Indonesien,Indonesien,LOC,-0.3333333333333333,0.0,de,3
+Gewichtheber-Weltverband,Gewichtheber-Weltverband,LOC,0.6999999999999998,0.0,de,3
+Nairobi,Nairobi,LOC,0.3333333333333333,0.0,de,3
 Zugunglück,Zugunglück,LOC,0.0,0.0,de,3
-Ostukraine,Ostukraine,LOC,0.0,0.0,de,3
-Starlink-Terminal,Starlink-Terminal,LOC,0.0,0.0,de,3
-Horn von Afrika,Horn von Afrika,LOC,0.0,0.0,de,3
-Mainz,Mainz,LOC,1.0,0.0,de,3
-Kasachstan,Kasachstan,LOC,0.0,0.0,de,3
+Spaniens,Spaniens,LOC,0.225,0.08333333333333333,de,3
+Tech-Aktien,Tech-Aktien,LOC,-0.3333333333333333,0.0,de,3
+Fortschritte,Fortschritte,LOC,0.0,0.0,de,3
+Uganda,Uganda,LOC,0.0,0.0,de,3
+US-Gesandten,US-Gesandten,LOC,0.0,0.3333333333333333,de,3
 Augsburg,Augsburg,LOC,-0.5666666666666667,0.0,de,3
+Albanien,Albanien,LOC,-0.7999999999999999,0.0,de,3
+Koalitionspartner,Koalitionspartner,LOC,0.2333333333333333,0.3333333333333333,de,3
+Hamas-Massakers,Hamas-Massakers,LOC,-0.11666666666666665,0.16666666666666666,de,3
+Algerien,Algerien,LOC,0.0,0.0,de,3
+russischen Regierung,russischen Regierung,LOC,0.3333333333333333,0.0,de,3
 Syrien,Syrien,LOC,0.0,0.0,de,3
-Rheinland-Pfalz,Rheinland-Pfalz,LOC,0.0,0.3333333333333333,de,3
+Kasachstan,Kasachstan,LOC,0.0,0.0,de,3
+Mexikos,Mexikos,LOC,-0.10000000000000002,0.1111111111111111,de,3
+Huthi-Miliz,Huthi-Miliz,LOC,0.4666666666666666,0.0,de,3
+Auswärtige Amt,Auswärtige Amt,LOC,0.0,0.0,de,3
+TTS-Player,TTS-Player,LOC,0.3333333333333333,0.0,de,3
+Mainz,Mainz,LOC,1.0,0.0,de,3
+Kroatien,Kroatien,LOC,0.0,0.0,de,3
 Minsk,Minsk,LOC,0.3333333333333333,0.0,de,3
-Sozialwissenschafter Gilles Kepel,Sozialwissenschafter Gilles Kepel,LOC,-1.0,0.0,de,2
-Zikim,Zikim,LOC,0.0,0.0,de,2
-Land Protestaktionen,Land Protestaktionen,LOC,0.0,0.0,de,2
-EU,EU,LOC,0.35,0.0,de,2
-baltischen Staat,baltischen Staat,LOC,0.0,0.0,de,2
-Pazifikküste Mittel- und Südamerikas,Pazifikküste Mittel- und Südamerikas,LOC,0.35,0.16666666666666666,de,2
-Landesteilen,Landesteilen,LOC,0.0,0.5,de,2
-Aussicht,Aussicht,LOC,0.0,0.0,de,2
-Gebiet,Gebiet,LOC,0.0,0.0,de,2
-See,See,LOC,0.0,0.0,de,2
-Stadtregierungen,Stadtregierungen,LOC,0.85,0.0,de,2
-Pariser,Pariser,LOC,-0.23333333333333334,0.0,de,2
-Geely Monjaro,Geely Monjaro,LOC,-0.35,0.0,de,2
-Schwarze Meer,Schwarze Meer,LOC,0.175,0.25,de,2
-Bahnhof von Dnipro,Bahnhof von Dnipro,LOC,0.0,0.0,de,2
-Merz-Besuch,Merz-Besuch,LOC,0.0,0.0,de,2
-Nowaja Gaseta,Nowaja Gaseta,LOC,0.0,0.0,de,2
-Mexikos,Mexikos,LOC,0.35,0.16666666666666666,de,2
-Diesel-Deal,Diesel-Deal,LOC,-0.07500000000000001,0.0,de,2
-Gesprächen,Gesprächen,LOC,0.0,0.0,de,2
-Belgrad,Belgrad,LOC,0.7,0.0,de,2
-US-Hauptstadt,US-Hauptstadt,LOC,0.0,0.0,de,2
-Pest-Infektion,Pest-Infektion,LOC,0.0,0.0,de,2
-US-Technologieunternehmer,US-Technologieunternehmer,LOC,0.0,0.0,de,2
-Korea,Korea,LOC,0.15000000000000002,0.0,de,2
-Weissen Haus,Weissen Haus,LOC,-0.33333333333333337,0.0,de,2
-Handelsschiffe,Handelsschiffe,LOC,-0.35,0.0,de,2
-CDU-Chef,CDU-Chef,LOC,0.0,0.0,de,2
-Ostsee-Raum,Ostsee-Raum,LOC,0.0,0.0,de,2
-Erdbeben,Erdbeben,LOC,-0.35,0.0,de,2
-Erde,Erde,LOC,0.0,0.0,de,2
-Malediven,Malediven,LOC,0.0,0.0,de,2
-Tsunami-Alarm,Tsunami-Alarm,LOC,0.35,0.16666666666666666,de,2
-TTS-Player,TTS-Player,LOC,0.5,0.0,de,2
-Autobrücke,Autobrücke,LOC,-1.0,0.0,de,2
-Hoff…,Hoff…,LOC,0.0,0.0,de,2
-jüdischen Republik,jüdischen Republik,LOC,0.0,1.0,de,2
-Telegram,Telegram,LOC,-0.15000000000000002,0.0,de,2
-Russischen Föderation,Russischen Föderation,LOC,0.35,0.0,de,2
-Anti-Netanjahu-Bündnis,Anti-Netanjahu-Bündnis,LOC,0.0,0.0,de,2
-Mitschüler,Mitschüler,LOC,-1.0,0.0,de,2
-US-Sender,US-Sender,LOC,0.0,0.0,de,2
-Nato-Ostflanke,Nato-Ostflanke,LOC,-0.5,0.0,de,2
-masernfreies Land,masernfreies Land,LOC,0.0,1.0,de,2
-Vergesellschaftungspläne,Vergesellschaftungspläne,LOC,0.0,0.0,de,2
-Russlands Herrschaft,Russlands Herrschaft,LOC,0.0,0.0,de,2
-Demo-Verboten,Demo-Verboten,LOC,0.0,0.0,de,2
-US-Unterhändlern,US-Unterhändlern,LOC,0.0,0.0,de,2
-Polens,Polens,LOC,-0.35,0.0,de,2
-Orléans,Orléans,LOC,0.0,0.0,de,2
-Nassau,Nassau,LOC,0.0,0.0,de,2
-Österreichs,Österreichs,LOC,0.0,0.5,de,2
-arabische Fernsehen,arabische Fernsehen,LOC,0.0,0.0,de,2
-Bundesgerichtshof,Bundesgerichtshof,LOC,0.0,0.0,de,2
-Moldaus,Moldaus,LOC,-0.35,0.0,de,2
-Nordbrücke,Nordbrücke,LOC,0.0,0.0,de,2
-Panamas,Panamas,LOC,0.7,0.0,de,2
-Bukarest,Bukarest,LOC,0.0,0.0,de,2
-Westjordanlands,Westjordanlands,LOC,0.0,0.0,de,2
-Nürnberg,Nürnberg,LOC,-1.0,0.0,de,2
-Parilla,Parilla,LOC,0.0,0.0,de,2
-Landes NRW,Landes NRW,LOC,0.0,0.0,de,2
-Leipzig/Halle,Leipzig/Halle,LOC,0.0,0.0,de,2
-Neuseelands,Neuseelands,LOC,-0.7,0.0,de,2
-Rhein,Rhein,LOC,0.0,0.0,de,2
-Club-Segment,Club-Segment,LOC,0.0,0.0,de,2
-Prognosen,Prognosen,LOC,-0.5,0.0,de,2
-Hannover,Hannover,LOC,0.0,0.0,de,2
-Evakuierungen,Evakuierungen,LOC,0.0,0.0,de,2
-US-Gesandten,US-Gesandten,LOC,0.0,0.0,de,2
-Sachsen-Anhalts Landtag,Sachsen-Anhalts Landtag,LOC,0.0,0.0,de,2
-gross,gross,LOC,0.7,0.0,de,2
-Lissabon,Lissabon,LOC,0.0,0.0,de,2
-Rumäniens,Rumäniens,LOC,-0.35,0.0,de,2
-AfD-Politiker,AfD-Politiker,LOC,0.0,0.0,de,2
-europäischen Staaten,europäischen Staaten,LOC,0.7,0.0,de,2
-Großeinsatz,Großeinsatz,LOC,0.35,0.0,de,2
-Tech-Sektor,Tech-Sektor,LOC,0.0,0.0,de,2
-Grenzen,Grenzen,LOC,0.5,0.5,de,2
-Liveblog Russland,Liveblog Russland,LOC,-0.35,0.5,de,2
-Vereinigten Arabischen Emiraten,Vereinigten Arabischen Emiraten,LOC,0.5,0.0,de,2
-Komyschuwach,Komyschuwach,LOC,1.0,0.0,de,2
-Pest-Institut,Pest-Institut,LOC,0.5,0.0,de,2
-Feuerpause,Feuerpause,LOC,0.0,0.0,de,2
-Russlandgeschäfts von Unicredit,Russlandgeschäfts von Unicredit,LOC,-0.5,0.5,de,2
-Landtag Sachsen-Anhalt,Landtag Sachsen-Anhalt,LOC,0.0,0.0,de,2
-Barrot,Barrot,LOC,0.0,0.0,de,2
-Hause,Hause,LOC,0.7,0.0,de,2
-Bulgarische Reich,Bulgarische Reich,LOC,0.7,0.0,de,2
+Panzerbrigade 45,Panzerbrigade 45,LOC,0.0,0.0,de,3
+portugiesische Regierung,portugiesische Regierung,LOC,0.0,0.0,de,3
+Shenzen,Shenzen,LOC,0.0,0.0,de,3
+Mali,Mali,LOC,0.0,0.0,de,3
+Krimbrücke,Krimbrücke,LOC,0.0,0.0,de,3
+Ukraine-Hilfen,Ukraine-Hilfen,LOC,0.0,0.0,de,3
+Sofia,Sofia,LOC,0.3333333333333333,0.0,de,3
+Irak,Irak,LOC,0.2333333333333333,0.6666666666666666,de,3
+Rubio,Rubio,LOC,0.0,0.0,de,3
+Philippinen,Philippinen,LOC,0.0,0.0,de,3
+Kigali,Kigali,LOC,0.0,0.0,de,3
+polnischen Grenze,polnischen Grenze,LOC,0.0,0.0,de,3
+Horn von Afrika,Horn von Afrika,LOC,0.0,0.0,de,3
+San Juan,San Juan,LOC,0.43333333333333335,0.0,de,3
+Rheinland-Pfalz,Rheinland-Pfalz,LOC,0.0,0.3333333333333333,de,3
+Starlink-Terminal,Starlink-Terminal,LOC,0.0,0.0,de,3
+Huthi,Huthi,LOC,-1.0,0.0,de,3
+Dublin,Dublin,LOC,0.3333333333333333,0.0,de,3
+Ankara,Ankara,LOC,-0.2333333333333333,0.0,de,3
+Potsdam,Potsdam,LOC,0.0,0.0,de,3
+Pune,Pune,LOC,0.4666666666666666,0.0,de,3
+Jaroslawl,Jaroslawl,LOC,0.0,0.0,de,3
+Bärenangriffen,Bärenangriffen,LOC,0.0,0.0,de,3
+Erklärungsnot,Erklärungsnot,LOC,0.0,0.0,de,3
+Berliner Mauer,Berliner Mauer,LOC,0.0,0.0,de,2
+Nicaragua,Nicaragua,LOC,0.5,0.0,de,2
+Frankreichs,Frankreichs,LOC,0.0,0.0,de,2
+Diesel,Diesel,LOC,0.5,0.0,de,2
 Réunion,Réunion,LOC,0.0,0.0,de,2
-Atomkraftwerk Saporischschja,Atomkraftwerk Saporischschja,LOC,0.0,0.0,de,2
-jüdischen Staat,jüdischen Staat,LOC,0.15000000000000002,0.0,de,2
+DF Peak,DF Peak,LOC,0.0,0.0,de,2
 Bulgariens Küste,Bulgariens Küste,LOC,0.0,0.0,de,2
 bulgarischer Küste,bulgarischer Küste,LOC,0.35,0.0,de,2
-Ferosplawna,Ferosplawna,LOC,0.0,0.0,de,2
-Palanca,Palanca,LOC,0.0,0.0,de,2
-Armenien,Armenien,LOC,0.0,0.0,de,2
-Nachrichtenüberblick,Nachrichtenüberblick,LOC,0.0,0.0,de,2
-Drohnenangriff,Drohnenangriff,LOC,0.35,0.0,de,2
-Balkans,Balkans,LOC,0.7,0.0,de,2
-Guilfoyle,Guilfoyle,LOC,0.0,0.0,de,2
-Ölmarkt,Ölmarkt,LOC,0.0,0.0,de,2
-afrikanischen Kontinent,afrikanischen Kontinent,LOC,0.5,0.5,de,2
-Unternehmen-Liveblog,Unternehmen-Liveblog,LOC,-0.5,0.5,de,2
-Sicherheitsforum,Sicherheitsforum,LOC,0.15000000000000002,0.0,de,2
-DF Peak,DF Peak,LOC,0.0,0.0,de,2
-Rasswet,Rasswet,LOC,0.0,0.0,de,2
-Hamas-Kämpfern,Hamas-Kämpfern,LOC,0.0,0.0,de,2
-Bonner,Bonner,LOC,0.0,0.0,de,2
-Rozvadov,Rozvadov,LOC,0.0,0.0,de,2
-Forschungslabor,Forschungslabor,LOC,0.0,0.0,de,2
-Herstellers,Herstellers,LOC,-0.7,0.0,de,2
-Bundeswehr-Mikrobiologe,Bundeswehr-Mikrobiologe,LOC,0.0,0.0,de,2
-Nachschub,Nachschub,LOC,0.0,0.0,de,2
-Trümmern,Trümmern,LOC,-0.35,0.0,de,2
-Dienstag,Dienstag,LOC,0.0,0.0,de,2
-Kaliningrader Mega-Radar,Kaliningrader Mega-Radar,LOC,0.0,0.0,de,2
-Patientin,Patientin,LOC,0.0,0.0,de,2
-Gwardejsk,Gwardejsk,LOC,0.0,0.0,de,2
-Außenhandel,Außenhandel,LOC,0.0,0.0,de,2
-Lawrow,Lawrow,LOC,0.0,0.0,de,2
-US-Geheimdienstmitarbeiter,US-Geheimdienstmitarbeiter,LOC,0.0,0.0,de,2
-Elsass-Eklat,Elsass-Eklat,LOC,0.0,0.0,de,2
-ukrainischen Grenze,ukrainischen Grenze,LOC,0.0,0.0,de,2
-Møn,Møn,LOC,-0.15000000000000002,0.0,de,2
+Nürnberg,Nürnberg,LOC,-1.0,0.0,de,2
+europäischen Staaten,europäischen Staaten,LOC,0.7,0.0,de,2
+Amerika,Amerika,LOC,0.5,0.0,de,2
+Technik-Pannen,Technik-Pannen,LOC,0.0,0.0,de,2
 Großbritanniens,Großbritanniens,LOC,0.0,0.0,de,2
-Nvidia,Nvidia,LOC,0.0,0.0,de,2
-Erklärungen,Erklärungen,LOC,0.0,0.0,de,2
-Shanghai,Shanghai,LOC,1.0,0.0,de,2
-Rügen,Rügen,LOC,-0.15000000000000002,0.0,de,2
-Ranghöchster Hamas-Führer,Ranghöchster Hamas-Führer,LOC,0.0,0.0,de,2
-Nahost-Konflikt,Nahost-Konflikt,LOC,0.0,0.0,de,2
-Gwardeisk,Gwardeisk,LOC,0.0,0.0,de,2
-Antriebsproblemen,Antriebsproblemen,LOC,-0.15000000000000002,0.0,de,2
-Baden-Württemberg,Baden-Württemberg,LOC,-0.35,0.0,de,2
-Netzen,Netzen,LOC,0.7,0.0,de,2
-D…,D…,LOC,0.0,0.0,de,2
-Wagenknecht,Wagenknecht,LOC,0.0,0.0,de,2
-Trump-Flucht,Trump-Flucht,LOC,0.0,0.0,de,2
-Nvidia-Chef,Nvidia-Chef,LOC,-0.5,0.0,de,2
-Zentrum Kiews,Zentrum Kiews,LOC,0.0,0.0,de,2
-schief,schief,LOC,-1.0,0.0,de,2
-Historisches CDU-Fiasko,Historisches CDU-Fiasko,LOC,0.0,0.0,de,2
-Warnungen,Warnungen,LOC,0.0,0.0,de,2
-Netanjahu,Netanjahu,LOC,0.0,0.0,de,2
-Triumphbogen,Triumphbogen,LOC,0.0,0.0,de,2
-Schattenflotte,Schattenflotte,LOC,0.0,0.0,de,2
-Auswärtige Amt,Auswärtige Amt,LOC,0.0,0.0,de,2
-Polizei-Nachwuchs,Polizei-Nachwuchs,LOC,0.0,0.0,de,2
-Drohnenvorfälle,Drohnenvorfälle,LOC,0.0,0.0,de,2
-AfD-Ministerpräsident,AfD-Ministerpräsident,LOC,0.0,0.0,de,2
-Seenplatte,Seenplatte,LOC,0.0,0.0,de,2
-Lincoln Memorial,Lincoln Memorial,LOC,0.0,0.0,de,2
-UN-Sonderberichterstatterin,UN-Sonderberichterstatterin,LOC,0.0,0.0,de,2
-Lugano,Lugano,LOC,0.5,0.0,de,2
-Chinesen,Chinesen,LOC,-1.0,0.0,de,2
 Waffenstillstands,Waffenstillstands,LOC,0.0,0.0,de,2
-Geeintes Russland,Geeintes Russland,LOC,-0.15000000000000002,0.0,de,2
+Chisinau,Chisinau,LOC,1.0,0.0,de,2
+Narva,Narva,LOC,0.0,0.0,de,2
+Elsass-Eklat,Elsass-Eklat,LOC,0.0,0.0,de,2
+Pest-Infektion,Pest-Infektion,LOC,0.0,0.0,de,2
+Wedding,Wedding,LOC,0.0,0.0,de,2
+Guilfoyle,Guilfoyle,LOC,0.0,0.0,de,2
+französische Regierung,französische Regierung,LOC,0.7,0.0,de,2
+afrikanischen Kontinent,afrikanischen Kontinent,LOC,0.5,0.5,de,2
+Demo-Verboten,Demo-Verboten,LOC,0.0,0.0,de,2
+Rügen,Rügen,LOC,-0.15000000000000002,0.0,de,2
+Telegram,Telegram,LOC,-0.15000000000000002,0.0,de,2
+Bangkok,Bangkok,LOC,0.0,0.0,de,2
+Sicherheitsforum,Sicherheitsforum,LOC,0.15000000000000002,0.0,de,2
+Kertsch,Kertsch,LOC,0.0,0.0,de,2
+Gemüseresten,Gemüseresten,LOC,0.0,0.0,de,2
+US-Sender,US-Sender,LOC,0.0,0.0,de,2
+masernfreies Land,masernfreies Land,LOC,0.0,1.0,de,2
+Russlands Herrschaft,Russlands Herrschaft,LOC,0.0,0.0,de,2
+Vereinigten Arabischen Emiraten,Vereinigten Arabischen Emiraten,LOC,0.5,0.0,de,2
+Drohnenalarm,Drohnenalarm,LOC,0.0,0.0,de,2
+Sparta,Sparta,LOC,0.0,0.0,de,2
+Tech-Sektor,Tech-Sektor,LOC,0.0,0.0,de,2
+Großeinsatz,Großeinsatz,LOC,0.35,0.0,de,2
+Xi,Xi,LOC,0.0,0.0,de,2
+Putin,Putin,LOC,0.0,0.5,de,2
+Pabrad,Pabrad,LOC,0.0,0.0,de,2
+US-Verteidigungsminister,US-Verteidigungsminister,LOC,0.0,0.0,de,2
+UN-Generalversammlung,UN-Generalversammlung,LOC,0.07500000000000001,0.0,de,2
+Rumäniens,Rumäniens,LOC,-0.35,0.0,de,2
+Lissabon,Lissabon,LOC,0.0,0.0,de,2
+gross,gross,LOC,0.7,0.0,de,2
+Chinesen,Chinesen,LOC,-1.0,0.0,de,2
+Straße des Todes“,Straße des Todes“,LOC,0.35,0.0,de,2
+Meck-Pomm,Meck-Pomm,LOC,0.0,0.0,de,2
+Thanksgiving,Thanksgiving,LOC,0.0,0.0,de,2
+Finanzgericht Hamburg,Finanzgericht Hamburg,LOC,-0.15000000000000002,0.0,de,2
+Zikim,Zikim,LOC,0.0,0.0,de,2
+Norwegens,Norwegens,LOC,0.0,0.0,de,2
+Nowaja Gaseta,Nowaja Gaseta,LOC,0.0,0.0,de,2
+Netanjahu,Netanjahu,LOC,0.0,0.0,de,2
+Warnungen,Warnungen,LOC,0.0,0.0,de,2
+Erklärungen,Erklärungen,LOC,0.0,0.0,de,2
+AfD-Politiker,AfD-Politiker,LOC,0.0,0.0,de,2
+Mongolei,Mongolei,LOC,0.0,0.0,de,2
+Grenzen,Grenzen,LOC,0.5,0.5,de,2
+Wladimir Putin,Wladimir Putin,LOC,0.0,0.0,de,2
+Ölmarkt,Ölmarkt,LOC,0.0,0.0,de,2
+Balkans,Balkans,LOC,0.7,0.0,de,2
+Bulgarische Reich,Bulgarische Reich,LOC,0.7,0.0,de,2
+jüdischen Staat,jüdischen Staat,LOC,0.15000000000000002,0.0,de,2
+Landtagswahl,Landtagswahl,LOC,0.0,0.0,de,2
+Meteorologen,Meteorologen,LOC,0.7,0.0,de,2
+Palanca,Palanca,LOC,0.0,0.0,de,2
+Nachrichtenüberblick,Nachrichtenüberblick,LOC,0.0,0.0,de,2
+Südamerika,Südamerika,LOC,0.7,0.0,de,2
+Drohnenangriff,Drohnenangriff,LOC,0.35,0.0,de,2
+Landes NRW,Landes NRW,LOC,0.0,0.0,de,2
+Ostküste,Ostküste,LOC,0.0,1.0,de,2
+Auftrag Russlands,Auftrag Russlands,LOC,0.0,0.0,de,2
+Kalifornien,Kalifornien,LOC,0.0,1.0,de,2
+Antriebsproblemen,Antriebsproblemen,LOC,-0.15000000000000002,0.0,de,2
+R-280,R-280,LOC,0.35,0.0,de,2
+Erdbeben,Erdbeben,LOC,-0.35,0.0,de,2
+Frachter,Frachter,LOC,0.0,0.0,de,2
+Diesel-Deal,Diesel-Deal,LOC,-0.07500000000000001,0.0,de,2
+Pazifikküste Mittel- und Südamerikas,Pazifikküste Mittel- und Südamerikas,LOC,0.35,0.16666666666666666,de,2
+Tsunami-Alarm,Tsunami-Alarm,LOC,0.35,0.16666666666666666,de,2
+Dymer,Dymer,LOC,0.0,0.0,de,2
+Panamas,Panamas,LOC,0.7,0.0,de,2
+UN-Sonderberichterstatterin,UN-Sonderberichterstatterin,LOC,0.0,0.0,de,2
+AfD-Ministerpräsident,AfD-Ministerpräsident,LOC,0.0,0.0,de,2
+US-Unterhändlern,US-Unterhändlern,LOC,0.0,0.0,de,2
+Ukraine-Krieges,Ukraine-Krieges,LOC,0.35,0.0,de,2
+Drohnenvorfälle,Drohnenvorfälle,LOC,0.0,0.0,de,2
+Bengasi,Bengasi,LOC,0.0,0.0,de,2
+Polizei-Nachwuchs,Polizei-Nachwuchs,LOC,0.0,0.0,de,2
+Grafiken,Grafiken,LOC,0.0,0.0,de,2
 Transkarpatien,Transkarpatien,LOC,0.0,0.0,de,2
 Budapest,Budapest,LOC,0.7,0.0,de,2
 deutschen Küste,deutschen Küste,LOC,0.0,0.0,de,2
-Landtagswahl,Landtagswahl,LOC,0.0,0.0,de,2
-Meteorologen,Meteorologen,LOC,0.7,0.0,de,2
-Drohnenalarm,Drohnenalarm,LOC,0.0,0.0,de,2
-R-280,R-280,LOC,0.35,0.0,de,2
-Geburtshoroskope,Geburtshoroskope,LOC,0.7,0.0,de,2
-Hongkong,Hongkong,LOC,0.0,0.0,de,2
-Tisch,Tisch,LOC,-0.35,0.0,de,2
-NEW YORK,NEW YORK,LOC,0.5,0.0,de,2
-Sparta,Sparta,LOC,0.0,0.0,de,2
-israelische Regierung,israelische Regierung,LOC,0.0,0.0,de,2
-Auftrag Russlands,Auftrag Russlands,LOC,0.0,0.0,de,2
-Straße des Todes“,Straße des Todes“,LOC,0.35,0.0,de,2
-Frachter,Frachter,LOC,0.0,0.0,de,2
-Südamerika,Südamerika,LOC,0.7,0.0,de,2
-Taiwans,Taiwans,LOC,0.0,0.0,de,2
-Taiwan,Taiwan,LOC,-0.2333333333333333,0.16666666666666666,de,2
-Bundespolizeipräsident,Bundespolizeipräsident,LOC,0.0,0.0,de,2
-Dymer,Dymer,LOC,0.0,0.0,de,2
-Waldbrände,Waldbrände,LOC,0.7,0.0,de,2
-Starkregen,Starkregen,LOC,0.7,0.0,de,2
-Hitzewellen,Hitzewellen,LOC,0.7,0.0,de,2
-Dürre im Amazonas,Dürre im Amazonas,LOC,0.7,0.0,de,2
-Wiesbaden,Wiesbaden,LOC,0.0,0.0,de,2
-Duma,Duma,LOC,0.0,0.5,de,2
-Berliner Verwaltungsgericht,Berliner Verwaltungsgericht,LOC,-0.5,0.0,de,2
-Mongolei,Mongolei,LOC,0.0,0.0,de,2
-Krywyj Rih,Krywyj Rih,LOC,0.0,0.0,de,2
-Kiew dieses Jahr von Russland,Kiew dieses Jahr von Russland,LOC,0.0,1.0,de,2
-Ukraine-Energiefonds,Ukraine-Energiefonds,LOC,0.0,0.0,de,2
-Marokko,Marokko,LOC,0.0,0.0,de,2
-Medicare-Portals,Medicare-Portals,LOC,0.0,0.0,de,2
-Luftalarms,Luftalarms,LOC,0.0,0.0,de,2
-OpenAI-Agent,OpenAI-Agent,LOC,0.0,0.0,de,2
-Rote Meer,Rote Meer,LOC,-0.15000000000000002,0.0,de,2
-Wladimir Putin,Wladimir Putin,LOC,0.0,0.0,de,2
-Norwegens,Norwegens,LOC,0.0,0.0,de,2
-Drohnenvorfall,Drohnenvorfall,LOC,0.0,0.0,de,2
-Yanbu,Yanbu,LOC,0.0,0.0,de,2
-KI-Cyberabwehr-Programm,KI-Cyberabwehr-Programm,LOC,0.0,0.0,de,2
-Baden-Baden,Baden-Baden,LOC,0.0,0.0,de,2
-Vorräten,Vorräten,LOC,0.0,0.0,de,2
-Hamas-Freunden,Hamas-Freunden,LOC,0.0,0.0,de,2
-Clan-Verstehern,Clan-Verstehern,LOC,0.0,0.0,de,2
-Nachrichtendienste,Nachrichtendienste,LOC,0.175,0.5,de,2
-Drohnenattacke,Drohnenattacke,LOC,0.0,0.0,de,2
-Sicherheitsfragen,Sicherheitsfragen,LOC,0.0,0.0,de,2
-Landtagswahlen,Landtagswahlen,LOC,0.0,0.0,de,2
-Ukraine-Krieges,Ukraine-Krieges,LOC,0.35,0.0,de,2
-Grönland-Abkommen,Grönland-Abkommen,LOC,0.0,0.0,de,2
-US-,US-,LOC,-0.35,0.0,de,2
-Polohy,Polohy,LOC,0.0,0.0,de,2
-Kalifornien,Kalifornien,LOC,0.0,1.0,de,2
-Ostküste,Ostküste,LOC,0.0,1.0,de,2
-Thanksgiving,Thanksgiving,LOC,0.0,0.0,de,2
-Hamas-Überfall,Hamas-Überfall,LOC,0.0,0.0,de,2
-Marathon-Weltrekord,Marathon-Weltrekord,LOC,0.0,0.0,de,2
-Meck-Pomm,Meck-Pomm,LOC,0.0,0.0,de,2
-Nir Oz,Nir Oz,LOC,0.0,0.0,de,2
-Immobilienmarkt,Immobilienmarkt,LOC,0.0,0.0,de,2
-russischen Überfalls,russischen Überfalls,LOC,0.0,0.0,de,2
-Frontex,Frontex,LOC,0.0,0.0,de,2
-Diesel,Diesel,LOC,0.5,0.0,de,2
-UN-Generalversammlung,UN-Generalversammlung,LOC,0.07500000000000001,0.0,de,2
-Gemüseresten,Gemüseresten,LOC,0.0,0.0,de,2
-Finanzgericht Hamburg,Finanzgericht Hamburg,LOC,-0.15000000000000002,0.0,de,2
-Klimakatastrophe,Klimakatastrophe,LOC,-0.7,0.0,de,2
-Liebeslebens,Liebeslebens,LOC,0.7,0.0,de,2
-Bengasi,Bengasi,LOC,0.0,0.0,de,2
-Narva,Narva,LOC,0.0,0.0,de,2
-Vietnam,Vietnam,LOC,0.25,0.25,de,2
-Deutschland-Liveblog,Deutschland-Liveblog,LOC,-0.35,0.0,de,2
-britische Regierung,britische Regierung,LOC,0.0,0.0,de,2
-Fernen Osten,Fernen Osten,LOC,0.0,0.0,de,2
-Rzeszów,Rzeszów,LOC,0.0,0.0,de,2
-Bremen,Bremen,LOC,0.0,0.0,de,2
-Lublin,Lublin,LOC,0.0,0.0,de,2
-Nicaragua,Nicaragua,LOC,0.5,0.0,de,2
-Berliner Mauer,Berliner Mauer,LOC,0.0,0.0,de,2
-Xi,Xi,LOC,0.0,0.0,de,2
-Benghazi,Benghazi,LOC,-0.7,0.0,de,2
-Kreuzberg,Kreuzberg,LOC,0.25,0.25,de,2
-Ukraine-Hilfe,Ukraine-Hilfe,LOC,-0.5,0.0,de,2
-Republik,Republik,LOC,0.0,0.5,de,2
-Eralp,Eralp,LOC,-0.7,0.0,de,2
+Rhein,Rhein,LOC,0.0,0.0,de,2
+Møn,Møn,LOC,-0.15000000000000002,0.0,de,2
+Club-Segment,Club-Segment,LOC,0.0,0.0,de,2
+Gwardeisk,Gwardeisk,LOC,0.0,0.0,de,2
+Bukarest,Bukarest,LOC,0.0,0.0,de,2
 Finanzminister,Finanzminister,LOC,0.0,0.0,de,2
-französische Regierung,französische Regierung,LOC,0.7,0.0,de,2
-Theater für ein Land,Theater für ein Land,LOC,0.35,0.0,de,2
-Strombedarf,Strombedarf,LOC,0.0,0.0,de,2
-Liveticker,Liveticker,LOC,0.5,0.0,de,2
+OpenAI-Agent,OpenAI-Agent,LOC,0.0,0.0,de,2
+Leipzig/Halle,Leipzig/Halle,LOC,0.0,0.0,de,2
+Russin,Russin,LOC,0.0,0.0,de,2
+KI-Cyberabwehr-Programm,KI-Cyberabwehr-Programm,LOC,0.0,0.0,de,2
+Prognosen,Prognosen,LOC,-0.5,0.0,de,2
+Parilla,Parilla,LOC,0.0,0.0,de,2
+Österreichs,Österreichs,LOC,0.0,0.5,de,2
+Nassau,Nassau,LOC,0.0,0.0,de,2
+Medicare-Portals,Medicare-Portals,LOC,0.0,0.0,de,2
+Flughafen Leipzig/Halle,Flughafen Leipzig/Halle,LOC,0.0,0.0,de,2
+Hoff…,Hoff…,LOC,0.0,0.0,de,2
+Nato-Ostflanke,Nato-Ostflanke,LOC,-0.5,0.0,de,2
+Stromausfällen,Stromausfällen,LOC,0.0,0.0,de,2
+Drohnenvorfall,Drohnenvorfall,LOC,0.0,0.0,de,2
+Neuseelands,Neuseelands,LOC,-0.7,0.0,de,2
+Landesteilen,Landesteilen,LOC,0.0,0.5,de,2
+jüdischen Republik,jüdischen Republik,LOC,0.0,1.0,de,2
+Luftalarms,Luftalarms,LOC,0.0,0.0,de,2
+Vergesellschaftungspläne,Vergesellschaftungspläne,LOC,0.0,0.0,de,2
+Mitschüler,Mitschüler,LOC,-1.0,0.0,de,2
+Polens,Polens,LOC,-0.35,0.0,de,2
+EU,EU,LOC,0.35,0.0,de,2
+schief,schief,LOC,-1.0,0.0,de,2
+Aussicht,Aussicht,LOC,0.0,0.0,de,2
+Liveblog Russland,Liveblog Russland,LOC,-0.35,0.5,de,2
+Komyschuwach,Komyschuwach,LOC,1.0,0.0,de,2
+Nachrichtendienste,Nachrichtendienste,LOC,0.175,0.5,de,2
+Feuerpause,Feuerpause,LOC,0.0,0.0,de,2
+Hause,Hause,LOC,0.7,0.0,de,2
+Hamas-Freunden,Hamas-Freunden,LOC,0.0,0.0,de,2
+Trümmern,Trümmern,LOC,-0.35,0.0,de,2
+Rozvadov,Rozvadov,LOC,0.0,0.0,de,2
+Königreich,Königreich,LOC,0.0,0.0,de,2
+Baden-Baden,Baden-Baden,LOC,0.0,0.0,de,2
+Trump-Flucht,Trump-Flucht,LOC,0.0,0.0,de,2
+Yanbu,Yanbu,LOC,0.0,0.0,de,2
+Lawrow,Lawrow,LOC,0.0,0.0,de,2
+Evakuierungen,Evakuierungen,LOC,0.0,0.0,de,2
+Golf,Golf,LOC,0.35,0.0,de,2
+Ostsee-Raum,Ostsee-Raum,LOC,0.0,0.0,de,2
+Vorräten,Vorräten,LOC,0.0,0.0,de,2
+Erde,Erde,LOC,0.0,0.0,de,2
+Rote Meer,Rote Meer,LOC,-0.15000000000000002,0.0,de,2
+Bahnhof von Dnipro,Bahnhof von Dnipro,LOC,0.0,0.0,de,2
+See,See,LOC,0.0,0.0,de,2
+Anti-Netanjahu-Bündnis,Anti-Netanjahu-Bündnis,LOC,0.0,0.0,de,2
+Atomkraftwerk Saporischschja,Atomkraftwerk Saporischschja,LOC,0.0,0.0,de,2
+Orléans,Orléans,LOC,0.0,0.0,de,2
+Drohnenattacke,Drohnenattacke,LOC,0.0,0.0,de,2
+Sozialwissenschafter Gilles Kepel,Sozialwissenschafter Gilles Kepel,LOC,-1.0,0.0,de,2
+US-Hauptstadt,US-Hauptstadt,LOC,0.0,0.0,de,2
+Gesprächen,Gesprächen,LOC,0.0,0.0,de,2
+Handelsschiffe,Handelsschiffe,LOC,-0.35,0.0,de,2
+Weissen Haus,Weissen Haus,LOC,-0.33333333333333337,0.0,de,2
+Pakistans,Pakistans,LOC,0.0,0.5,de,2
+Korea,Korea,LOC,0.15000000000000002,0.0,de,2
+Hamas-Überfall,Hamas-Überfall,LOC,0.0,0.0,de,2
+Geely Monjaro,Geely Monjaro,LOC,-0.35,0.0,de,2
+Pariser,Pariser,LOC,-0.23333333333333334,0.0,de,2
+Trumps,Trumps,LOC,0.35,0.0,de,2
+Gwardejsk,Gwardejsk,LOC,0.0,0.0,de,2
+Kaliningrader Mega-Radar,Kaliningrader Mega-Radar,LOC,0.0,0.0,de,2
+Dienstag,Dienstag,LOC,0.0,0.0,de,2
+baltischen Staat,baltischen Staat,LOC,0.0,0.0,de,2
+Le Point,Le Point,LOC,0.0,0.0,de,2
+Krywyj Rih,Krywyj Rih,LOC,0.0,0.0,de,2
+Herstellers,Herstellers,LOC,-0.7,0.0,de,2
+Hitzewellen,Hitzewellen,LOC,0.7,0.0,de,2
+Klimakatastrophe,Klimakatastrophe,LOC,-0.7,0.0,de,2
+Autobrücke,Autobrücke,LOC,-1.0,0.0,de,2
+Ukraine-Energiefonds,Ukraine-Energiefonds,LOC,0.0,0.0,de,2
+US-Technologieunternehmer,US-Technologieunternehmer,LOC,0.0,0.0,de,2
+Marathon-Weltrekord,Marathon-Weltrekord,LOC,0.0,0.0,de,2
+US-Geheimdienstmitarbeiter,US-Geheimdienstmitarbeiter,LOC,0.0,0.0,de,2
+Ferosplawna,Ferosplawna,LOC,0.0,0.0,de,2
+Barrot,Barrot,LOC,0.0,0.0,de,2
+ukrainischen Grenze,ukrainischen Grenze,LOC,0.0,0.0,de,2
+Nvidia,Nvidia,LOC,0.0,0.0,de,2
+Shanghai,Shanghai,LOC,1.0,0.0,de,2
+Baden-Württemberg,Baden-Württemberg,LOC,-0.35,0.0,de,2
+Netzen,Netzen,LOC,0.7,0.0,de,2
+D…,D…,LOC,0.0,0.0,de,2
+Nir Oz,Nir Oz,LOC,0.0,0.0,de,2
+Nvidia-Chef,Nvidia-Chef,LOC,-0.5,0.0,de,2
+Leipziger Flughafen,Leipziger Flughafen,LOC,0.0,0.0,de,2
+arabische Fernsehen,arabische Fernsehen,LOC,0.0,0.0,de,2
+Westjordanlands,Westjordanlands,LOC,0.0,0.0,de,2
+Frontex,Frontex,LOC,0.0,0.0,de,2
+Bundesgerichtshof,Bundesgerichtshof,LOC,0.0,0.0,de,2
+russischen Überfalls,russischen Überfalls,LOC,0.0,0.0,de,2
+Nachschub,Nachschub,LOC,0.0,0.0,de,2
+Außenhandel,Außenhandel,LOC,0.0,0.0,de,2
+Marokko,Marokko,LOC,0.0,0.0,de,2
+Gebiet,Gebiet,LOC,0.0,0.0,de,2
+Dürre im Amazonas,Dürre im Amazonas,LOC,0.7,0.0,de,2
+Clan-Verstehern,Clan-Verstehern,LOC,0.0,0.0,de,2
+Land Protestaktionen,Land Protestaktionen,LOC,0.0,0.0,de,2
+Schattenflotte,Schattenflotte,LOC,0.0,0.0,de,2
+Patientin,Patientin,LOC,0.0,0.0,de,2
+Polohy,Polohy,LOC,0.0,0.0,de,2
+Rasswet,Rasswet,LOC,0.0,0.0,de,2
+Bundeswehr-Mikrobiologe,Bundeswehr-Mikrobiologe,LOC,0.0,0.0,de,2
+Vietnam,Vietnam,LOC,0.25,0.25,de,2
+Rekorde,Rekorde,LOC,0.0,0.0,de,2
+Malediven,Malediven,LOC,0.0,0.0,de,2
 Hanifaru Bay,Hanifaru Bay,LOC,0.0,0.0,de,2
-Südchinesischen Meer,Südchinesischen Meer,LOC,0.0,0.0,de,2
-M…,M…,LOC,0.0,0.0,de,2
-Technik-Pannen,Technik-Pannen,LOC,0.0,0.0,de,2
-Machtprobe,Machtprobe,LOC,-0.5,0.0,de,2
+Orest,Orest,LOC,0.0,0.0,de,2
 Addis Abeba,Addis Abeba,LOC,0.0,0.0,de,2
+Forschungslabor,Forschungslabor,LOC,0.0,0.0,de,2
+Bonner,Bonner,LOC,0.0,0.0,de,2
+Pakistans Oberstes Gericht,Pakistans Oberstes Gericht,LOC,0.0,0.0,de,2
+Hamas-Kämpfern,Hamas-Kämpfern,LOC,0.0,0.0,de,2
+westukrainischen Luzk,westukrainischen Luzk,LOC,0.7,0.0,de,2
+Republik,Republik,LOC,0.0,0.5,de,2
+Weihnachtsfreude,Weihnachtsfreude,LOC,0.7,0.0,de,2
+Kreuzberg,Kreuzberg,LOC,0.25,0.25,de,2
+Wagenknecht,Wagenknecht,LOC,0.0,0.0,de,2
+Wales,Wales,LOC,0.0,0.0,de,2
+britische Regierung,britische Regierung,LOC,0.0,0.0,de,2
+Deutschland-Liveblog,Deutschland-Liveblog,LOC,-0.35,0.0,de,2
+Liveticker,Liveticker,LOC,0.5,0.0,de,2
+Serbiens,Serbiens,LOC,-0.5,0.0,de,2
+Bundespolizeipräsident,Bundespolizeipräsident,LOC,0.0,0.0,de,2
+Ranghöchster Hamas-Führer,Ranghöchster Hamas-Führer,LOC,0.0,0.0,de,2
+Hannover,Hannover,LOC,0.0,0.0,de,2
+Nordbrücke,Nordbrücke,LOC,0.0,0.0,de,2
+Moldaus,Moldaus,LOC,-0.35,0.0,de,2
+Punktekonto,Punktekonto,LOC,1.0,0.0,de,2
 Leverkusen,Leverkusen,LOC,1.0,0.0,de,2
-Anschlägen,Anschlägen,LOC,0.0,0.0,de,1
-Zarizyno-Schlosspark,Zarizyno-Schlosspark,LOC,-1.0,0.0,de,1
-Slavneft-Yanos,Slavneft-Yanos,LOC,0.0,0.0,de,1
-Produktionsstillstand,Produktionsstillstand,LOC,0.0,0.0,de,1
-Olympia-Qualifikationen,Olympia-Qualifikationen,LOC,0.0,0.0,de,1
-Dnipro-Brücken,Dnipro-Brücken,LOC,0.0,0.0,de,1
-US-Terrorwarnung,US-Terrorwarnung,LOC,0.0,0.0,de,1
-Liveblog Russlands,Liveblog Russlands,LOC,0.675,0.25,de,1
-Washing…,Washing…,LOC,0.0,0.0,de,1
-Anhänger,Anhänger,LOC,0.7,0.0,de,1
-UN-Sondergesandte,UN-Sondergesandte,LOC,0.0,0.0,de,1
-Partner-Interessen,Partner-Interessen,LOC,-0.7,0.0,de,1
-Herr Grundberg,Herr Grundberg,LOC,-1.0,0.0,de,1
-Huthi-Rebellen,Huthi-Rebellen,LOC,-1.0,0.0,de,1
-Hamburg-Mitte,Hamburg-Mitte,LOC,0.0,0.0,de,1
-Nachb…,Nachb…,LOC,-1.0,0.0,de,1
-Hisbollah-Anhänger,Hisbollah-Anhänger,LOC,-1.0,0.0,de,1
-Kopf-an-Kopf-Rennen,Kopf-an-Kopf-Rennen,LOC,0.0,0.0,de,1
-na…,na…,LOC,0.7,0.0,de,1
-Kaufinteressenten,Kaufinteressenten,LOC,0.0,0.0,de,1
-K…,K…,LOC,0.0,0.0,de,1
-st…,st…,LOC,0.0,0.0,de,1
-Preisdruck,Preisdruck,LOC,0.0,0.0,de,1
-Bombenanschlag,Bombenanschlag,LOC,0.0,0.0,de,1
-TTS-Player überspringenArtikel weiterlesenKiew,TTS-Player überspringenArtikel weiterlesenKiew,LOC,0.0,0.0,de,1
-Bürger Kyjiws,Bürger Kyjiws,LOC,0.0,0.0,de,1
-Samara,Samara,LOC,0.0,0.0,de,1
-Dachverbands,Dachverbands,LOC,0.0,0.0,de,1
-Angriffswelle,Angriffswelle,LOC,0.0,0.0,de,1
-Nachwehen,Nachwehen,LOC,-1.0,0.0,de,1
-türkischen Antalya,türkischen Antalya,LOC,0.0,0.0,de,1
-Bezirk…,Bezirk…,LOC,0.0,0.0,de,1
-Waggons,Waggons,LOC,-0.7,0.0,de,1
-Bewohnern,Bewohnern,LOC,0.0,0.0,de,1
-weiterlesenNew York,weiterlesenNew York,LOC,0.0,1.0,de,1
-Landkreisen Te,Landkreisen Te,LOC,0.0,0.0,de,1
-Lebensmittelexports,Lebensmittelexports,LOC,0.0,0.0,de,1
-Bombenfund,Bombenfund,LOC,0.0,0.0,de,1
-Halloween-Fest,Halloween-Fest,LOC,0.0,0.0,de,1
-Urda,Urda,LOC,0.0,0.0,de,1
-Reise-eSIMs,Reise-eSIMs,LOC,0.7,0.0,de,1
-Schnee,Schnee,LOC,0.0,0.0,de,1
-Tirana,Tirana,LOC,0.0,0.0,de,1
-Vampir-Theater,Vampir-Theater,LOC,0.0,0.0,de,1
-ING,ING,LOC,0.0,0.0,de,1
-Banking-App,Banking-App,LOC,0.7,0.0,de,1
-Albaniens,Albaniens,LOC,0.0,0.0,de,1
-Miniatur-Empfänger,Miniatur-Empfänger,LOC,0.0,0.0,de,1
-Bahnhofs Müssen,Bahnhofs Müssen,LOC,-0.7,0.0,de,1
-Alpen,Alpen,LOC,0.0,0.0,de,1
-Nationalgarde-Haus,Nationalgarde-Haus,LOC,-1.0,0.0,de,1
-Madrid–Sevilla,Madrid–Sevilla,LOC,0.0,0.0,de,1
-Landesgrenzen,Landesgrenzen,LOC,0.0,0.0,de,1
-MadridSevilla,MadridSevilla,LOC,0.0,0.0,de,1
-Playboy-Titeln,Playboy-Titeln,LOC,0.0,0.0,de,1
-Südafrika …,Südafrika …,LOC,0.0,0.0,de,1
-Anschlag,Anschlag,LOC,0.7,0.0,de,1
-Russland-Spur,Russland-Spur,LOC,0.7,0.0,de,1
-Seouls,Seouls,LOC,0.0,0.0,de,1
-Erhalt de,Erhalt de,LOC,0.0,0.0,de,1
-Schwarzenbek,Schwarzenbek,LOC,0.0,0.0,de,1
-Paris“-Staffel,Paris“-Staffel,LOC,0.0,0.0,de,1
-Mehrwertsteuer,Mehrwertsteuer,LOC,0.0,0.0,de,1
-Rabat,Rabat,LOC,0.0,0.0,de,1
-Marokkos,Marokkos,LOC,0.0,0.0,de,1
-Geran-Drohne,Geran-Drohne,LOC,0.0,0.0,de,1
-Eisenhüttenstadt,Eisenhüttenstadt,LOC,-0.2333333333333333,0.0,de,1
-Energieversorgers,Energieversorgers,LOC,0.0,0.0,de,1
-chars,chars,LOC,0.0,0.0,de,1
-Dresden,Dresden,LOC,-0.2333333333333333,0.0,de,1
-Ostmoderne,Ostmoderne,LOC,-0.2333333333333333,0.0,de,1
+Südchinesischen Meer,Südchinesischen Meer,LOC,0.0,0.0,de,2
+Geburtshoroskope,Geburtshoroskope,LOC,0.7,0.0,de,2
+US-,US-,LOC,-0.35,0.0,de,2
+Machtprobe,Machtprobe,LOC,-0.5,0.0,de,2
+Liebeslebens,Liebeslebens,LOC,0.7,0.0,de,2
+Stadtregierungen,Stadtregierungen,LOC,0.85,0.0,de,2
+Benghazi,Benghazi,LOC,-0.7,0.0,de,2
+NEW YORK,NEW YORK,LOC,0.5,0.0,de,2
+Merz-Besuch,Merz-Besuch,LOC,0.0,0.0,de,2
+Russischen Föderation,Russischen Föderation,LOC,0.35,0.0,de,2
+Lkw,Lkw,LOC,-0.5,0.0,de,2
+Berliner Verwaltungsgericht,Berliner Verwaltungsgericht,LOC,-0.5,0.0,de,2
+Oberstes Gericht,Oberstes Gericht,LOC,0.35,0.0,de,2
+CDU-Chef,CDU-Chef,LOC,0.0,0.0,de,2
+Zentrum Kiews,Zentrum Kiews,LOC,0.0,0.0,de,2
+Bari,Bari,LOC,0.0,0.0,de,2
+israelische Regierung,israelische Regierung,LOC,0.0,0.0,de,2
+Munitionsfabrik,Munitionsfabrik,LOC,0.0,0.0,de,2
+Unternehmensangaben,Unternehmensangaben,LOC,0.0,0.0,de,2
+Nahost-Konflikt,Nahost-Konflikt,LOC,0.0,0.0,de,2
+Nachbarn,Nachbarn,LOC,0.35,0.0,de,2
+Zypern,Zypern,LOC,0.35,0.0,de,2
+Simbabwe,Simbabwe,LOC,-1.0,0.0,de,2
+Sicherheitsfragen,Sicherheitsfragen,LOC,0.0,0.0,de,2
+Todesopfer,Todesopfer,LOC,-0.7749999999999999,0.0,de,2
+Pest-Institut,Pest-Institut,LOC,0.5,0.0,de,2
+Immobilienmarkt,Immobilienmarkt,LOC,0.0,0.0,de,2
+Kiew dieses Jahr von Russland,Kiew dieses Jahr von Russland,LOC,0.0,1.0,de,2
+Eralp,Eralp,LOC,-0.7,0.0,de,2
+Russlandgeschäfts von Unicredit,Russlandgeschäfts von Unicredit,LOC,-0.5,0.5,de,2
+Ecuador,Ecuador,LOC,-1.0,0.0,de,2
+Sachsen-Anhalts Landtag,Sachsen-Anhalts Landtag,LOC,0.0,0.0,de,2
+Starkregen,Starkregen,LOC,0.7,0.0,de,2
+Unternehmen-Liveblog,Unternehmen-Liveblog,LOC,-0.5,0.5,de,2
+Theater für ein Land,Theater für ein Land,LOC,0.35,0.0,de,2
+Landtag Sachsen-Anhalt,Landtag Sachsen-Anhalt,LOC,0.0,0.0,de,2
+Waldbrände,Waldbrände,LOC,0.7,0.0,de,2
+sächsische Landtag,sächsische Landtag,LOC,0.0,0.0,de,2
+Robotern,Robotern,LOC,0.85,0.0,de,1
+Nördlichen Marianen,Nördlichen Marianen,LOC,0.0,0.0,de,1
+Konstantinopel,Konstantinopel,LOC,0.0,0.0,de,1
+US-Gesandte,US-Gesandte,LOC,0.0,0.0,de,1
+antalya,antalya,LOC,0.0,0.0,de,1
 Militärflugplatz Achtubinsk,Militärflugplatz Achtubinsk,LOC,0.0,0.0,de,1
-Kürze beka…,Kürze beka…,LOC,0.0,0.0,de,1
-Odinga International Stadium,Odinga International Stadium,LOC,0.0,0.0,de,1
-weiss,weiss,LOC,0.85,0.0,de,1
+Enklave Kaliningrad,Enklave Kaliningrad,LOC,0.7,0.0,de,1
+Trümmer,Trümmer,LOC,0.0,0.0,de,1
+Khyber-Pass,Khyber-Pass,LOC,0.0,0.0,de,1
+CIA-Boss,CIA-Boss,LOC,0.0,0.0,de,1
+Grundstücken,Grundstücken,LOC,0.0,0.0,de,1
+Energieversorgers,Energieversorgers,LOC,0.0,0.0,de,1
+Ukraine-Front,Ukraine-Front,LOC,0.85,0.0,de,1
+Gerassimow,Gerassimow,LOC,-1.0,0.0,de,1
+New York +++ Russische,New York +++ Russische,LOC,0.0,0.0,de,1
+Bundesstaat,Bundesstaat,LOC,0.7,0.0,de,1
+Paschinjan,Paschinjan,LOC,0.0,1.0,de,1
+Sowjetrepubliken,Sowjetrepubliken,LOC,1.0,0.0,de,1
+Hightech,Hightech,LOC,0.0,0.0,de,1
+Südo…,Südo…,LOC,0.0,0.0,de,1
+Regimes,Regimes,LOC,0.0,0.0,de,1
+Gedenkzeremonie,Gedenkzeremonie,LOC,0.35,0.5,de,1
 Niger,Niger,LOC,0.0,0.0,de,1
-Niger Energieanlagen,Niger Energieanlagen,LOC,0.7,0.0,de,1
-Einsatzregeln,Einsatzregeln,LOC,0.3333333333333333,0.0,de,1
-InfrastrukturRussland,InfrastrukturRussland,LOC,0.0,1.0,de,1
-Kingdom-Tower-…,Kingdom-Tower-…,LOC,0.0,0.0,de,1
-Photovoltaik-Boom,Photovoltaik-Boom,LOC,0.0,0.0,de,1
-Büchen,Büchen,LOC,0.0,0.0,de,1
-Mutige Xenia Arkhipova,Mutige Xenia Arkhipova,LOC,0.0,0.0,de,1
-Bahnkatastrophe,Bahnkatastrophe,LOC,0.0,0.0,de,1
-Gemeinde,Gemeinde,LOC,0.0,0.0,de,1
-Rentner,Rentner,LOC,-0.7,0.0,de,1
-John-Wayne-Flughafen,John-Wayne-Flughafen,LOC,0.0,0.0,de,1
-Putins Drohnen-Terror,Putins Drohnen-Terror,LOC,-0.7,0.0,de,1
-Karlspreis,Karlspreis,LOC,0.0,0.0,de,1
-Hawaii,Hawaii,LOC,0.0,0.0,de,1
-Iran-Krieges,Iran-Krieges,LOC,0.0,0.0,de,1
-TotalEnergies,TotalEnergies,LOC,1.0,0.0,de,1
-Repsol,Repsol,LOC,1.0,0.0,de,1
-Vilnius,Vilnius,LOC,0.0,0.0,de,1
-roter Teppich,roter Teppich,LOC,0.0,0.0,de,1
-belarussischen Grenze,belarussischen Grenze,LOC,0.0,0.0,de,1
-Eindrücke,Eindrücke,LOC,0.0,0.0,de,1
-Würde,Würde,LOC,0.0,0.0,de,1
-Habeck,Habeck,LOC,0.0,0.0,de,1
-Sadio Konimba,Sadio Konimba,LOC,0.0,0.0,de,1
-Gebiet der …,Gebiet der …,LOC,0.0,0.0,de,1
-Bamako,Bamako,LOC,-0.7,0.0,de,1
-Enge,Enge,LOC,1.0,0.0,de,1
-Toulouse,Toulouse,LOC,0.2333333333333333,0.0,de,1
-US-Chipriesen,US-Chipriesen,LOC,0.0,0.0,de,1
-Klimaschutzziele,Klimaschutzziele,LOC,0.7,0.0,de,1
-Kaiserzeit,Kaiserzeit,LOC,0.0,0.0,de,1
-Ratte,Ratte,LOC,1.0,0.0,de,1
-Flughafen Leipzig/H…,Flughafen Leipzig/H…,LOC,0.0,0.0,de,1
-Bundesinnenministeriums,Bundesinnenministeriums,LOC,0.0,0.0,de,1
-Wortmeldungen,Wortmeldungen,LOC,0.0,0.0,de,1
-Asiens,Asiens,LOC,0.0,0.0,de,1
-Berliner Messe,Berliner Messe,LOC,-1.0,0.0,de,1
-Stopps,Stopps,LOC,0.0,0.0,de,1
-Kiew am Tag,Kiew am Tag,LOC,0.0,0.0,de,1
-Frührente,Frührente,LOC,0.0,0.0,de,1
-Tr…,Tr…,LOC,-0.6666666666666666,0.3333333333333333,de,1
-Preußen,Preußen,LOC,0.0,0.0,de,1
-Brexit,Brexit,LOC,0.0,0.0,de,1
-Köpenick,Köpenick,LOC,0.0,0.0,de,1
-San Antonio,San Antonio,LOC,0.0,0.0,de,1
-Parteipolitikerin,Parteipolitikerin,LOC,1.0,0.0,de,1
-AfD-Trauerspiel,AfD-Trauerspiel,LOC,-1.0,0.0,de,1
-Bundesfinanzminister,Bundesfinanzminister,LOC,0.0,0.0,de,1
-Energiebranche,Energiebranche,LOC,0.0,0.0,de,1
-Jet-Drohne,Jet-Drohne,LOC,0.0,0.0,de,1
-Durban,Durban,LOC,0.0,0.0,de,1
-Arbeitsminister,Arbeitsminister,LOC,0.0,0.0,de,1
-S. Stuchlik,S. Stuchlik,LOC,0.0,0.0,de,1
-Oleschky au,Oleschky au,LOC,0.0,0.0,de,1
-Trump-Leidensgenossen,Trump-Leidensgenossen,LOC,0.0,0.0,de,1
-Kiew Russlands,Kiew Russlands,LOC,-0.7,0.0,de,1
-Links-Aktivisten,Links-Aktivisten,LOC,0.0,0.0,de,1
-Land Berlin,Land Berlin,LOC,0.0,0.0,de,1
-Lügendetektortests,Lügendetektortests,LOC,0.0,0.0,de,1
-Nato-Verband,Nato-Verband,LOC,0.0,0.0,de,1
-Wolfsburg,Wolfsburg,LOC,0.0,0.0,de,1
-Anti-Drohnen-Netzen,Anti-Drohnen-Netzen,LOC,0.0,1.0,de,1
-Winnyzja,Winnyzja,LOC,0.0,0.0,de,1
-Verfassungsgericht,Verfassungsgericht,LOC,0.0,0.0,de,1
-Nato-Treffen,Nato-Treffen,LOC,0.0,0.0,de,1
-Laikipia,Laikipia,LOC,0.0,0.0,de,1
-Ring-Events,Ring-Events,LOC,0.0,0.0,de,1
-Zocker-Winter,Zocker-Winter,LOC,0.0,0.0,de,1
-Regierungsstillstand,Regierungsstillstand,LOC,0.0,0.0,de,1
-Costa Cruises,Costa Cruises,LOC,0.0,0.0,de,1
-Generalsekretär Rutte,Generalsekretär Rutte,LOC,0.0,0.0,de,1
-Südukraine,Südukraine,LOC,0.0,0.0,de,1
-Sch…,Sch…,LOC,1.0,0.0,de,1
-Nordkap,Nordkap,LOC,0.0,0.0,de,1
-Rosenthaler Platz,Rosenthaler Platz,LOC,-0.7,0.0,de,1
-Kreml-Herrscher,Kreml-Herrscher,LOC,0.0,0.0,de,1
-Orange County,Orange County,LOC,-1.0,0.0,de,1
-Binance,Binance,LOC,0.7,0.0,de,1
-Haustier,Haustier,LOC,0.0,0.0,de,1
-Käfig,Käfig,LOC,0.0,0.0,de,1
-Rassismusdebatte,Rassismusdebatte,LOC,0.0,0.0,de,1
-UK,UK,LOC,0.7,0.0,de,1
-Mariupol,Mariupol,LOC,0.0,0.0,de,1
-Geheim-Waffenruhe,Geheim-Waffenruhe,LOC,0.7,0.0,de,1
-Hessen,Hessen,LOC,0.0,0.0,de,1
-Patt-Situation,Patt-Situation,LOC,0.0,0.0,de,1
-Zocker-Duo,Zocker-Duo,LOC,0.0,0.0,de,1
-Ukrainern und Russen,Ukrainern und Russen,LOC,0.0,0.0,de,1
-SChneller,SChneller,LOC,0.7,0.0,de,1
-Aufruf,Aufruf,LOC,0.0,0.0,de,1
-Innenministerium,Innenministerium,LOC,0.0,0.0,de,1
-BILD-Informationen,BILD-Informationen,LOC,0.0,0.0,de,1
-Gesundheitsabkommen,Gesundheitsabkommen,LOC,0.0,0.0,de,1
-Afghanen,Afghanen,LOC,0.0,0.0,de,1
-Fraktionschef,Fraktionschef,LOC,0.0,0.0,de,1
-der Schweiz,der Schweiz,LOC,0.0,0.0,de,1
-Geisterstadt,Geisterstadt,LOC,0.0,0.0,de,1
-Russland-Afrika-Gipfel,Russland-Afrika-Gipfel,LOC,0.0,0.0,de,1
-Neuwahlen,Neuwahlen,LOC,0.0,0.0,de,1
-M. Aden,M. Aden,LOC,0.0,0.0,de,1
-SpaceX.,SpaceX.,LOC,1.0,0.0,de,1
-Drohnen-Vorfall,Drohnen-Vorfall,LOC,0.0,0.0,de,1
-Ukrainer,Ukrainer,LOC,-0.7,0.0,de,1
-Stromnetzen,Stromnetzen,LOC,0.0,0.0,de,1
-Ukraine …,Ukraine …,LOC,0.0,0.0,de,1
-Pipelines,Pipelines,LOC,0.0,0.0,de,1
-BelarusUkrainer,BelarusUkrainer,LOC,-0.7,0.0,de,1
-Windparks,Windparks,LOC,0.0,0.0,de,1
-Sascha,Sascha,LOC,-0.7,0.0,de,1
-Gebiet Mykolajiw,Gebiet Mykolajiw,LOC,-0.7,0.0,de,1
-Schwerdtner,Schwerdtner,LOC,0.0,0.0,de,1
-Königreich,Königreich,LOC,0.0,0.0,de,1
-Gefa…,Gefa…,LOC,0.0,0.0,de,1
-Nato-Länder,Nato-Länder,LOC,0.0,0.0,de,1
-Pullover,Pullover,LOC,0.0,0.0,de,1
-Treibeis,Treibeis,LOC,0.0,0.0,de,1
-VerhandlungsendeRussland,VerhandlungsendeRussland,LOC,0.0,0.0,de,1
-Horror-Pipeline,Horror-Pipeline,LOC,0.7,0.0,de,1
-Kupjansk,Kupjansk,LOC,0.7,0.0,de,1
-Dubai Tower,Dubai Tower,LOC,0.0,0.0,de,1
-Maxymili…,Maxymili…,LOC,0.0,0.0,de,1
-Kostjantyniwka,Kostjantyniwka,LOC,0.0,0.0,de,1
-russischen Küste,russischen Küste,LOC,0.0,0.0,de,1
-Ukraine-Gespräch,Ukraine-Gespräch,LOC,0.0,0.0,de,1
-US-Vertreter,US-Vertreter,LOC,0.0,0.0,de,1
-Eis-Seidenstraße,Eis-Seidenstraße,LOC,0.0,0.0,de,1
+Ukrainischen Landwirten,Ukrainischen Landwirten,LOC,-0.85,0.0,de,1
+Kaukasus,Kaukasus,LOC,-0.85,0.0,de,1
+Odinga International Stadium,Odinga International Stadium,LOC,0.0,0.0,de,1
+Schutzmacht Russland,Schutzmacht Russland,LOC,-1.0,0.0,de,1
+Feiertags-Feuerpausen,Feiertags-Feuerpausen,LOC,0.0,0.0,de,1
+Jerewan,Jerewan,LOC,0.0,0.0,de,1
+Aserbaidschan,Aserbaidschan,LOC,0.0,0.0,de,1
+Wiesbaden,Wiesbaden,LOC,0.0,0.0,de,1
+Luftabwehrtechnik,Luftabwehrtechnik,LOC,0.0,0.0,de,1
+Suwalki-Korridor,Suwalki-Korridor,LOC,0.7,0.0,de,1
+Silene,Silene,LOC,-1.0,0.0,de,1
+Atomkraftwerk Sapor…,Atomkraftwerk Sapor…,LOC,0.0,0.0,de,1
+Alpen,Alpen,LOC,0.0,0.0,de,1
+Stromausfall,Stromausfall,LOC,0.0,0.0,de,1
+Notstrom,Notstrom,LOC,0.0,0.0,de,1
+Sächsischer Landtag,Sächsischer Landtag,LOC,0.0,0.0,de,1
+Schnee,Schnee,LOC,0.0,0.0,de,1
+Dniprowska,Dniprowska,LOC,0.0,0.0,de,1
+Rot-Grün-Rot,Rot-Grün-Rot,LOC,0.0,0.0,de,1
+Verteidigungsministeriums,Verteidigungsministeriums,LOC,0.0,0.0,de,1
+Europäer,Europäer,LOC,1.0,0.0,de,1
+Parvathaneni Harish,Parvathaneni Harish,LOC,1.0,0.0,de,1
+Baden,Baden,LOC,0.0,0.0,de,1
+Indiens,Indiens,LOC,1.0,0.0,de,1
+groß…,groß…,LOC,0.0,0.0,de,1
 Flughafen Wnukowo,Flughafen Wnukowo,LOC,0.0,0.0,de,1
-Abschuss-Befehl,Abschuss-Befehl,LOC,0.0,0.0,de,1
-Bengtskär,Bengtskär,LOC,0.0,0.0,de,1
+Pullover,Pullover,LOC,0.0,0.0,de,1
+Hisbollah-Anhänger,Hisbollah-Anhänger,LOC,-1.0,0.0,de,1
+Tisch,Tisch,LOC,0.0,0.0,de,1
 Timmy,Timmy,LOC,-0.7,0.0,de,1
-Kampfjet-Pilot,Kampfjet-Pilot,LOC,0.0,0.0,de,1
+Lenas Hof,Lenas Hof,LOC,0.0,0.0,de,1
+Herr Grundberg,Herr Grundberg,LOC,-1.0,0.0,de,1
+Geran-Drohne,Geran-Drohne,LOC,0.0,0.0,de,1
 Liveblog Deutschland,Liveblog Deutschland,LOC,0.7,0.0,de,1
-Freundschaftsbrücke,Freundschaftsbrücke,LOC,0.0,0.0,de,1
 Díaz-Canel,Díaz-Canel,LOC,0.0,0.0,de,1
 Bloomberg,Bloomberg,LOC,0.0,0.0,de,1
 Gen-Z-Demo,Gen-Z-Demo,LOC,0.0,0.0,de,1
 Dampfsauna,Dampfsauna,LOC,0.7,0.0,de,1
 Spott,Spott,LOC,0.0,0.0,de,1
+Übersee,Übersee,LOC,0.0,0.0,de,1
 Klopp,Klopp,LOC,0.0,0.0,de,1
+UN-Sondergesandte,UN-Sondergesandte,LOC,0.0,0.0,de,1
 Herzogenaurach,Herzogenaurach,LOC,0.0,0.0,de,1
 Gewaltopfer,Gewaltopfer,LOC,0.0,0.0,de,1
-Kanadas,Kanadas,LOC,0.0,0.0,de,1
-Kopenhagen,Kopenhagen,LOC,0.0,0.0,de,1
-Demograf si,Demograf si,LOC,0.0,0.0,de,1
-dänische Regierung,dänische Regierung,LOC,0.0,0.0,de,1
-Leuchtturm,Leuchtturm,LOC,0.0,0.0,de,1
-Nördlichen Marianen,Nördlichen Marianen,LOC,0.0,0.0,de,1
-Merkurij,Merkurij,LOC,0.0,0.0,de,1
-Ukraine am Tropf,Ukraine am Tropf,LOC,0.0,0.0,de,1
-Russland zu…,Russland zu…,LOC,0.0,0.0,de,1
-Robotern,Robotern,LOC,0.85,0.0,de,1
-US-Gesandte,US-Gesandte,LOC,0.0,0.0,de,1
-Dauereinsatz,Dauereinsatz,LOC,0.0,0.0,de,1
-Angriffsvideo,Angriffsvideo,LOC,-0.7,0.0,de,1
-Grundstücken,Grundstücken,LOC,0.0,0.0,de,1
-Paars,Paars,LOC,0.0,0.0,de,1
-Bundesstaat,Bundesstaat,LOC,0.7,0.0,de,1
-Nazideutschland,Nazideutschland,LOC,0.0,0.0,de,1
-Kiew i…,Kiew i…,LOC,0.0,0.0,de,1
-groß…,groß…,LOC,0.0,0.0,de,1
-UN-Klimakonferenzen,UN-Klimakonferenzen,LOC,0.0,0.0,de,1
-Drohnen,Drohnen,LOC,0.0,0.0,de,1
-Truppenübun…,Truppenübun…,LOC,0.0,0.0,de,1
-Flecktarn,Flecktarn,LOC,0.0,0.0,de,1
-Brite,Brite,LOC,0.0,0.0,de,1
-Verhandlungstisch Platz,Verhandlungstisch Platz,LOC,0.0,0.0,de,1
-Russlands Nachschub,Russlands Nachschub,LOC,0.0,0.0,de,1
-Pentagon Stunden,Pentagon Stunden,LOC,0.0,0.0,de,1
-Flughafen Kopenhagen,Flughafen Kopenhagen,LOC,0.0,0.0,de,1
-Helsinki,Helsinki,LOC,0.0,0.0,de,1
+Nordkap,Nordkap,LOC,0.0,0.0,de,1
+Washing…,Washing…,LOC,0.0,0.0,de,1
 Meinungsforscher,Meinungsforscher,LOC,0.0,0.0,de,1
-Leyen,Leyen,LOC,0.0,0.0,de,1
-Beistandspflicht,Beistandspflicht,LOC,0.0,0.0,de,1
-Tunesien,Tunesien,LOC,0.0,0.0,de,1
-Qilin-Villa,Qilin-Villa,LOC,0.0,0.0,de,1
-Militärpersonal,Militärpersonal,LOC,0.7,0.0,de,1
-Südkoreas Luftverteidigungszone,Südkoreas Luftverteidigungszone,LOC,0.0,0.0,de,1
-Teileinsturz,Teileinsturz,LOC,0.0,0.0,de,1
-Putins Brücke,Putins Brücke,LOC,0.0,0.0,de,1
-Kertsch-Straßenbrücke,Kertsch-Straßenbrücke,LOC,0.0,0.0,de,1
-Betonbrocken im Wasser,Betonbrocken im Wasser,LOC,0.0,0.0,de,1
-große,große,LOC,0.0,0.0,de,1
-weiße Bogen,weiße Bogen,LOC,0.0,0.0,de,1
-Kertsch,Kertsch,LOC,0.0,0.0,de,1
-Kriegsverbrechen,Kriegsverbrechen,LOC,0.0,1.0,de,1
-Verdun,Verdun,LOC,0.0,0.0,de,1
-Deutsche-Bank-Leak,Deutsche-Bank-Leak,LOC,0.0,0.0,de,1
-Brüc…,Brüc…,LOC,0.0,0.0,de,1
-Irans,Irans,LOC,0.0,0.0,de,1
-Saudi-Arabiens,Saudi-Arabiens,LOC,-0.7,0.0,de,1
-Persischen Golf,Persischen Golf,LOC,-0.7,0.0,de,1
-Energiekrise,Energiekrise,LOC,0.0,0.0,de,1
-Inneren Russlands,Inneren Russlands,LOC,1.0,0.0,de,1
-Lebenswillens,Lebenswillens,LOC,0.0,0.0,de,1
-Gewandhaus Leipzig,Gewandhaus Leipzig,LOC,0.0,0.0,de,1
-Wiener Staatsoper,Wiener Staatsoper,LOC,0.0,0.0,de,1
-Slatopol,Slatopol,LOC,-1.0,0.0,de,1
-Kiews Sanktionsliste,Kiews Sanktionsliste,LOC,-1.0,0.0,de,1
-Greenpeace,Greenpeace,LOC,0.0,0.0,de,1
-US-Medien,US-Medien,LOC,-1.0,0.0,de,1
-Bergen von Shenzhen,Bergen von Shenzhen,LOC,0.0,0.0,de,1
-Adens,Adens,LOC,0.0,0.0,de,1
-EU-Sanktionen,EU-Sanktionen,LOC,0.0,0.0,de,1
-Trump-Ära,Trump-Ära,LOC,-0.7,0.0,de,1
-Veröffentlichung,Veröffentlichung,LOC,1.0,0.0,de,1
-EU-Klimakommissar,EU-Klimakommissar,LOC,-1.0,0.0,de,1
-Freitagabend,Freitagabend,LOC,0.0,0.0,de,1
-Wetterwoche,Wetterwoche,LOC,-1.0,0.0,de,1
-Köln-Ostheim,Köln-Ostheim,LOC,0.0,0.0,de,1
-Einschlägen,Einschlägen,LOC,0.0,0.0,de,1
-Niederösterreichs,Niederösterreichs,LOC,0.7,0.0,de,1
-Waldbränden,Waldbränden,LOC,0.7,0.0,de,1
-hinblickt,hinblickt,LOC,0.0,0.0,de,1
-Sabotage-Versuch,Sabotage-Versuch,LOC,0.0,0.0,de,1
-Minimalkompromiss,Minimalkompromiss,LOC,0.0,0.0,de,1
-Urals,Urals,LOC,0.0,0.0,de,1
-UN-Konferenz,UN-Konferenz,LOC,0.0,0.0,de,1
-Gebietes Dnipropetr…,Gebietes Dnipropetr…,LOC,-1.0,0.0,de,1
-Brent,Brent,LOC,0.0,0.0,de,1
-Grenzübergänge,Grenzübergänge,LOC,0.0,0.0,de,1
-Insel,Insel,LOC,0.0,0.0,de,1
-Deutschla…,Deutschla…,LOC,-0.35,0.0,de,1
-Piwdennyj-Brücke,Piwdennyj-Brücke,LOC,0.0,0.0,de,1
-Dänemarks,Dänemarks,LOC,0.0,0.0,de,1
-Milliardenhöhe,Milliardenhöhe,LOC,0.0,0.0,de,1
-Podilsko-Woskresenskyj-,Podilsko-Woskresenskyj-,LOC,0.0,0.0,de,1
-Putin-Terror,Putin-Terror,LOC,0.0,0.0,de,1
-Supermarkt-Hacks,Supermarkt-Hacks,LOC,0.0,0.0,de,1
-Konstantinopel,Konstantinopel,LOC,0.0,0.0,de,1
-antalya,antalya,LOC,0.0,0.0,de,1
-Cortina,Cortina,LOC,0.0,0.0,de,1
-US-Präsident Russland,US-Präsident Russland,LOC,0.1333333333333333,0.0,de,1
-Street Art,Street Art,LOC,0.0,0.0,de,1
+Costa Cruises,Costa Cruises,LOC,0.0,0.0,de,1
+US-Vertreter,US-Vertreter,LOC,0.0,0.0,de,1
+Ukraine-Gespräch,Ukraine-Gespräch,LOC,0.0,0.0,de,1
+Kostjantyniwka,Kostjantyniwka,LOC,0.0,0.0,de,1
+weiterlesenNew York,weiterlesenNew York,LOC,0.0,1.0,de,1
+Neu-Delhi,Neu-Delhi,LOC,0.0,0.0,de,1
+UN-Klimakonferenzen,UN-Klimakonferenzen,LOC,0.0,0.0,de,1
+Ghana,Ghana,LOC,0.0,0.0,de,1
+Drohnen,Drohnen,LOC,0.0,0.0,de,1
+Drohnen-Produktion,Drohnen-Produktion,LOC,0.0,0.0,de,1
+Verhandlungstisch Platz,Verhandlungstisch Platz,LOC,0.0,0.0,de,1
+Luftraums,Luftraums,LOC,0.0,0.0,de,1
+Pentagon Stunden,Pentagon Stunden,LOC,0.0,0.0,de,1
+Helsinki,Helsinki,LOC,0.0,0.0,de,1
+Kingdom-Tower-…,Kingdom-Tower-…,LOC,0.0,0.0,de,1
+Paris“-Staffel,Paris“-Staffel,LOC,0.0,0.0,de,1
+Maxymili…,Maxymili…,LOC,0.0,0.0,de,1
+spanische Regierung,spanische Regierung,LOC,-0.7,0.0,de,1
+Dachverbands,Dachverbands,LOC,0.0,0.0,de,1
+Demograf si,Demograf si,LOC,0.0,0.0,de,1
+Kanadas,Kanadas,LOC,0.0,0.0,de,1
+VerhandlungsendeRussland,VerhandlungsendeRussland,LOC,0.0,0.0,de,1
+Anhänger,Anhänger,LOC,0.7,0.0,de,1
+Horror-Pipeline,Horror-Pipeline,LOC,0.7,0.0,de,1
+Berliner Linkspartei,Berliner Linkspartei,LOC,0.0,0.0,de,1
+Huthi-Rebellen,Huthi-Rebellen,LOC,-1.0,0.0,de,1
+Kupjansk,Kupjansk,LOC,0.7,0.0,de,1
+Schön-Klinik-Gruppe,Schön-Klinik-Gruppe,LOC,0.0,0.0,de,1
+Jasminfeld,Jasminfeld,LOC,0.0,0.0,de,1
+Paderborn,Paderborn,LOC,0.0,0.0,de,1
+Anschlag,Anschlag,LOC,0.7,0.0,de,1
+Südafrika …,Südafrika …,LOC,0.0,0.0,de,1
+Eislaufweltverband,Eislaufweltverband,LOC,-1.0,0.0,de,1
+Reg…,Reg…,LOC,0.0,0.0,de,1
+Playboy-Titeln,Playboy-Titeln,LOC,0.0,0.0,de,1
+Polnische Regierung,Polnische Regierung,LOC,0.0,0.0,de,1
+MadridSevilla,MadridSevilla,LOC,0.0,0.0,de,1
+Madrid–Sevilla,Madrid–Sevilla,LOC,0.0,0.0,de,1
+Ouagadougou,Ouagadougou,LOC,0.0,0.0,de,1
+Portuguese Cinema Days,Portuguese Cinema Days,LOC,0.0,0.0,de,1
 Spree,Spree,LOC,0.0,0.0,de,1
-Lagerhäuser,Lagerhäuser,LOC,0.0,1.0,de,1
-Russin,Russin,LOC,0.0,0.0,de,1
-Drohnen-Einschlägen,Drohnen-Einschlägen,LOC,0.0,1.0,de,1
+China …,China …,LOC,0.0,0.0,de,1
+G20-Gipfels,G20-Gipfels,LOC,1.0,0.0,de,1
+Nationalgarde-Haus,Nationalgarde-Haus,LOC,-1.0,0.0,de,1
+Handelsdeals,Handelsdeals,LOC,0.0,0.0,de,1
+Belgrader,Belgrader,LOC,0.0,0.0,de,1
+Münchens,Münchens,LOC,-1.0,0.0,de,1
 Entwicklungszentrum,Entwicklungszentrum,LOC,0.0,0.0,de,1
 Tesla,Tesla,LOC,0.0,0.0,de,1
 Dlf Kultur,Dlf Kultur,LOC,0.0,0.0,de,1
-Sicherheitsinteressen,Sicherheitsinteressen,LOC,0.0,0.0,de,1
+Miniatur-Empfänger,Miniatur-Empfänger,LOC,0.0,0.0,de,1
+Trump National Doral,Trump National Doral,LOC,0.0,0.0,de,1
+Banking-App,Banking-App,LOC,0.7,0.0,de,1
 Jugendspiele,Jugendspiele,LOC,-1.0,0.0,de,1
-Dakar,Dakar,LOC,0.0,0.0,de,1
+Belta,Belta,LOC,0.0,0.0,de,1
+Heizperiode,Heizperiode,LOC,0.0,0.0,de,1
 Europäische Staaten,Europäische Staaten,LOC,0.0,0.0,de,1
-Oleksandra Kazarovytska,Oleksandra Kazarovytska,LOC,-1.0,0.0,de,1
-Leuchtturm Seeleuten,Leuchtturm Seeleuten,LOC,0.0,0.8,de,1
-Weißen Haus +++,Weißen Haus +++,LOC,0.35,0.5,de,1
-Warum Norwegen,Warum Norwegen,LOC,0.0,0.0,de,1
-Sumy,Sumy,LOC,0.0,0.0,de,1
-Kampfverbandes,Kampfverbandes,LOC,-1.0,0.0,de,1
-Schwarzenbergplatz,Schwarzenbergplatz,LOC,0.0,0.0,de,1
-Korea Exchange,Korea Exchange,LOC,0.0,0.0,de,1
-Stromausfällen,Stromausfällen,LOC,0.0,0.0,de,1
-Russen-Störsignale,Russen-Störsignale,LOC,0.0,0.0,de,1
-Rostock,Rostock,LOC,-0.7,0.0,de,1
-US-Konsortium,US-Konsortium,LOC,0.0,0.0,de,1
-Identifizierung d…,Identifizierung d…,LOC,-1.0,0.0,de,1
-Deal-Versprechen,Deal-Versprechen,LOC,0.0,0.0,de,1
-Portuguese Cinema Days,Portuguese Cinema Days,LOC,0.0,0.0,de,1
-B…,B…,LOC,0.0,0.0,de,1
-Libyens,Libyens,LOC,0.0,0.0,de,1
-Reservisten,Reservisten,LOC,0.0,0.0,de,1
+Belgorod,Belgorod,LOC,-1.0,0.0,de,1
 Rücktritt,Rücktritt,LOC,0.0,0.0,de,1
 großen Wahltag,großen Wahltag,LOC,0.7,0.0,de,1
-Mailand,Mailand,LOC,0.0,0.0,de,1
+Gefangenenaustausch,Gefangenenaustausch,LOC,0.0,0.0,de,1
 Gang scha…,Gang scha…,LOC,0.0,1.0,de,1
 Commonwealth-Gipfel,Commonwealth-Gipfel,LOC,0.0,0.0,de,1
 Regen,Regen,LOC,-0.35,0.5,de,1
 Amt des Verkehrsministers,Amt des Verkehrsministers,LOC,0.0,0.0,de,1
 Kastilien-La Mancha,Kastilien-La Mancha,LOC,0.0,0.0,de,1
 Blaue Welle,Blaue Welle,LOC,-0.7,0.0,de,1
-Golf,Golf,LOC,0.0,0.0,de,1
 Oxford Street,Oxford Street,LOC,0.0,0.0,de,1
+Nowaja Guta,Nowaja Guta,LOC,0.0,0.0,de,1
 Eishockey-Watschn,Eishockey-Watschn,LOC,0.7,0.0,de,1
 Schytomyr,Schytomyr,LOC,0.0,0.0,de,1
 US-Ukrainepolitik,US-Ukrainepolitik,LOC,0.0,0.0,de,1
 Australiens,Australiens,LOC,1.0,0.0,de,1
+Milei,Milei,LOC,0.0,0.0,de,1
+Großer Gefangenenaustausch,Großer Gefangenenaustausch,LOC,0.7,0.0,de,1
 Sandalen,Sandalen,LOC,0.0,0.0,de,1
+Nato-Land Lettland,Nato-Land Lettland,LOC,0.0,0.0,de,1
 Guangzhou,Guangzhou,LOC,0.7,0.0,de,1
 afrikanischen Kontinents,afrikanischen Kontinents,LOC,0.0,0.0,de,1
+Russland-Spur,Russland-Spur,LOC,0.7,0.0,de,1
 Liverpool,Liverpool,LOC,0.0,0.0,de,1
-Velo,Velo,LOC,0.0,0.0,de,1
-Belgorod,Belgorod,LOC,-1.0,0.0,de,1
-Heizperiode,Heizperiode,LOC,0.0,0.0,de,1
-Upinniemi,Upinniemi,LOC,0.0,0.0,de,1
-IAEA-Chef Grossi,IAEA-Chef Grossi,LOC,0.0,0.0,de,1
-Ouagadougou,Ouagadougou,LOC,0.0,0.0,de,1
-Midterms,Midterms,LOC,0.0,0.0,de,1
-Vizepräsident J. D.,Vizepräsident J. D.,LOC,-0.7,0.0,de,1
-Tiefe,Tiefe,LOC,0.0,0.0,de,1
-zweitgr…,zweitgr…,LOC,0.0,0.0,de,1
-Schutzmacht Russland,Schutzmacht Russland,LOC,-1.0,0.0,de,1
-Jerewan,Jerewan,LOC,0.0,0.0,de,1
-Aserbaidschan,Aserbaidschan,LOC,0.0,0.0,de,1
-polen,polen,LOC,0.0,0.0,de,1
-ukrainischen Staat,ukrainischen Staat,LOC,0.0,0.0,de,1
-Penthouse,Penthouse,LOC,-0.7,0.0,de,1
-Gedenkzeremonie,Gedenkzeremonie,LOC,0.35,0.5,de,1
-Suwalki-Korridor,Suwalki-Korridor,LOC,0.7,0.0,de,1
-Kiews Brücken,Kiews Brücken,LOC,0.0,0.0,de,1
-Sicherheitskreisen,Sicherheitskreisen,LOC,0.0,0.0,de,1
-Atomkraftwerk Sapor…,Atomkraftwerk Sapor…,LOC,0.0,0.0,de,1
-Stromausfall,Stromausfall,LOC,0.0,0.0,de,1
-Notstrom,Notstrom,LOC,0.0,0.0,de,1
-Grafiken,Grafiken,LOC,0.0,0.0,de,1
-litauischen Stadt,litauischen Stadt,LOC,0.0,0.0,de,1
-Dniprowska,Dniprowska,LOC,0.0,0.0,de,1
-Südo…,Südo…,LOC,0.0,0.0,de,1
-Drohnenangriffen,Drohnenangriffen,LOC,0.0,0.0,de,1
-Zivilschutz-Apps,Zivilschutz-Apps,LOC,0.0,0.0,de,1
-Klaipėda,Klaipėda,LOC,0.0,0.0,de,1
-Memel,Memel,LOC,0.0,0.0,de,1
-Verteidigungsministeriums,Verteidigungsministeriums,LOC,0.0,0.0,de,1
-Europäer,Europäer,LOC,1.0,0.0,de,1
-Legende,Legende,LOC,0.0,0.8,de,1
-Regimes,Regimes,LOC,0.0,0.0,de,1
-Tripolis,Tripolis,LOC,-0.7,0.0,de,1
-Kaukasus,Kaukasus,LOC,-0.85,0.0,de,1
-Raketenangriffen,Raketenangriffen,LOC,0.0,0.0,de,1
-Kanzler-Rede,Kanzler-Rede,LOC,0.0,0.0,de,1
-Typhoon,Typhoon,LOC,1.0,0.0,de,1
-Wellington zei…,Wellington zei…,LOC,-0.7,0.0,de,1
+Dakar,Dakar,LOC,0.0,0.0,de,1
+US-Präsident Russland,US-Präsident Russland,LOC,0.1333333333333333,0.0,de,1
+Unterzahl,Unterzahl,LOC,0.0,0.0,de,1
+TV-Sendern,TV-Sendern,LOC,-1.0,0.0,de,1
 Wellington,Wellington,LOC,-0.7,0.0,de,1
-baltischen Staaten,baltischen Staaten,LOC,0.0,0.0,de,1
+Krankenwagen,Krankenwagen,LOC,0.0,1.0,de,1
 Österreicher,Österreicher,LOC,0.0,0.0,de,1
 G'schichteln,G'schichteln,LOC,0.0,0.0,de,1
-Trump-Appell,Trump-Appell,LOC,0.0,0.0,de,1
-Edinburgh,Edinburgh,LOC,0.0,0.0,de,1
-Nordsee,Nordsee,LOC,0.0,0.0,de,1
+Kriegswirtschaft Moskaus,Kriegswirtschaft Moskaus,LOC,0.7,0.0,de,1
+Onlinenetzwerken,Onlinenetzwerken,LOC,-1.0,0.0,de,1
 Landes Stromausfälle,Landes Stromausfälle,LOC,0.0,0.0,de,1
-San Francisco,San Francisco,LOC,0.0,0.0,de,1
+Baric,Baric,LOC,-1.0,0.0,de,1
+Hitze,Hitze,LOC,0.0,0.0,de,1
+Belgrad Behördenangaben,Belgrad Behördenangaben,LOC,-1.0,0.0,de,1
 Do…,Do…,LOC,0.0,0.0,de,1
+Elektro-Lkw,Elektro-Lkw,LOC,0.0,1.0,de,1
 Luxus in Frankreich,Luxus in Frankreich,LOC,0.0,0.0,de,1
 Luxus zu Hause,Luxus zu Hause,LOC,0.0,0.0,de,1
+Ausnahmezustand,Ausnahmezustand,LOC,0.0,0.0,de,1
+Einsatzregeln,Einsatzregeln,LOC,0.3333333333333333,0.0,de,1
 Elversberg,Elversberg,LOC,1.0,0.0,de,1
 Propaganda-Geschichtsbüchern,Propaganda-Geschichtsbüchern,LOC,0.0,0.0,de,1
 Grasse,Grasse,LOC,0.0,0.0,de,1
-Schattenflotte …,Schattenflotte …,LOC,0.0,0.0,de,1
-Jasminfeld,Jasminfeld,LOC,0.0,0.0,de,1
+Niger Energieanlagen,Niger Energieanlagen,LOC,0.7,0.0,de,1
+Katastrophe,Katastrophe,LOC,0.0,0.0,de,1
 Akkord,Akkord,LOC,0.0,0.0,de,1
-Dissens,Dissens,LOC,0.0,1.0,de,1
-Unterzahl,Unterzahl,LOC,0.0,0.0,de,1
-Paderborn,Paderborn,LOC,0.0,0.0,de,1
-Ghana,Ghana,LOC,0.0,0.0,de,1
-Schön-Klinik-Gruppe,Schön-Klinik-Gruppe,LOC,0.0,0.0,de,1
-Führerhaus,Führerhaus,LOC,0.0,0.0,de,1
-LGBTQ-Protest,LGBTQ-Protest,LOC,0.7,0.0,de,1
-Baden-Württembergs,Baden-Württembergs,LOC,0.0,0.0,de,1
-Statistische Bundesamt,Statistische Bundesamt,LOC,0.0,0.0,de,1
-Hindukusch,Hindukusch,LOC,0.0,0.0,de,1
-Bootsflüchtlinge,Bootsflüchtlinge,LOC,0.0,0.0,de,1
-Ärmelkanal,Ärmelkanal,LOC,0.0,0.0,de,1
-US-Investor,US-Investor,LOC,0.0,0.0,de,1
-K-Theater,K-Theater,LOC,0.0,0.0,de,1
-Brüsseler,Brüsseler,LOC,-1.0,0.0,de,1
-Durchschnittsalter,Durchschnittsalter,LOC,0.0,0.0,de,1
-Wales,Wales,LOC,0.0,0.0,de,1
-Etat-Lücke,Etat-Lücke,LOC,0.0,0.0,de,1
-Terrorlager,Terrorlager,LOC,0.0,0.0,de,1
-Kaliningrads,Kaliningrads,LOC,1.0,0.0,de,1
-Taliban,Taliban,LOC,0.0,0.0,de,1
-Tankrabatt,Tankrabatt,LOC,0.0,0.0,de,1
-Bürogebäude,Bürogebäude,LOC,0.0,0.0,de,1
-ARD-Studios Tel Aviv,ARD-Studios Tel Aviv,LOC,0.0,0.8,de,1
-Wohlstands,Wohlstands,LOC,0.0,0.0,de,1
-Berlin-Wahl,Berlin-Wahl,LOC,0.0,0.0,de,1
-Neues Straßenkinderhaus,Neues Straßenkinderhaus,LOC,0.0,0.0,de,1
-Amt des Vizepräsidenten,Amt des Vizepräsidenten,LOC,0.0,0.0,de,1
-Flughafen Tempelhof,Flughafen Tempelhof,LOC,0.7,0.0,de,1
-Regierungschefs,Regierungschefs,LOC,0.0,0.0,de,1
-Krisenzeiten,Krisenzeiten,LOC,0.0,0.0,de,1
-US-Mörderin Pike,US-Mörderin Pike,LOC,0.7,0.0,de,1
-Straße,Straße,LOC,0.7,0.0,de,1
-Baa-Atoll,Baa-Atoll,LOC,0.0,0.0,de,1
-Kli…,Kli…,LOC,0.0,0.0,de,1
-nan Äthiopien,nan Äthiopien,LOC,0.0,0.0,de,1
-Sanaa,Sanaa,LOC,0.0,0.0,de,1
-Jemens,Jemens,LOC,0.0,0.0,de,1
-Fairfield,Fairfield,LOC,0.0,0.0,de,1
-Eritreas,Eritreas,LOC,0.0,0.0,de,1
-Antikriegsdemonstrationen,Antikriegsdemonstrationen,LOC,0.0,0.0,de,1
-Volkspark Hasenheide,Volkspark Hasenheide,LOC,0.0,0.0,de,1
-Unterkunft,Unterkunft,LOC,0.5,0.5,de,1
-Nachbarn,Nachbarn,LOC,0.0,0.0,de,1
-El Niño m…,El Niño m…,LOC,0.7,0.0,de,1
-Nordrhein-Westfalen,Nordrhein-Westfalen,LOC,0.0,0.0,de,1
-Duisburg,Duisburg,LOC,0.0,0.0,de,1
-Baumschulenweg,Baumschulenweg,LOC,-1.0,0.0,de,1
-Groß Glienicker Heide,Groß Glienicker Heide,LOC,0.7,0.0,de,1
-Groß Glienicke,Groß Glienicke,LOC,0.7,0.0,de,1
-Potsdamer,Potsdamer,LOC,0.7,0.0,de,1
-KI-Konzernen,KI-Konzernen,LOC,1.0,0.0,de,1
-Koreanische Halbinsel,Koreanische Halbinsel,LOC,0.0,0.0,de,1
-Bet,Bet,LOC,0.0,0.0,de,1
-Baharestan-Platz,Baharestan-Platz,LOC,0.0,0.0,de,1
-Waffenkomponenten,Waffenkomponenten,LOC,0.0,0.0,de,1
-Korea-Konflikt,Korea-Konflikt,LOC,0.0,0.0,de,1
-Land Waffenteile,Land Waffenteile,LOC,0.0,0.0,de,1
-Linken-Wahlsieg,Linken-Wahlsieg,LOC,0.0,0.0,de,1
-Saudi-Arabien am Roten Meer,Saudi-Arabien am Roten Meer,LOC,1.0,0.0,de,1
-Bab al‑Mandab,Bab al‑Mandab,LOC,0.0,0.0,de,1
-Roten Meer,Roten Meer,LOC,0.0,0.0,de,1
-Huthi-Milizen,Huthi-Milizen,LOC,0.0,0.0,de,1
-Minenexplosionen,Minenexplosionen,LOC,-0.7,0.0,de,1
-Südkoreaverantwortlich,Südkoreaverantwortlich,LOC,0.0,0.0,de,1
-Puerto Rico,Puerto Rico,LOC,-0.7,0.0,de,1
-Luxushotel,Luxushotel,LOC,1.0,0.0,de,1
-Nobus,Nobus,LOC,1.0,0.0,de,1
-Restaurant San Juan anzukündi…,Restaurant San Juan anzukündi…,LOC,1.0,0.0,de,1
-Trump-Partei,Trump-Partei,LOC,0.0,0.0,de,1
-Iowa,Iowa,LOC,0.0,0.0,de,1
-Michigan,Michigan,LOC,0.0,0.0,de,1
-Ohio,Ohio,LOC,0.0,0.0,de,1
-Kansas,Kansas,LOC,0.0,0.0,de,1
-Deutschland/Russland,Deutschland/Russland,LOC,0.0,0.0,de,1
-Vereinigten Königreich,Vereinigten Königreich,LOC,0.0,0.0,de,1
-Redaktionsnetzwerks Deutschland,Redaktionsnetzwerks Deutschland,LOC,0.0,0.0,de,1
-Nachzählung,Nachzählung,LOC,0.0,0.0,de,1
-Demilitarisierten Zone,Demilitarisierten Zone,LOC,-1.0,0.0,de,1
-Gepäck,Gepäck,LOC,0.0,0.0,de,1
-Mekele,Mekele,LOC,1.0,0.0,de,1
-Nachrichtenportal Ljudij Baikala,Nachrichtenportal Ljudij Baikala,LOC,-0.7,0.0,de,1
-Irland-Spiel,Irland-Spiel,LOC,0.0,0.0,de,1
-weiterlesenKiew,weiterlesenKiew,LOC,0.0,0.0,de,1
-Merz-Besuch TTS-Player,Merz-Besuch TTS-Player,LOC,0.0,0.0,de,1
-Nordlicht-Zauber,Nordlicht-Zauber,LOC,0.0,0.0,de,1
-Kanzler Kiew,Kanzler Kiew,LOC,0.7,0.0,de,1
-Nairobi04.10.2026,Nairobi04.10.2026,LOC,0.0,0.0,de,1
-Sonntagmorgen,Sonntagmorgen,LOC,0.0,0.0,de,1
-Regierungskreisen,Regierungskreisen,LOC,-0.15000000000000002,0.0,de,1
-Bundeskanzler,Bundeskanzler,LOC,0.0,0.0,de,1
-Gaza-Stadt,Gaza-Stadt,LOC,-1.0,0.0,de,1
-Ranghöchster Hamas-Vertreter,Ranghöchster Hamas-Vertreter,LOC,-1.0,0.0,de,1
-Alarm,Alarm,LOC,0.0,0.0,de,1
-Birte Mensing,Birte Mensing,LOC,0.0,0.0,de,1
-Iren,Iren,LOC,0.0,0.0,de,1
-Abgeordnetenhauses,Abgeordnetenhauses,LOC,0.0,0.0,de,1
-Niederlande,Niederlande,LOC,-0.7,0.0,de,1
-Sankt Döner,Sankt Döner,LOC,0.0,0.0,de,1
-Putins Behauptungen,Putins Behauptungen,LOC,-1.0,0.0,de,1
-Irlands,Irlands,LOC,0.0,0.0,de,1
-Rednerpult,Rednerpult,LOC,0.0,0.0,de,1
-Magdeburger Landtag,Magdeburger Landtag,LOC,0.0,1.0,de,1
-Seuche,Seuche,LOC,0.0,0.0,de,1
-Herzen Kyjiws,Herzen Kyjiws,LOC,0.0,0.0,de,1
-Einkaufszentrums Galleria,Einkaufszentrums Galleria,LOC,0.0,1.0,de,1
-Berlin</em,Berlin</em,LOC,0.85,0.0,de,1
-<em>,<em>,LOC,0.85,0.0,de,1
-Buchmesse,Buchmesse,LOC,0.0,0.0,de,1
-Juwelier,Juwelier,LOC,0.0,0.0,de,1
-Modegeschäften,Modegeschäften,LOC,0.0,0.0,de,1
-Apotheke,Apotheke,LOC,0.0,0.0,de,1
-Nations-League-Spiel,Nations-League-Spiel,LOC,0.0,0.0,de,1
-Einzelhandelsfläche,Einzelhandelsfläche,LOC,0.0,0.0,de,1
-Berlin-Mitte,Berlin-Mitte,LOC,0.0,0.0,de,1
-Wnukowo,Wnukowo,LOC,0.35,0.5,de,1
-Fahrradstadt,Fahrradstadt,LOC,0.0,0.0,de,1
-Brücke,Brücke,LOC,0.0,0.0,de,1
-Kyjiwer,Kyjiwer,LOC,0.0,0.0,de,1
-Krasnodar am Schwarzen Meer,Krasnodar am Schwarzen Meer,LOC,0.35,0.5,de,1
-Sotschi,Sotschi,LOC,0.35,0.5,de,1
-Sankt Petersburg,Sankt Petersburg,LOC,0.35,0.5,de,1
-Scheremetjewo,Scheremetjewo,LOC,0.35,0.5,de,1
-Leipziger Platz,Leipziger Platz,LOC,0.0,0.0,de,1
-Drei-Millionen-Stadt,Drei-Millionen-Stadt,LOC,0.0,0.0,de,1
-Oberstes Gericht,Oberstes Gericht,LOC,0.0,0.0,de,1
-Gegner,Gegner,LOC,0.0,0.0,de,1
-AfD-Kandidat,AfD-Kandidat,LOC,0.0,0.0,de,1
-Wahlkreis Spandau,Wahlkreis Spandau,LOC,0.0,0.0,de,1
-Berliner Abgeordnetenhauswahl,Berliner Abgeordnetenhauswahl,LOC,0.0,0.0,de,1
-Stoßzeiten,Stoßzeiten,LOC,0.0,0.0,de,1
-Sekundentakt,Sekundentakt,LOC,0.0,0.0,de,1
-Oberwallstraße,Oberwallstraße,LOC,0.0,0.0,de,1
-Innenstadt,Innenstadt,LOC,0.0,0.0,de,1
-Leipziger Straße,Leipziger Straße,LOC,0.0,0.0,de,1
-Houthi-Miliz,Houthi-Miliz,LOC,0.0,0.0,de,1
-Bombenterror,Bombenterror,LOC,0.0,0.0,de,1
-Huthi-Terror,Huthi-Terror,LOC,0.0,0.0,de,1
-Brasília,Brasília,LOC,0.0,0.0,de,1
-Abin,Abin,LOC,0.0,0.0,de,1
-Russland-Sorge,Russland-Sorge,LOC,0.0,0.0,de,1
-Burjatien,Burjatien,LOC,0.0,0.0,de,1
-Mitte-rechts-Partei,Mitte-rechts-Partei,LOC,0.0,0.0,de,1
-Russische Laborantin,Russische Laborantin,LOC,-1.0,0.0,de,1
-Kiew ++ Selenskyj,Kiew ++ Selenskyj,LOC,0.0,1.0,de,1
-Militärmanöver,Militärmanöver,LOC,0.0,0.0,de,1
-Berlin-Köpenick,Berlin-Köpenick,LOC,-1.0,0.0,de,1
-Präsidiums der Akademie,Präsidiums der Akademie,LOC,0.0,0.0,de,1
-Umgang,Umgang,LOC,0.0,0.0,de,1
-Wachs-Döner,Wachs-Döner,LOC,0.0,0.0,de,1
-Ottawa River,Ottawa River,LOC,0.0,0.0,de,1
-Veteranen,Veteranen,LOC,0.0,0.0,de,1
-Kremlpartei,Kremlpartei,LOC,0.0,0.0,de,1
-Prognose,Prognose,LOC,0.0,0.0,de,1
-Anti-Drohnen-Kuppel,Anti-Drohnen-Kuppel,LOC,0.0,0.0,de,1
-Konsequenzen,Konsequenzen,LOC,-1.0,0.0,de,1
-Einwanderervierteln,Einwanderervierteln,LOC,0.7,0.0,de,1
-Taipeh,Taipeh,LOC,0.0,1.0,de,1
-Los Angeles,Los Angeles,LOC,0.7,0.0,de,1
-Tatarstan,Tatarstan,LOC,0.0,0.0,de,1
-Alabuga,Alabuga,LOC,0.0,0.0,de,1
-Drohnenfabriken,Drohnenfabriken,LOC,0.0,0.0,de,1
-internationalen Flughafen,internationalen Flughafen,LOC,0.0,0.0,de,1
-Teeplantagen,Teeplantagen,LOC,0.0,0.0,de,1
-Fort W…,Fort W…,LOC,0.0,0.0,de,1
-Interfax,Interfax,LOC,-1.0,0.0,de,1
-Nato,Nato,LOC,0.0,0.0,de,1
-Bereichen Land,Bereichen Land,LOC,0.0,0.0,de,1
-Luftabwehrtechnik,Luftabwehrtechnik,LOC,0.0,0.0,de,1
-Strafgerichtshof,Strafgerichtshof,LOC,0.0,0.0,de,1
-Kreml erfre…,Kreml erfre…,LOC,0.0,0.0,de,1
-Tankstopp,Tankstopp,LOC,0.0,0.0,de,1
-Energiemarkt un…,Energiemarkt un…,LOC,-0.7,0.0,de,1
-Sor…,Sor…,LOC,0.0,0.0,de,1
-PAris,PAris,LOC,0.0,0.0,de,1
-Kriegsszenarien,Kriegsszenarien,LOC,-1.0,0.0,de,1
-Wahlzettel,Wahlzettel,LOC,0.0,0.0,de,1
-Lyman,Lyman,LOC,0.15000000000000002,0.0,de,1
-Außenwelt,Außenwelt,LOC,0.0,0.0,de,1
-Ruinenstadt,Ruinenstadt,LOC,0.0,0.0,de,1
-Kreisen Moskauer Germanisten,Kreisen Moskauer Germanisten,LOC,0.7,0.0,de,1
-Merz-Desaster,Merz-Desaster,LOC,0.0,0.0,de,1
-Projekts 677 Lada,Projekts 677 Lada,LOC,0.0,0.0,de,1
-US-Bundesstaat,US-Bundesstaat,LOC,0.0,0.0,de,1
-Nordseeküste,Nordseeküste,LOC,0.7,0.0,de,1
-Esbjerg,Esbjerg,LOC,0.7,0.0,de,1
-Bahrain,Bahrain,LOC,0.0,0.0,de,1
-Thailand,Thailand,LOC,0.7,0.0,de,1
-Roaming Thailand,Roaming Thailand,LOC,0.0,0.0,de,1
-Federweißer,Federweißer,LOC,1.0,0.0,de,1
-Fahrradtour,Fahrradtour,LOC,1.0,0.0,de,1
-Rheinsberg,Rheinsberg,LOC,1.0,0.0,de,1
-Wel…,Wel…,LOC,0.0,0.0,de,1
-Islam,Islam,LOC,0.0,0.0,de,1
-Stadtkirche Augustusburg,Stadtkirche Augustusburg,LOC,0.0,0.0,de,1
-Saudi-ArabienHuthi-Drohne vor Mekka,Saudi-ArabienHuthi-Drohne vor Mekka,LOC,0.0,0.0,de,1
-Mekka,Mekka,LOC,0.0,0.0,de,1
-Huthi-Drohne,Huthi-Drohne,LOC,0.0,0.0,de,1
-Lateinamerikas,Lateinamerikas,LOC,0.0,0.0,de,1
-Umweltschützer,Umweltschützer,LOC,-0.5,0.5,de,1
-Çalayan,Çalayan,LOC,0.0,0.0,de,1
-Mobilfunkanbieter Optionen für… Thailand,Mobilfunkanbieter Optionen für… Thailand,LOC,0.0,0.0,de,1
-Südostasien,Südostasien,LOC,0.0,0.0,de,1
-Chiang Mai,Chiang Mai,LOC,0.0,0.0,de,1
-Phuket,Phuket,LOC,0.0,0.0,de,1
-Koh Samui,Koh Samui,LOC,0.0,0.0,de,1
-Thailand-Urlaub,Thailand-Urlaub,LOC,0.0,0.0,de,1
-Twer,Twer,LOC,0.0,0.0,de,1
-US-Justiz,US-Justiz,LOC,0.7,0.0,de,1
-Moskaus Terror,Moskaus Terror,LOC,0.0,0.0,de,1
-Passagierzügen,Passagierzügen,LOC,0.0,0.0,de,1
-Dauermodus,Dauermodus,LOC,0.0,0.0,de,1
-ei…,ei…,LOC,-1.0,0.0,de,1
-Sorrento Beach,Sorrento Beach,LOC,0.0,0.0,de,1
-Nord…,Nord…,LOC,0.0,0.0,de,1
-Heidifest,Heidifest,LOC,0.0,0.0,de,1
-Geschehens,Geschehens,LOC,0.0,0.0,de,1
-Hofbräuhaus,Hofbräuhaus,LOC,0.0,0.0,de,1
-Exportstopp für Diesel,Exportstopp für Diesel,LOC,0.0,0.0,de,1
-Down Under,Down Under,LOC,-0.7,0.0,de,1
-Expo,Expo,LOC,0.0,0.0,de,1
-Mobilfunk,Mobilfunk,LOC,0.7,0.0,de,1
-Kiesewetter,Kiesewetter,LOC,-0.7,0.0,de,1
-UN-Verhandlungen,UN-Verhandlungen,LOC,-0.7,0.0,de,1
-Caracas,Caracas,LOC,0.0,0.0,de,1
-Nations-League-Duell,Nations-League-Duell,LOC,0.85,0.0,de,1
-ARD-«Bericht,ARD-«Bericht,LOC,0.0,0.0,de,1
-Linken-Chef,Linken-Chef,LOC,0.0,0.0,de,1
-Rechenzentrum,Rechenzentrum,LOC,0.7,0.0,de,1
-Kap Verdes Torwart Vozinha,Kap Verdes Torwart Vozinha,LOC,0.0,0.0,de,1
-Weltrekord-Jagd,Weltrekord-Jagd,LOC,0.0,0.0,de,1
-Äthiopierin,Äthiopierin,LOC,0.0,0.0,de,1
-Berlins,Berlins,LOC,0.35,0.5,de,1
-Arizonas,Arizonas,LOC,0.35,0.5,de,1
-New York City,New York City,LOC,0.0,0.0,de,1
-Wade…,Wade…,LOC,0.0,0.0,de,1
-Kap Verde,Kap Verde,LOC,1.0,0.0,de,1
-Kap Verdes Star-Torhüter,Kap Verdes Star-Torhüter,LOC,-0.5,0.0,de,1
-Sachen Ukraine,Sachen Ukraine,LOC,-0.7,0.0,de,1
-Cottbus,Cottbus,LOC,0.0,0.0,de,1
-Rüstungsfirma,Rüstungsfirma,LOC,0.0,0.0,de,1
-Sicherheitsrisiken,Sicherheitsrisiken,LOC,0.0,0.0,de,1
-Fairford-Basis,Fairford-Basis,LOC,0.0,0.0,de,1
-U-Bahnhof,U-Bahnhof,LOC,0.0,0.0,de,1
-Deutschlands Staatsschulden,Deutschlands Staatsschulden,LOC,0.0,0.0,de,1
-Landminen,Landminen,LOC,0.0,0.0,de,1
-Berlin-Dahlem,Berlin-Dahlem,LOC,0.0,0.0,de,1
-Warn-App Rot,Warn-App Rot,LOC,-1.0,0.0,de,1
-Kubrinsk,Kubrinsk,LOC,0.0,0.0,de,1
-Region Jaroslawl,Region Jaroslawl,LOC,-1.0,0.0,de,1
-Mosk…,Mosk…,LOC,0.0,0.0,de,1
-Debrecen,Debrecen,LOC,0.0,0.0,de,1
-Filterkaffeemaschinen,Filterkaffeemaschinen,LOC,0.0,0.0,de,1
-Ukraine…,Ukraine…,LOC,-1.0,0.0,de,1
-Olympia-Gastgeber,Olympia-Gastgeber,LOC,0.0,0.0,de,1
-Berlin-Wedding,Berlin-Wedding,LOC,0.0,0.0,de,1
-Dresdner Landtag,Dresdner Landtag,LOC,0.0,0.0,de,1
-Elektro-Lkw,Elektro-Lkw,LOC,0.0,1.0,de,1
-Milei,Milei,LOC,0.0,0.0,de,1
-Reg…,Reg…,LOC,0.0,0.0,de,1
-Polnische Regierung,Polnische Regierung,LOC,0.0,0.0,de,1
+Reuters,Reuters,LOC,0.0,0.0,de,1
+Wellington zei…,Wellington zei…,LOC,-0.7,0.0,de,1
+Raketenangriffen,Raketenangriffen,LOC,0.0,0.0,de,1
+US-GesandtenKiew,US-GesandtenKiew,LOC,0.0,1.0,de,1
+Tiefe,Tiefe,LOC,0.0,0.0,de,1
+Oleksandra Kazarovytska,Oleksandra Kazarovytska,LOC,-1.0,0.0,de,1
+Weißen Haus +++,Weißen Haus +++,LOC,0.35,0.5,de,1
 Maharashtra,Maharashtra,LOC,0.0,0.0,de,1
-Kriegswirtschaft Moskaus,Kriegswirtschaft Moskaus,LOC,0.7,0.0,de,1
-Hitze,Hitze,LOC,0.0,0.0,de,1
-Hightech,Hightech,LOC,0.0,0.0,de,1
-Sachsen-Anhalt-Wahl,Sachsen-Anhalt-Wahl,LOC,0.0,0.0,de,1
-New York +++ Russische,New York +++ Russische,LOC,0.0,0.0,de,1
-Drohnen-Produktion,Drohnen-Produktion,LOC,0.0,0.0,de,1
-spanische Regierung,spanische Regierung,LOC,-0.7,0.0,de,1
-Lenas Hof,Lenas Hof,LOC,0.0,0.0,de,1
-Ukraine-Winter,Ukraine-Winter,LOC,0.0,0.0,de,1
-Pawlohrad,Pawlohrad,LOC,0.0,0.0,de,1
+ING,ING,LOC,0.0,0.0,de,1
+Reise-eSIMs,Reise-eSIMs,LOC,0.7,0.0,de,1
+Urda,Urda,LOC,0.0,0.0,de,1
+Gemeinde,Gemeinde,LOC,0.0,0.0,de,1
+Sumy,Sumy,LOC,0.0,0.0,de,1
+Rüstungsfabrik,Rüstungsfabrik,LOC,0.0,0.0,de,1
+Belgrad ged…,Belgrad ged…,LOC,-1.0,0.0,de,1
+Kampfverbandes,Kampfverbandes,LOC,-1.0,0.0,de,1
+Korea Exchange,Korea Exchange,LOC,0.0,0.0,de,1
+Auswirkungen,Auswirkungen,LOC,-1.0,0.0,de,1
+Russen-Störsignale,Russen-Störsignale,LOC,0.0,0.0,de,1
+Rostock,Rostock,LOC,-0.7,0.0,de,1
+Bahnkatastrophe,Bahnkatastrophe,LOC,0.0,0.0,de,1
+Identifizierung d…,Identifizierung d…,LOC,-1.0,0.0,de,1
 Netanyahu,Netanyahu,LOC,0.0,0.0,de,1
+Deal-Versprechen,Deal-Versprechen,LOC,0.0,0.0,de,1
+Midterms,Midterms,LOC,0.0,0.0,de,1
+Vizepräsident J. D.,Vizepräsident J. D.,LOC,-0.7,0.0,de,1
+Adens,Adens,LOC,0.0,0.0,de,1
 Niederländer,Niederländer,LOC,1.0,0.0,de,1
-Rot-Grün-Rot,Rot-Grün-Rot,LOC,0.0,0.0,de,1
-Berliner Linkspartei,Berliner Linkspartei,LOC,0.0,0.0,de,1
-Sudan,Sudan,LOC,0.7,0.0,de,1
-Golfstaaten,Golfstaaten,LOC,0.7,0.0,de,1
-Afar,Afar,LOC,0.0,0.0,de,1
-Amhara,Amhara,LOC,0.0,0.0,de,1
-Medi­care-Portal der Re­gierung,Medi­care-Portal der Re­gierung,LOC,0.0,0.0,de,1
-Straße in Manhattan,Straße in Manhattan,LOC,0.0,0.0,de,1
-München-Ost,München-Ost,LOC,0.0,0.0,de,1
-peacekeeping,peacekeeping,LOC,0.0,0.0,de,1
-Bundes,Bundes,LOC,0.0,1.0,de,1
-Siedlungen,Siedlungen,LOC,0.0,0.0,de,1
-Neues Risiko am Roten Meer,Neues Risiko am Roten Meer,LOC,0.0,0.0,de,1
-Asmaras,Asmaras,LOC,0.0,0.0,de,1
-UN-Beauftragte,UN-Beauftragte,LOC,0.7,0.0,de,1
-Berlin Unter den Linden,Berlin Unter den Linden,LOC,0.0,0.0,de,1
-Protesten,Protesten,LOC,0.0,0.0,de,1
-Hohenlohe,Hohenlohe,LOC,0.0,0.0,de,1
-Militärflugplatz Millerowo,Militärflugplatz Millerowo,LOC,0.0,0.0,de,1
-Le Point,Le Point,LOC,-1.0,0.0,de,1
-Landes im Schwarzen Meer,Landes im Schwarzen Meer,LOC,0.0,0.0,de,1
-Geheimdienstaustausch,Geheimdienstaustausch,LOC,0.0,0.0,de,1
-Woronesch,Woronesch,LOC,0.0,0.0,de,1
-Militärflugplatz Borissoglebsk,Militärflugplatz Borissoglebsk,LOC,0.0,0.0,de,1
-Russlands Su-57D,Russlands Su-57D,LOC,0.0,0.0,de,1
-Jet-Drohnen,Jet-Drohnen,LOC,0.7,0.0,de,1
-Bugesera,Bugesera,LOC,0.0,0.0,de,1
-Rostow,Rostow,LOC,0.7,0.0,de,1
-Millerowo,Millerowo,LOC,0.0,1.0,de,1
-Puzata-Hata-Kantine,Puzata-Hata-Kantine,LOC,0.0,0.0,de,1
-Kiew Freitag,Kiew Freitag,LOC,0.0,0.0,de,1
-Gebiet Kaliningrad,Gebiet Kaliningrad,LOC,0.0,0.0,de,1
-Ljubljana,Ljubljana,LOC,0.0,0.0,de,1
-Sportportfolio,Sportportfolio,LOC,0.7,0.0,de,1
-Investitionsgipfel,Investitionsgipfel,LOC,0.0,0.0,de,1
-Sofia um …,Sofia um …,LOC,1.0,0.0,de,1
-Vorjahres,Vorjahres,LOC,0.0,0.0,de,1
-Eswatini,Eswatini,LOC,0.0,0.0,de,1
-Pakistans,Pakistans,LOC,0.0,0.0,de,1
-Wochenverlierer Coreweave,Wochenverlierer Coreweave,LOC,0.0,0.0,de,1
-KI-Boom,KI-Boom,LOC,-0.7,0.0,de,1
-Hohe Kursverluste,Hohe Kursverluste,LOC,-0.7,0.0,de,1
-russischen Enklave,russischen Enklave,LOC,0.0,0.0,de,1
-Händlerangaben,Händlerangaben,LOC,0.0,0.0,de,1
-Marine,Marine,LOC,0.0,0.0,de,1
-NSR,NSR,LOC,0.0,1.0,de,1
-Nördliche Seeroute,Nördliche Seeroute,LOC,0.0,1.0,de,1
-Arktis-Route,Arktis-Route,LOC,0.0,0.0,de,1
-Trumps,Trumps,LOC,0.0,0.0,de,1
-US-Unterhändler,US-Unterhändler,LOC,0.0,0.0,de,1
-Mehrfachdruck,Mehrfachdruck,LOC,0.0,0.0,de,1
-Slowenien,Slowenien,LOC,0.0,0.0,de,1
-Zürich,Zürich,LOC,0.0,0.0,de,1
-Schuldenbremse,Schuldenbremse,LOC,0.0,0.0,de,1
-Rwandas,Rwandas,LOC,0.0,0.0,de,1
-Dilmah,Dilmah,LOC,0.0,0.0,de,1
-Hartz-IV-Möbeln,Hartz-IV-Möbeln,LOC,0.7,0.0,de,1
-Polizeien,Polizeien,LOC,0.0,0.0,de,1
-Wissenschaftszentrum Berlin,Wissenschaftszentrum Berlin,LOC,0.0,0.0,de,1
-Geschichtsbücher,Geschichtsbücher,LOC,-0.15000000000000002,0.0,de,1
-Digi24,Digi24,LOC,0.0,0.0,de,1
-Auslandssender,Auslandssender,LOC,0.0,0.0,de,1
-EU-Regeln,EU-Regeln,LOC,0.0,0.0,de,1
-polnische Regierung,polnische Regierung,LOC,0.0,0.0,de,1
-Wola Karbowska,Wola Karbowska,LOC,-1.0,0.0,de,1
-Landgerichts Hamburg,Landgerichts Hamburg,LOC,0.0,1.0,de,1
-US-Senatoren,US-Senatoren,LOC,0.0,0.0,de,1
-Luxemburg,Luxemburg,LOC,0.0,0.0,de,1
-Beitrittskonferenzen,Beitrittskonferenzen,LOC,0.0,0.0,de,1
-Madagaskar,Madagaskar,LOC,0.0,0.0,de,1
-Geländewagen,Geländewagen,LOC,0.0,0.0,de,1
-Motorrädern,Motorrädern,LOC,0.0,0.0,de,1
-Neuwagen,Neuwagen,LOC,0.0,1.0,de,1
-Condor,Condor,LOC,0.0,1.0,de,1
-Militärbündnis Russland,Militärbündnis Russland,LOC,0.7,0.0,de,1
-US-General,US-General,LOC,0.0,0.0,de,1
-Hauptstadtflughafen Berlin-Brandenburg,Hauptstadtflughafen Berlin-Brandenburg,LOC,0.0,0.0,de,1
-VAE,VAE,LOC,0.0,0.0,de,1
-Golfregion,Golfregion,LOC,0.0,0.0,de,1
-Wehrgerechtigkeit,Wehrgerechtigkeit,LOC,-1.0,0.0,de,1
-Wehrgerech…,Wehrgerech…,LOC,0.0,0.0,de,1
-lettischen Grenze,lettischen Grenze,LOC,0.0,0.0,de,1
-Waffenstillstand,Waffenstillstand,LOC,0.0,0.0,de,1
-Kreml-Chef,Kreml-Chef,LOC,0.0,0.0,de,1
-Starlink-Anschlag,Starlink-Anschlag,LOC,0.0,0.0,de,1
-STRG_F</em,STRG_F</em,LOC,0.0,0.0,de,1
-Schwarzem Meer,Schwarzem Meer,LOC,0.7,0.0,de,1
-Ukraine-Gipfel,Ukraine-Gipfel,LOC,0.0,0.0,de,1
-Landkreis Oder-Spree,Landkreis Oder-Spree,LOC,0.7,0.0,de,1
-Starlink-Drosselung,Starlink-Drosselung,LOC,0.0,0.0,de,1
-Amerikas,Amerikas,LOC,0.0,0.0,de,1
-Wohnungsmarkt,Wohnungsmarkt,LOC,0.0,0.0,de,1
-Wucht,Wucht,LOC,0.0,0.0,de,1
-Valeska Grisebach,Valeska Grisebach,LOC,0.0,0.0,de,1
-Le Pen,Le Pen,LOC,1.0,0.0,de,1
-RN-ParteiTag,RN-ParteiTag,LOC,1.0,0.0,de,1
-te…,te…,LOC,0.0,0.0,de,1
-Brasiliens,Brasiliens,LOC,0.0,0.0,de,1
-Wahltag,Wahltag,LOC,0.0,0.0,de,1
-Sicherheitslücke,Sicherheitslücke,LOC,0.0,0.0,de,1
-Vucic,Vucic,LOC,0.0,0.0,de,1
-Bambuswald,Bambuswald,LOC,0.0,0.0,de,1
-kurviger,kurviger,LOC,0.0,0.0,de,1
-Alishan-Naturpark,Alishan-Naturpark,LOC,0.0,0.0,de,1
-S…,S…,LOC,0.0,0.0,de,1
-Orbán,Orbán,LOC,0.0,0.0,de,1
-Shani Louk,Shani Louk,LOC,0.0,0.0,de,1
-Heimstaden Bostad,Heimstaden Bostad,LOC,0.7,0.0,de,1
-Die Muswiese,Die Muswiese,LOC,0.0,0.0,de,1
-Grünen-Basis,Grünen-Basis,LOC,0.0,0.0,de,1
-Landgericht Berlin,Landgericht Berlin,LOC,-1.0,0.0,de,1
-Landgericht,Landgericht,LOC,0.0,0.0,de,1
-Großen Terror,Großen Terror,LOC,1.0,0.0,de,1
-Halle,Halle,LOC,0.0,0.0,de,1
-Vergesellschaftungspläne d…,Vergesellschaftungspläne d…,LOC,0.0,0.0,de,1
-Nato-Grenze,Nato-Grenze,LOC,0.0,0.0,de,1
-Riga,Riga,LOC,0.0,0.0,de,1
-Georgia,Georgia,LOC,0.0,0.0,de,1
-Nachbarlands Belarus,Nachbarlands Belarus,LOC,-0.43333333333333335,0.0,de,1
-Schulhof,Schulhof,LOC,0.0,0.0,de,1
-Dreiertreffen,Dreiertreffen,LOC,0.7,0.0,de,1
-Oleschkys,Oleschkys,LOC,0.0,0.0,de,1
-Geschichtsstunden,Geschichtsstunden,LOC,0.0,0.0,de,1
-Jammerwessi,Jammerwessi,LOC,0.7,0.0,de,1
-schwarze Kanal,schwarze Kanal,LOC,0.7,0.0,de,1
-Staatsmedien,Staatsmedien,LOC,0.0,0.0,de,1
-Russlands Seeblockade,Russlands Seeblockade,LOC,0.0,0.0,de,1
-Leipziger Flughafen,Leipziger Flughafen,LOC,0.0,0.0,de,1
-US-Bürger,US-Bürger,LOC,0.0,0.0,de,1
-Verfassungsjuristen,Verfassungsjuristen,LOC,0.0,0.0,de,1
-Handelssektor,Handelssektor,LOC,0.0,0.0,de,1
-Statistischen Bundesamtes,Statistischen Bundesamtes,LOC,0.0,0.0,de,1
-Flughafen Pulkowo,Flughafen Pulkowo,LOC,0.0,0.0,de,1
-Außenministertreffen,Außenministertreffen,LOC,1.0,0.0,de,1
-polnische Staat,polnische Staat,LOC,0.0,1.0,de,1
-Land Nigeria,Land Nigeria,LOC,0.7,0.0,de,1
-Isolation,Isolation,LOC,0.0,0.0,de,1
-Staat,Staat,LOC,0.0,0.0,de,1
-US-Gesandter,US-Gesandter,LOC,0.0,0.0,de,1
-Hegset…,Hegset…,LOC,0.0,0.0,de,1
-afrikanischen Staat,afrikanischen Staat,LOC,-1.0,0.0,de,1
-tagesschau24</em>-Interview,tagesschau24</em>-Interview,LOC,0.0,0.0,de,1
-Witkoff,Witkoff,LOC,0.0,0.0,de,1
-Emirates,Emirates,LOC,0.0,0.0,de,1
-Iris2,Iris2,LOC,0.0,0.0,de,1
-Isra…,Isra…,LOC,-0.7,0.0,de,1
-Welthandel,Welthandel,LOC,-1.0,0.0,de,1
-Zugeständnissen,Zugeständnissen,LOC,0.0,0.0,de,1
-Kreml-Chef W…,Kreml-Chef W…,LOC,0.0,0.0,de,1
-Untergrundarmee,Untergrundarmee,LOC,0.0,0.0,de,1
-Kurzwelle,Kurzwelle,LOC,0.0,0.0,de,1
-Satellitennavigationssignalen,Satellitennavigationssignalen,LOC,0.0,0.0,de,1
-Europas…,Europas…,LOC,0.0,0.0,de,1
-Rumäniens Küste,Rumäniens Küste,LOC,0.0,0.0,de,1
-rumänischen Küste,rumänischen Küste,LOC,-1.0,0.0,de,1
-Raiffeisen,Raiffeisen,LOC,0.0,0.0,de,1
-Strabag-Aktien,Strabag-Aktien,LOC,0.0,0.0,de,1
-Storkow,Storkow,LOC,0.7,0.0,de,1
-Brandenburger,Brandenburger,LOC,0.0,0.0,de,1
-Rejtarska,Rejtarska,LOC,0.0,0.0,de,1
-Lollapalooza-Festival,Lollapalooza-Festival,LOC,0.0,0.0,de,1
+Ukraine-Winter,Ukraine-Winter,LOC,0.0,0.0,de,1
+Eisenhüttenstadt,Eisenhüttenstadt,LOC,-0.2333333333333333,0.0,de,1
+Trump-Ära,Trump-Ära,LOC,-0.7,0.0,de,1
+Tripolis,Tripolis,LOC,-0.7,0.0,de,1
+Angriffsvideo,Angriffsvideo,LOC,-0.7,0.0,de,1
+Kreml erfre…,Kreml erfre…,LOC,0.0,0.0,de,1
+Gebiet Dnipropetrowsk,Gebiet Dnipropetrowsk,LOC,0.0,0.0,de,1
+Sch…,Sch…,LOC,1.0,0.0,de,1
+Dauereinsatz,Dauereinsatz,LOC,0.0,0.0,de,1
+Russland zu…,Russland zu…,LOC,0.0,0.0,de,1
+Ukraine am Tropf,Ukraine am Tropf,LOC,0.0,0.0,de,1
+Truppenstärke,Truppenstärke,LOC,-0.7,0.0,de,1
+Merkurij,Merkurij,LOC,0.0,0.0,de,1
+Leuchtturm,Leuchtturm,LOC,0.0,0.0,de,1
+Bengtskär,Bengtskär,LOC,0.0,0.0,de,1
+Leuchtturm Seeleuten,Leuchtturm Seeleuten,LOC,0.0,0.8,de,1
+Legende,Legende,LOC,0.0,0.8,de,1
+Orange County,Orange County,LOC,-1.0,0.0,de,1
+Memel,Memel,LOC,0.0,0.0,de,1
+Klaipėda,Klaipėda,LOC,0.0,0.0,de,1
+Zivilschutz-Apps,Zivilschutz-Apps,LOC,0.0,0.0,de,1
+Drohnenangriffen,Drohnenangriffen,LOC,0.0,0.0,de,1
+litauischen Stadt,litauischen Stadt,LOC,0.0,0.0,de,1
+Rassismusdebatte,Rassismusdebatte,LOC,0.0,0.0,de,1
+John-Wayne-Flughafen,John-Wayne-Flughafen,LOC,0.0,0.0,de,1
+Mariupol,Mariupol,LOC,0.0,0.0,de,1
+Tankstopp,Tankstopp,LOC,0.0,0.0,de,1
+Sicherheitskreisen,Sicherheitskreisen,LOC,0.0,0.0,de,1
+Kiews Brücken,Kiews Brücken,LOC,0.0,0.0,de,1
+Penthouse,Penthouse,LOC,-0.7,0.0,de,1
+ukrainischen Staat,ukrainischen Staat,LOC,0.0,0.0,de,1
+Merkury,Merkury,LOC,0.0,0.0,de,1
+Paars,Paars,LOC,0.0,0.0,de,1
+Nazideutschland,Nazideutschland,LOC,0.0,0.0,de,1
+Privatjet,Privatjet,LOC,0.0,0.0,de,1
+russischen Küste,russischen Küste,LOC,0.0,0.0,de,1
+Dubai Tower,Dubai Tower,LOC,0.0,0.0,de,1
+Treibeis,Treibeis,LOC,0.0,0.0,de,1
+Drohnen-Vorfall,Drohnen-Vorfall,LOC,0.0,0.0,de,1
+Kopenhagen,Kopenhagen,LOC,0.0,0.0,de,1
+dänische Regierung,dänische Regierung,LOC,0.0,0.0,de,1
+Strafgerichtshof,Strafgerichtshof,LOC,0.0,0.0,de,1
+Nationaloper,Nationaloper,LOC,0.0,0.0,de,1
+Zentrum der Hauptstadt,Zentrum der Hauptstadt,LOC,0.0,0.0,de,1
+Flughafen Kopenhagen,Flughafen Kopenhagen,LOC,0.0,0.0,de,1
+Russlands Nachschub,Russlands Nachschub,LOC,0.0,0.0,de,1
+Stromnetzen,Stromnetzen,LOC,0.0,0.0,de,1
+Mexiko-Präsidentin,Mexiko-Präsidentin,LOC,0.0,0.0,de,1
+Kiew i…,Kiew i…,LOC,0.0,0.0,de,1
+Pipelines,Pipelines,LOC,0.0,0.0,de,1
+Brite,Brite,LOC,0.0,0.0,de,1
+Flecktarn,Flecktarn,LOC,0.0,0.0,de,1
+Truppenübun…,Truppenübun…,LOC,0.0,0.0,de,1
+Windparks,Windparks,LOC,0.0,0.0,de,1
+St. Brown,St. Brown,LOC,0.0,0.0,de,1
+Touchdown,Touchdown,LOC,0.0,0.0,de,1
+SChneller,SChneller,LOC,0.7,0.0,de,1
+Nato-Treffen,Nato-Treffen,LOC,0.0,0.0,de,1
+Amon-Ra St. Brown,Amon-Ra St. Brown,LOC,0.0,0.0,de,1
+Erfolgskurs,Erfolgskurs,LOC,0.0,0.0,de,1
+Generalsekretär Rutte,Generalsekretär Rutte,LOC,0.0,0.0,de,1
+polen,polen,LOC,0.0,0.0,de,1
+zweitgr…,zweitgr…,LOC,0.0,0.0,de,1
+Veröffentlichung,Veröffentlichung,LOC,1.0,0.0,de,1
+Kanzler-Rede,Kanzler-Rede,LOC,0.0,0.0,de,1
+Velo,Velo,LOC,0.0,0.0,de,1
+Freiheitsstatue,Freiheitsstatue,LOC,0.0,0.0,de,1
+Seine,Seine,LOC,0.7,0.0,de,1
+Studentenliste,Studentenliste,LOC,0.0,0.0,de,1
+Preisdruck,Preisdruck,LOC,0.0,0.0,de,1
+Mailand,Mailand,LOC,0.0,0.0,de,1
+Cortina,Cortina,LOC,0.0,0.0,de,1
+Nato-Länder,Nato-Länder,LOC,0.0,0.0,de,1
+Spanier,Spanier,LOC,-1.0,0.0,de,1
+Insidern,Insidern,LOC,0.0,0.0,de,1
+Landesgrenzen,Landesgrenzen,LOC,0.0,0.0,de,1
+der Schweiz,der Schweiz,LOC,0.0,0.0,de,1
+Lebensmittelexports,Lebensmittelexports,LOC,0.0,0.0,de,1
+Bezirk…,Bezirk…,LOC,0.0,0.0,de,1
+Albaniens,Albaniens,LOC,0.0,0.0,de,1
+Tirana,Tirana,LOC,0.0,0.0,de,1
+Erhalt de,Erhalt de,LOC,0.0,0.0,de,1
+weiss,weiss,LOC,0.85,0.0,de,1
+Mutige Xenia Arkhipova,Mutige Xenia Arkhipova,LOC,0.0,0.0,de,1
+InfrastrukturRussland,InfrastrukturRussland,LOC,0.0,1.0,de,1
+Russland-Sanktionen,Russland-Sanktionen,LOC,0.0,0.0,de,1
+Mehrwertsteuer,Mehrwertsteuer,LOC,0.0,0.0,de,1
+Afghanistans,Afghanistans,LOC,0.0,0.0,de,1
+Hamburg-Mitte,Hamburg-Mitte,LOC,0.0,0.0,de,1
+Liveblog Russlands,Liveblog Russlands,LOC,0.675,0.25,de,1
+Kürze beka…,Kürze beka…,LOC,0.0,0.0,de,1
+Ostmoderne,Ostmoderne,LOC,-0.2333333333333333,0.0,de,1
+Kaufinteressenten,Kaufinteressenten,LOC,0.0,0.0,de,1
+Upinniemi,Upinniemi,LOC,0.0,0.0,de,1
+Führerhaus,Führerhaus,LOC,0.0,0.0,de,1
+US-Konsortium,US-Konsortium,LOC,0.0,0.0,de,1
+Dissens,Dissens,LOC,0.0,1.0,de,1
+Schattenflotte …,Schattenflotte …,LOC,0.0,0.0,de,1
+Kosovo,Kosovo,LOC,0.0,0.0,de,1
+Hessen,Hessen,LOC,0.0,0.0,de,1
+Winnyzja,Winnyzja,LOC,0.0,0.0,de,1
+San Francisco,San Francisco,LOC,0.0,0.0,de,1
+Nordsee,Nordsee,LOC,0.0,0.0,de,1
+Sor…,Sor…,LOC,0.0,0.0,de,1
+Edinburgh,Edinburgh,LOC,0.0,0.0,de,1
+Trump-Appell,Trump-Appell,LOC,0.0,0.0,de,1
+baltischen Staaten,baltischen Staaten,LOC,0.0,0.0,de,1
+Typhoon,Typhoon,LOC,1.0,0.0,de,1
+Schwarzenbergplatz,Schwarzenbergplatz,LOC,0.0,0.0,de,1
+K…,K…,LOC,0.0,0.0,de,1
+Nikosia,Nikosia,LOC,0.0,0.0,de,1
+Mitgliedstaaten,Mitgliedstaaten,LOC,0.0,0.0,de,1
+Warum Norwegen,Warum Norwegen,LOC,0.0,0.0,de,1
+Partner-Interessen,Partner-Interessen,LOC,-0.7,0.0,de,1
+Sicherheitsinteressen,Sicherheitsinteressen,LOC,0.0,0.0,de,1
+Drohnen-Einschlägen,Drohnen-Einschlägen,LOC,0.0,1.0,de,1
+Lagerhäuser,Lagerhäuser,LOC,0.0,1.0,de,1
+Street Art,Street Art,LOC,0.0,0.0,de,1
+B…,B…,LOC,0.0,0.0,de,1
+Energiemarkt un…,Energiemarkt un…,LOC,-0.7,0.0,de,1
+Libyens,Libyens,LOC,0.0,0.0,de,1
+Reservisten,Reservisten,LOC,0.0,0.0,de,1
+Eis-Seidenstraße,Eis-Seidenstraße,LOC,0.0,0.0,de,1
+Abschuss-Befehl,Abschuss-Befehl,LOC,0.0,0.0,de,1
+Kampfjet-Pilot,Kampfjet-Pilot,LOC,0.0,0.0,de,1
+Eindrücke,Eindrücke,LOC,0.0,0.0,de,1
+Russlands Attacken,Russlands Attacken,LOC,0.0,0.0,de,1
+Schottland,Schottland,LOC,0.0,0.0,de,1
+Belfast,Belfast,LOC,0.0,0.0,de,1
+Belutschistan,Belutschistan,LOC,0.0,0.0,de,1
+Südkoreas Luftverteidigungszone,Südkoreas Luftverteidigungszone,LOC,0.0,0.0,de,1
+Teileinsturz,Teileinsturz,LOC,0.0,0.0,de,1
+Putins Brücke,Putins Brücke,LOC,0.0,0.0,de,1
+Kertsch-Straßenbrücke,Kertsch-Straßenbrücke,LOC,0.0,0.0,de,1
+Betonbrocken im Wasser,Betonbrocken im Wasser,LOC,0.0,0.0,de,1
+große,große,LOC,0.0,0.0,de,1
+Provinz Belutschistan,Provinz Belutschistan,LOC,-1.0,0.0,de,1
+weiße Bogen,weiße Bogen,LOC,0.0,0.0,de,1
+Lösungen,Lösungen,LOC,0.7,0.0,de,1
+Kriegsverbrechen,Kriegsverbrechen,LOC,0.0,1.0,de,1
+Verdun,Verdun,LOC,0.0,0.0,de,1
+Außenminister-Runde,Außenminister-Runde,LOC,0.7,0.0,de,1
+Brüc…,Brüc…,LOC,0.0,0.0,de,1
+Irans,Irans,LOC,0.0,0.0,de,1
+Republik Zypern,Republik Zypern,LOC,0.0,0.0,de,1
+Nordzypern,Nordzypern,LOC,0.0,0.0,de,1
+Lebenswillens,Lebenswillens,LOC,0.0,0.0,de,1
+Gewandhaus Leipzig,Gewandhaus Leipzig,LOC,0.0,0.0,de,1
+ukrainische Regierung,ukrainische Regierung,LOC,0.0,0.0,de,1
+Wiener Staatsoper,Wiener Staatsoper,LOC,0.0,0.0,de,1
+N…,N…,LOC,0.0,0.0,de,1
+Slatopol,Slatopol,LOC,-1.0,0.0,de,1
+Karlspreis,Karlspreis,LOC,0.0,0.0,de,1
+Szenario,Szenario,LOC,0.0,0.0,de,1
+Down Under,Down Under,LOC,-0.7,0.0,de,1
+Oval Office,Oval Office,LOC,0.0,0.0,de,1
+Dresden,Dresden,LOC,-0.2333333333333333,0.0,de,1
+Regierungsstillstand,Regierungsstillstand,LOC,0.0,0.0,de,1
+Wetterwoche,Wetterwoche,LOC,-1.0,0.0,de,1
+Pawlohrad,Pawlohrad,LOC,0.0,0.0,de,1
+Niederösterreichs,Niederösterreichs,LOC,0.7,0.0,de,1
+Waldbränden,Waldbränden,LOC,0.7,0.0,de,1
+Laikipia,Laikipia,LOC,0.0,0.0,de,1
+Gesundheitsabkommen,Gesundheitsabkommen,LOC,0.0,0.0,de,1
+hinblickt,hinblickt,LOC,0.0,0.0,de,1
+Kaiserzeit,Kaiserzeit,LOC,0.0,0.0,de,1
+Sabotage-Versuch,Sabotage-Versuch,LOC,0.0,0.0,de,1
+Klimaschutzziele,Klimaschutzziele,LOC,0.7,0.0,de,1
+Urals,Urals,LOC,0.0,0.0,de,1
+US-Chipriesen,US-Chipriesen,LOC,0.0,0.0,de,1
+Sachen Ukraine,Sachen Ukraine,LOC,-0.7,0.0,de,1
+Brent,Brent,LOC,0.0,0.0,de,1
+Grenzübergänge,Grenzübergänge,LOC,0.0,0.0,de,1
+Landes Luftangriffe,Landes Luftangriffe,LOC,0.0,0.0,de,1
+Deutschla…,Deutschla…,LOC,-0.35,0.0,de,1
+Dänemarks,Dänemarks,LOC,0.0,0.0,de,1
+Milliardenhöhe,Milliardenhöhe,LOC,0.0,0.0,de,1
+Toulouse,Toulouse,LOC,0.2333333333333333,0.0,de,1
+Supermarkt-Hacks,Supermarkt-Hacks,LOC,0.0,0.0,de,1
+EU-Sanktionen,EU-Sanktionen,LOC,0.0,0.0,de,1
+Pakistan…,Pakistan…,LOC,0.0,0.0,de,1
+Tunesien,Tunesien,LOC,0.0,0.0,de,1
+US-Medien,US-Medien,LOC,-1.0,0.0,de,1
+US-Flugzeugträger,US-Flugzeugträger,LOC,0.0,0.0,de,1
+Mittleren Ostens,Mittleren Ostens,LOC,0.0,0.0,de,1
+Kiews Sanktionsliste,Kiews Sanktionsliste,LOC,-1.0,0.0,de,1
+Kiew am Tag,Kiew am Tag,LOC,0.0,0.0,de,1
+Kiew Russlands,Kiew Russlands,LOC,-0.7,0.0,de,1
+Land Berlin,Land Berlin,LOC,0.0,0.0,de,1
+Insel,Insel,LOC,0.0,0.0,de,1
+Anlagebetrügern,Anlagebetrügern,LOC,0.0,0.0,de,1
+Razzia,Razzia,LOC,-1.0,0.0,de,1
+Gebietes Dnipropetr…,Gebietes Dnipropetr…,LOC,-1.0,0.0,de,1
+osteuropäischen Land,osteuropäischen Land,LOC,-0.35,0.5,de,1
+UN-Konferenz,UN-Konferenz,LOC,0.0,0.0,de,1
+Rdninkai,Rdninkai,LOC,0.0,0.0,de,1
+Panzerübungsplatz,Panzerübungsplatz,LOC,0.0,0.0,de,1
+Minimalkompromiss,Minimalkompromiss,LOC,0.0,0.0,de,1
+Netflix-Serie,Netflix-Serie,LOC,0.7,0.0,de,1
+Einschlägen,Einschlägen,LOC,0.0,0.0,de,1
+Piwdennyj-Brücke,Piwdennyj-Brücke,LOC,0.0,0.0,de,1
+Köln-Ostheim,Köln-Ostheim,LOC,0.0,0.0,de,1
+Freitagabend,Freitagabend,LOC,0.0,0.0,de,1
+EU-Klimakommissar,EU-Klimakommissar,LOC,-1.0,0.0,de,1
+Olympia-Qualifikationen,Olympia-Qualifikationen,LOC,0.0,0.0,de,1
+Mutter-Heimat-Statue,Mutter-Heimat-Statue,LOC,0.0,0.0,de,1
+Hawaii,Hawaii,LOC,0.0,0.0,de,1
+Leyen,Leyen,LOC,0.0,0.0,de,1
+Exportstopp für Diesel,Exportstopp für Diesel,LOC,0.0,0.0,de,1
+Hubschraubern,Hubschraubern,LOC,0.0,0.0,de,1
+Guasave,Guasave,LOC,0.0,0.0,de,1
+Sinaloa,Sinaloa,LOC,0.0,0.0,de,1
+Freundschaftsbrücke,Freundschaftsbrücke,LOC,0.0,0.0,de,1
+S. Stuchlik,S. Stuchlik,LOC,0.0,0.0,de,1
+Podilsko-Woskresenskyj-,Podilsko-Woskresenskyj-,LOC,0.0,0.0,de,1
+Greenpeace,Greenpeace,LOC,0.0,0.0,de,1
+Saudi-Arabiens,Saudi-Arabiens,LOC,-0.7,0.0,de,1
+IAEA-Chef Grossi,IAEA-Chef Grossi,LOC,0.0,0.0,de,1
+Habeck,Habeck,LOC,0.0,0.0,de,1
+roter Teppich,roter Teppich,LOC,0.0,0.0,de,1
+Gefa…,Gefa…,LOC,0.0,0.0,de,1
+Bereichen Land,Bereichen Land,LOC,0.0,0.0,de,1
+Berliner Messe,Berliner Messe,LOC,-1.0,0.0,de,1
+Links-Aktivisten,Links-Aktivisten,LOC,0.0,0.0,de,1
+Arbeitsminister,Arbeitsminister,LOC,0.0,0.0,de,1
+Inneren Russlands,Inneren Russlands,LOC,1.0,0.0,de,1
+Frührente,Frührente,LOC,0.0,0.0,de,1
+Energiekrise,Energiekrise,LOC,0.0,0.0,de,1
+Persischen Golf,Persischen Golf,LOC,-0.7,0.0,de,1
+PAris,PAris,LOC,0.0,0.0,de,1
+Putin-Terror,Putin-Terror,LOC,0.0,0.0,de,1
+Köpenick,Köpenick,LOC,0.0,0.0,de,1
+San Antonio,San Antonio,LOC,0.0,0.0,de,1
+Parteipolitikerin,Parteipolitikerin,LOC,1.0,0.0,de,1
+Deutsche-Bank-Leak,Deutsche-Bank-Leak,LOC,0.0,0.0,de,1
+AfD-Trauerspiel,AfD-Trauerspiel,LOC,-1.0,0.0,de,1
+Bundesfinanzminister,Bundesfinanzminister,LOC,0.0,0.0,de,1
+Militärpersonal,Militärpersonal,LOC,0.7,0.0,de,1
+Turin,Turin,LOC,0.0,0.0,de,1
+Oberhausen,Oberhausen,LOC,0.0,0.0,de,1
+Qilin-Villa,Qilin-Villa,LOC,0.0,0.0,de,1
+Bergen von Shenzhen,Bergen von Shenzhen,LOC,0.0,0.0,de,1
+Energiebranche,Energiebranche,LOC,0.0,0.0,de,1
+Beistandspflicht,Beistandspflicht,LOC,0.0,0.0,de,1
+Etat-Lücke,Etat-Lücke,LOC,0.0,0.0,de,1
+Produktionsstillstand,Produktionsstillstand,LOC,0.0,0.0,de,1
+Nein,Nein,LOC,0.0,0.0,de,1
+Mittwoch Glückwunschtelegramme,Mittwoch Glückwunschtelegramme,LOC,0.0,0.0,de,1
+Turkmenistan,Turkmenistan,LOC,0.0,0.0,de,1
+Putins Staat,Putins Staat,LOC,0.0,0.0,de,1
+hingewies…,hingewies…,LOC,0.0,0.0,de,1
+Moldaus Grenze,Moldaus Grenze,LOC,0.0,0.0,de,1
+Big Tech,Big Tech,LOC,0.0,0.0,de,1
 Grünen-Chef,Grünen-Chef,LOC,0.0,0.0,de,1
+Nord-Stream-Anschläge,Nord-Stream-Anschläge,LOC,0.0,0.0,de,1
 Somalia,Somalia,LOC,0.0,0.0,de,1
 Bürgerschaft,Bürgerschaft,LOC,0.0,0.0,de,1
 Jerusalem,Jerusalem,LOC,0.0,0.0,de,1
 Lyon,Lyon,LOC,0.0,0.0,de,1
 Straßburg,Straßburg,LOC,0.0,0.0,de,1
-Attacke,Attacke,LOC,0.0,0.0,de,1
-Big Tech,Big Tech,LOC,0.0,0.0,de,1
-Mittwoch,Mittwoch,LOC,1.0,0.0,de,1
-Viadrina,Viadrina,LOC,0.0,0.0,de,1
-Gegendemos,Gegendemos,LOC,0.0,0.0,de,1
-Umständen,Umständen,LOC,0.0,0.0,de,1
-Banaszak,Banaszak,LOC,-0.7,0.0,de,1
-Drohnen-Attacke,Drohnen-Attacke,LOC,0.7,0.0,de,1
-Nein,Nein,LOC,0.0,0.0,de,1
-Moldaus Grenze,Moldaus Grenze,LOC,0.0,0.0,de,1
-Vereinigten Königreichs Großbritannien,Vereinigten Königreichs Großbritannien,LOC,0.0,0.0,de,1
-New Yorks,New Yorks,LOC,0.0,0.0,de,1
-Lungenpest-Telefonat,Lungenpest-Telefonat,LOC,0.0,0.0,de,1
+Lollapalooza-Festival,Lollapalooza-Festival,LOC,0.0,0.0,de,1
+Supermarktkette,Supermarktkette,LOC,0.0,0.0,de,1
+Knast,Knast,LOC,0.0,0.0,de,1
+Medienberichten,Medienberichten,LOC,0.0,0.0,de,1
 Verwendens,Verwendens,LOC,0.0,0.0,de,1
+Winterflugplan,Winterflugplan,LOC,-0.7,0.0,de,1
+den Niederlanden,den Niederlanden,LOC,0.0,0.0,de,1
+Merz,Merz,LOC,0.0,0.0,de,1
+Vereinigten Königreichs Großbritannien,Vereinigten Königreichs Großbritannien,LOC,0.0,0.0,de,1
+Landes Nordrhein-Westfalen,Landes Nordrhein-Westfalen,LOC,0.0,0.0,de,1
+Lungenpest-Telefonat,Lungenpest-Telefonat,LOC,0.0,0.0,de,1
+Waffenkomponenten,Waffenkomponenten,LOC,0.0,0.0,de,1
+Landtags von Sachsen-Anhalt,Landtags von Sachsen-Anhalt,LOC,0.0,0.0,de,1
 US‑Präsident Trump,US‑Präsident Trump,LOC,0.0,0.0,de,1
+Baharestan-Platz,Baharestan-Platz,LOC,0.0,0.0,de,1
 Terror-Glorifizierung,Terror-Glorifizierung,LOC,0.0,0.0,de,1
 Diplomatenkreisen,Diplomatenkreisen,LOC,0.7,0.0,de,1
 Mamdani,Mamdani,LOC,0.0,0.0,de,1
-Landtags von Sachsen-Anhalt,Landtags von Sachsen-Anhalt,LOC,0.0,0.0,de,1
-hingewies…,hingewies…,LOC,0.0,0.0,de,1
-Knast,Knast,LOC,0.0,0.0,de,1
-Nord-Stream-Anschläge,Nord-Stream-Anschläge,LOC,0.0,0.0,de,1
-Supermarktkette,Supermarktkette,LOC,0.0,0.0,de,1
-Mittwoch Glückwunschtelegramme,Mittwoch Glückwunschtelegramme,LOC,0.0,0.0,de,1
-Turkmenistan,Turkmenistan,LOC,0.0,0.0,de,1
-Putins Staat,Putins Staat,LOC,0.0,0.0,de,1
-Getreide-Frachter,Getreide-Frachter,LOC,0.7,0.0,de,1
-Land en…,Land en…,LOC,0.7,0.0,de,1
-Inneren,Inneren,LOC,0.7,0.0,de,1
-Labor-Todesfall,Labor-Todesfall,LOC,0.0,0.0,de,1
-AfD-Landtagspräsident,AfD-Landtagspräsident,LOC,0.0,0.0,de,1
-Parlamentarischen Kontrollgremium,Parlamentarischen Kontrollgremium,LOC,-0.7,0.0,de,1
-Siberien,Siberien,LOC,0.7,0.0,de,1
-Stromausfälle,Stromausfälle,LOC,0.0,0.0,de,1
-Hacker,Hacker,LOC,0.0,0.0,de,1
-… War,… War,LOC,0.0,0.0,de,1
-Marzahn,Marzahn,LOC,0.0,0.0,de,1
-Franzosen-Rakete,Franzosen-Rakete,LOC,0.7,0.0,de,1
-Pest-Laborunfall,Pest-Laborunfall,LOC,-0.7,0.0,de,1
-Stadt Nadi,Stadt Nadi,LOC,0.0,0.0,de,1
-Fidschi,Fidschi,LOC,0.0,0.0,de,1
-Kopfsteinpflaster,Kopfsteinpflaster,LOC,0.0,0.0,de,1
-Szenemeile,Szenemeile,LOC,0.0,0.0,de,1
-Goldenen Tor,Goldenen Tor,LOC,0.0,0.0,de,1
-Medienberichten,Medienberichten,LOC,0.0,0.0,de,1
-Pestfall,Pestfall,LOC,0.0,0.0,de,1
-Terrors,Terrors,LOC,-1.0,0.0,de,1
-Quarantänemaßnahmen,Quarantänemaßnahmen,LOC,0.0,0.0,de,1
-Südk…,Südk…,LOC,0.0,0.0,de,1
+New Yorks,New Yorks,LOC,0.0,0.0,de,1
+Attacke,Attacke,LOC,0.0,0.0,de,1
+Mittwoch,Mittwoch,LOC,1.0,0.0,de,1
+Viadrina,Viadrina,LOC,0.0,0.0,de,1
 Olympia-Austragung,Olympia-Austragung,LOC,0.0,0.0,de,1
-Ungarn,Ungarn,LOC,0.0,0.0,de,1
-Katar,Katar,LOC,0.0,0.0,de,1
+El Niño m…,El Niño m…,LOC,0.7,0.0,de,1
+Potsdamer,Potsdamer,LOC,0.7,0.0,de,1
+Groß Glienicke,Groß Glienicke,LOC,0.7,0.0,de,1
 Unga…,Unga…,LOC,0.0,0.0,de,1
+Katar,Katar,LOC,0.0,0.0,de,1
+Ungarn,Ungarn,LOC,0.0,0.0,de,1
+Groß Glienicker Heide,Groß Glienicker Heide,LOC,0.7,0.0,de,1
+Bet,Bet,LOC,0.0,0.0,de,1
+Baumschulenweg,Baumschulenweg,LOC,-1.0,0.0,de,1
+Südk…,Südk…,LOC,0.0,0.0,de,1
+Quarantänemaßnahmen,Quarantänemaßnahmen,LOC,0.0,0.0,de,1
+Duisburg,Duisburg,LOC,0.0,0.0,de,1
+Nordrhein-Westfalen,Nordrhein-Westfalen,LOC,0.0,0.0,de,1
+Terrors,Terrors,LOC,-1.0,0.0,de,1
 Rospotrebnadsor,Rospotrebnadsor,LOC,0.0,0.0,de,1
 Magdeburg je,Magdeburg je,LOC,0.0,0.0,de,1
 Homann-Saucenwerk,Homann-Saucenwerk,LOC,0.0,0.0,de,1
@@ -1507,75 +1109,505 @@ Landkreis Börde,Landkreis Börde,LOC,0.0,0.0,de,1
 Hamas-Opfer,Hamas-Opfer,LOC,0.0,0.0,de,1
 Auftrag Teherans,Auftrag Teherans,LOC,0.0,0.0,de,1
 Zentrum von Terrorvorwürfen,Zentrum von Terrorvorwürfen,LOC,0.0,0.0,de,1
-Landes Nordrhein-Westfalen,Landes Nordrhein-Westfalen,LOC,0.0,0.0,de,1
-Merz,Merz,LOC,0.0,0.0,de,1
-Küstenortes Byala,Küstenortes Byala,LOC,0.0,0.0,de,1
-Provinz Coclé,Provinz Coclé,LOC,0.0,0.0,de,1
-Dänen,Dänen,LOC,0.0,0.0,de,1
-Digitalverbands Bitkom,Digitalverbands Bitkom,LOC,0.0,0.0,de,1
-Na,Na,LOC,0.0,0.0,de,1
-Landshut,Landshut,LOC,0.0,0.0,de,1
+Franzosen-Rakete,Franzosen-Rakete,LOC,0.7,0.0,de,1
+Inneren,Inneren,LOC,0.7,0.0,de,1
+Land en…,Land en…,LOC,0.7,0.0,de,1
+Getreide-Frachter,Getreide-Frachter,LOC,0.7,0.0,de,1
+Drohnen-Attacke,Drohnen-Attacke,LOC,0.7,0.0,de,1
+KI-Konzernen,KI-Konzernen,LOC,1.0,0.0,de,1
+Banaszak,Banaszak,LOC,-0.7,0.0,de,1
+Umständen,Umständen,LOC,0.0,0.0,de,1
+Gegendemos,Gegendemos,LOC,0.0,0.0,de,1
+Volksrepublik,Volksrepublik,LOC,0.0,0.0,de,1
+Lugenpest,Lugenpest,LOC,0.0,0.0,de,1
+Katastrophenszenarien,Katastrophenszenarien,LOC,0.0,0.0,de,1
+Krankenhäuser,Krankenhäuser,LOC,-1.0,0.0,de,1
 saudischen Hauptstadt,saudischen Hauptstadt,LOC,0.0,0.0,de,1
 Thalia Theater,Thalia Theater,LOC,0.15000000000000002,0.0,de,1
+Provinz Coclé,Provinz Coclé,LOC,0.0,0.0,de,1
 Penonome,Penonome,LOC,0.0,0.0,de,1
-Ballhaus,Ballhaus,LOC,0.0,1.0,de,1
 Sondierungsgespräche,Sondierungsgespräche,LOC,0.0,0.0,de,1
 Berliner Linken,Berliner Linken,LOC,-0.7,0.0,de,1
-Krankenhäuser,Krankenhäuser,LOC,-1.0,0.0,de,1
 Bayern-Schmach,Bayern-Schmach,LOC,0.0,0.0,de,1
+Schweres Erdbeben an der Küste,Schweres Erdbeben an der Küste,LOC,0.0,0.0,de,1
 Nordostafrika,Nordostafrika,LOC,0.0,0.3333333333333333,de,1
 Meereszugang,Meereszugang,LOC,0.0,0.0,de,1
-Ballhaus Prinzenallee,Ballhaus Prinzenallee,LOC,0.0,0.0,de,1
-Fake-Diana,Fake-Diana,LOC,0.0,0.0,de,1
-den Niederlanden,den Niederlanden,LOC,0.0,0.0,de,1
-koreanischen Halbinsel,koreanischen Halbinsel,LOC,-0.7,0.0,de,1
-Regieru…,Regieru…,LOC,0.0,0.0,de,1
-bulgarische Regierung,bulgarische Regierung,LOC,-0.85,0.0,de,1
-Schwarzes Meer,Schwarzes Meer,LOC,0.7,0.0,de,1
-Frankreichs,Frankreichs,LOC,0.0,0.0,de,1
-Halbwüchsiger,Halbwüchsiger,LOC,0.0,0.0,de,1
-Unterlippe,Unterlippe,LOC,0.0,0.0,de,1
-Bootsunglück vor der Küste,Bootsunglück vor der Küste,LOC,0.0,0.0,de,1
-Anti-Israel-Demo,Anti-Israel-Demo,LOC,-0.7,0.0,de,1
-Wladimir,Wladimir,LOC,0.0,0.0,de,1
-Naturkundemuseum,Naturkundemuseum,LOC,0.0,0.0,de,1
-Accessoire,Accessoire,LOC,0.0,0.0,de,1
-Brocken,Brocken,LOC,0.0,0.0,de,1
-Harz,Harz,LOC,0.0,0.0,de,1
-Parteigenossen,Parteigenossen,LOC,0.0,1.0,de,1
 Sapori…,Sapori…,LOC,0.0,0.0,de,1
+Rüstungsfirma,Rüstungsfirma,LOC,0.0,0.0,de,1
 Biowaffen,Biowaffen,LOC,0.0,0.0,de,1
 KI Bewusstsein,KI Bewusstsein,LOC,0.0,0.0,de,1
-Burnham,Burnham,LOC,0.0,0.0,de,1
+Sicherheitsrisiken,Sicherheitsrisiken,LOC,0.0,0.0,de,1
+Landshut,Landshut,LOC,0.0,0.0,de,1
+Na,Na,LOC,0.0,0.0,de,1
+Digitalverbands Bitkom,Digitalverbands Bitkom,LOC,0.0,0.0,de,1
+Dänen,Dänen,LOC,0.0,0.0,de,1
+Ballhaus Prinzenallee,Ballhaus Prinzenallee,LOC,0.0,0.0,de,1
+Ballhaus,Ballhaus,LOC,0.0,1.0,de,1
+Fairford-Basis,Fairford-Basis,LOC,0.0,0.0,de,1
+Fake-Diana,Fake-Diana,LOC,0.0,0.0,de,1
+Anti-Israel-Demo,Anti-Israel-Demo,LOC,-0.7,0.0,de,1
+U-Bahnhof,U-Bahnhof,LOC,0.0,0.0,de,1
+Deutschlands Staatsschulden,Deutschlands Staatsschulden,LOC,0.0,0.0,de,1
+Parteigenossen,Parteigenossen,LOC,0.0,1.0,de,1
+Harz,Harz,LOC,0.0,0.0,de,1
+Brocken,Brocken,LOC,0.0,0.0,de,1
+Accessoire,Accessoire,LOC,0.0,0.0,de,1
+Naturkundemuseum,Naturkundemuseum,LOC,0.0,0.0,de,1
+Südamerikas,Südamerikas,LOC,0.0,0.0,de,1
+Zentrum des Landes,Zentrum des Landes,LOC,0.0,0.0,de,1
+Ukraine-Konflikt,Ukraine-Konflikt,LOC,0.0,0.0,de,1
+Geburtstagsfeier,Geburtstagsfeier,LOC,0.0,0.0,de,1
+Nato-Luftraum,Nato-Luftraum,LOC,0.0,0.0,de,1
+siegen,siegen,LOC,0.7,0.0,de,1
+Gegenmaßnahmen,Gegenmaßnahmen,LOC,0.0,0.0,de,1
+Caf,Caf,LOC,0.0,0.0,de,1
 Kontinentalverbands,Kontinentalverbands,LOC,0.0,0.0,de,1
 Fifa-Chef,Fifa-Chef,LOC,0.0,0.0,de,1
-Geburtstagsfeier,Geburtstagsfeier,LOC,0.0,0.0,de,1
 Kreml an der Geburtstagsfeier,Kreml an der Geburtstagsfeier,LOC,0.0,0.0,de,1
+Pitaloza Arriba,Pitaloza Arriba,LOC,0.0,0.0,de,1
 Gianni Infantino,Gianni Infantino,LOC,0.0,0.0,de,1
 Verteidigungsbereich,Verteidigungsbereich,LOC,0.7,0.0,de,1
+Burnham,Burnham,LOC,0.0,0.0,de,1
 Herat,Herat,LOC,-1.0,0.0,de,1
-Südamerikas,Südamerikas,LOC,0.0,0.0,de,1
+Hongkong,Hongkong,LOC,0.0,0.0,de,1
 Störsender,Störsender,LOC,-1.0,0.0,de,1
-Ukraine-Konflikt,Ukraine-Konflikt,LOC,0.0,0.0,de,1
-Katastrophenszenarien,Katastrophenszenarien,LOC,0.0,0.0,de,1
-Lugenpest,Lugenpest,LOC,0.0,0.0,de,1
-Volksrepublik,Volksrepublik,LOC,0.0,0.0,de,1
-Winterflugplan,Winterflugplan,LOC,-0.7,0.0,de,1
-Caf,Caf,LOC,0.0,0.0,de,1
-Gegenmaßnahmen,Gegenmaßnahmen,LOC,0.0,0.0,de,1
-siegen,siegen,LOC,0.7,0.0,de,1
-Nato-Luftraum,Nato-Luftraum,LOC,0.0,0.0,de,1
+Korea-Konflikt,Korea-Konflikt,LOC,0.0,0.0,de,1
 Pest-Berichten,Pest-Berichten,LOC,0.0,0.0,de,1
+Land Waffenteile,Land Waffenteile,LOC,0.0,0.0,de,1
 CSTO,CSTO,LOC,0.0,0.0,de,1
 Anti-Pest-Institut,Anti-Pest-Institut,LOC,0.0,0.0,de,1
+Linken-Wahlsieg,Linken-Wahlsieg,LOC,0.0,0.0,de,1
+Präsidiums der Akademie,Präsidiums der Akademie,LOC,0.0,0.0,de,1
 Gewahrsam,Gewahrsam,LOC,-0.7,0.0,de,1
 Finnen,Finnen,LOC,-1.0,0.0,de,1
 nordische Staat,nordische Staat,LOC,-0.7,0.0,de,1
+Demilitarisierten Zone,Demilitarisierten Zone,LOC,-1.0,0.0,de,1
 schmallippig,schmallippig,LOC,0.0,0.0,de,1
 Tsentr,Tsentr,LOC,0.0,0.0,de,1
 Tscheljabinsk,Tscheljabinsk,LOC,0.0,0.0,de,1
 Wagner-Aufstand,Wagner-Aufstand,LOC,0.0,0.0,de,1
-Pitaloza Arriba,Pitaloza Arriba,LOC,0.0,0.0,de,1
-Zentrum des Landes,Zentrum des Landes,LOC,0.0,0.0,de,1
-Schweres Erdbeben an der Küste,Schweres Erdbeben an der Küste,LOC,0.0,0.0,de,1
+Umgang,Umgang,LOC,0.0,0.0,de,1
+Expo,Expo,LOC,0.0,0.0,de,1
+Pestfall,Pestfall,LOC,0.0,0.0,de,1
+AfD-Landtagspräsident,AfD-Landtagspräsident,LOC,0.0,0.0,de,1
+Slavneft-Yanos,Slavneft-Yanos,LOC,0.0,0.0,de,1
+Drei-Millionen-Stadt,Drei-Millionen-Stadt,LOC,0.0,0.0,de,1
+Kyjiwer,Kyjiwer,LOC,0.0,0.0,de,1
+Krasnodar am Schwarzen Meer,Krasnodar am Schwarzen Meer,LOC,0.35,0.5,de,1
+Sotschi,Sotschi,LOC,0.35,0.5,de,1
+Sankt Petersburg,Sankt Petersburg,LOC,0.35,0.5,de,1
+Wnukowo,Wnukowo,LOC,0.35,0.5,de,1
+Scheremetjewo,Scheremetjewo,LOC,0.35,0.5,de,1
+Vereinigten Königreich,Vereinigten Königreich,LOC,0.0,0.0,de,1
+Fahrradstadt,Fahrradstadt,LOC,0.0,0.0,de,1
+Gegner,Gegner,LOC,0.0,0.0,de,1
+Koreanische Halbinsel,Koreanische Halbinsel,LOC,0.0,0.0,de,1
+AfD-Kandidat,AfD-Kandidat,LOC,0.0,0.0,de,1
+Wahlkreis Spandau,Wahlkreis Spandau,LOC,0.0,0.0,de,1
+Berliner Abgeordnetenhauswahl,Berliner Abgeordnetenhauswahl,LOC,0.0,0.0,de,1
+Abgeordnetenhauses,Abgeordnetenhauses,LOC,0.0,0.0,de,1
+Brücke,Brücke,LOC,0.0,0.0,de,1
+Stoßzeiten,Stoßzeiten,LOC,0.0,0.0,de,1
+Parlamentarischen Kontrollgremium,Parlamentarischen Kontrollgremium,LOC,-0.7,0.0,de,1
+Huthi-Terror,Huthi-Terror,LOC,0.0,0.0,de,1
+Ohio,Ohio,LOC,0.0,0.0,de,1
+Burjatien,Burjatien,LOC,0.0,0.0,de,1
+Kansas,Kansas,LOC,0.0,0.0,de,1
+Russland-Sorge,Russland-Sorge,LOC,0.0,0.0,de,1
+Abin,Abin,LOC,0.0,0.0,de,1
+Brasília,Brasília,LOC,0.0,0.0,de,1
+Nordkoreaner,Nordkoreaner,LOC,0.0,0.0,de,1
+Sekundentakt,Sekundentakt,LOC,0.0,0.0,de,1
+Bombenterror,Bombenterror,LOC,0.0,0.0,de,1
+Houthi-Miliz,Houthi-Miliz,LOC,0.0,0.0,de,1
+Deutschland/Russland,Deutschland/Russland,LOC,0.0,0.0,de,1
+Leipziger Straße,Leipziger Straße,LOC,0.0,0.0,de,1
+Innenstadt,Innenstadt,LOC,0.0,0.0,de,1
+Oberwallstraße,Oberwallstraße,LOC,0.0,0.0,de,1
+Nachzählung,Nachzählung,LOC,0.0,0.0,de,1
+Berlin-Wahl,Berlin-Wahl,LOC,0.0,0.0,de,1
+Redaktionsnetzwerks Deutschland,Redaktionsnetzwerks Deutschland,LOC,0.0,0.0,de,1
+Ärmelkanal,Ärmelkanal,LOC,0.0,0.0,de,1
+Bürogebäude,Bürogebäude,LOC,0.0,0.0,de,1
+Tankrabatt,Tankrabatt,LOC,0.0,0.0,de,1
+Taliban,Taliban,LOC,0.0,0.0,de,1
+ARD-Studios Tel Aviv,ARD-Studios Tel Aviv,LOC,0.0,0.8,de,1
+Hindukusch,Hindukusch,LOC,0.0,0.0,de,1
+Bootsflüchtlinge,Bootsflüchtlinge,LOC,0.0,0.0,de,1
+Kaliningrads,Kaliningrads,LOC,1.0,0.0,de,1
+Amt des Vizepräsidenten,Amt des Vizepräsidenten,LOC,0.0,0.0,de,1
+US-Investor,US-Investor,LOC,0.0,0.0,de,1
+K-Theater,K-Theater,LOC,0.0,0.0,de,1
+Terrorlager,Terrorlager,LOC,0.0,0.0,de,1
+Brüsseler,Brüsseler,LOC,-1.0,0.0,de,1
+Statistische Bundesamt,Statistische Bundesamt,LOC,0.0,0.0,de,1
+Durchschnittsalter,Durchschnittsalter,LOC,0.0,0.0,de,1
+Volkspark Hasenheide,Volkspark Hasenheide,LOC,0.0,0.0,de,1
+Wohlstands,Wohlstands,LOC,0.0,0.0,de,1
+Kli…,Kli…,LOC,0.0,0.0,de,1
+Antikriegsdemonstrationen,Antikriegsdemonstrationen,LOC,0.0,0.0,de,1
+Eritreas,Eritreas,LOC,0.0,0.0,de,1
+Unterkunft,Unterkunft,LOC,0.5,0.5,de,1
+Fairfield,Fairfield,LOC,0.0,0.0,de,1
+Jemens,Jemens,LOC,0.0,0.0,de,1
+Sanaa,Sanaa,LOC,0.0,0.0,de,1
+nan Äthiopien,nan Äthiopien,LOC,0.0,0.0,de,1
+Baa-Atoll,Baa-Atoll,LOC,0.0,0.0,de,1
+Neues Straßenkinderhaus,Neues Straßenkinderhaus,LOC,0.0,0.0,de,1
+Straße,Straße,LOC,0.7,0.0,de,1
+US-Mörderin Pike,US-Mörderin Pike,LOC,0.7,0.0,de,1
+Krisenzeiten,Krisenzeiten,LOC,0.0,0.0,de,1
+Regierungschefs,Regierungschefs,LOC,0.0,0.0,de,1
+Flughafen Tempelhof,Flughafen Tempelhof,LOC,0.7,0.0,de,1
+Mitte-rechts-Partei,Mitte-rechts-Partei,LOC,0.0,0.0,de,1
+Michigan,Michigan,LOC,0.0,0.0,de,1
+Russische Laborantin,Russische Laborantin,LOC,-1.0,0.0,de,1
+Putins Behauptungen,Putins Behauptungen,LOC,-1.0,0.0,de,1
+Minenexplosionen,Minenexplosionen,LOC,-0.7,0.0,de,1
+Protesten,Protesten,LOC,0.0,0.0,de,1
+Wachs-Döner,Wachs-Döner,LOC,0.0,0.0,de,1
+Berlin Unter den Linden,Berlin Unter den Linden,LOC,0.0,0.0,de,1
+Sankt Döner,Sankt Döner,LOC,0.0,0.0,de,1
+Südkoreaverantwortlich,Südkoreaverantwortlich,LOC,0.0,0.0,de,1
+Irlands,Irlands,LOC,0.0,0.0,de,1
+<em>,<em>,LOC,0.85,0.0,de,1
+Rednerpult,Rednerpult,LOC,0.0,0.0,de,1
+Magdeburger Landtag,Magdeburger Landtag,LOC,0.0,1.0,de,1
+Seuche,Seuche,LOC,0.0,0.0,de,1
+Niederlande,Niederlande,LOC,-0.7,0.0,de,1
+Puerto Rico,Puerto Rico,LOC,-0.7,0.0,de,1
+Herzen Kyjiws,Herzen Kyjiws,LOC,0.0,0.0,de,1
+Rejtarska,Rejtarska,LOC,0.0,0.0,de,1
+Goldenen Tor,Goldenen Tor,LOC,0.0,0.0,de,1
+Szenemeile,Szenemeile,LOC,0.0,0.0,de,1
+Kopfsteinpflaster,Kopfsteinpflaster,LOC,0.0,0.0,de,1
+Fidschi,Fidschi,LOC,0.0,0.0,de,1
+Stadt Nadi,Stadt Nadi,LOC,0.0,0.0,de,1
+Saudi-Arabien am Roten Meer,Saudi-Arabien am Roten Meer,LOC,1.0,0.0,de,1
+Pest-Laborunfall,Pest-Laborunfall,LOC,-0.7,0.0,de,1
+Huthi-Milizen,Huthi-Milizen,LOC,0.0,0.0,de,1
+Marzahn,Marzahn,LOC,0.0,0.0,de,1
+Labor-Todesfall,Labor-Todesfall,LOC,0.0,0.0,de,1
+Roten Meer,Roten Meer,LOC,0.0,0.0,de,1
+Bab al‑Mandab,Bab al‑Mandab,LOC,0.0,0.0,de,1
+… War,… War,LOC,0.0,0.0,de,1
+Hacker,Hacker,LOC,0.0,0.0,de,1
+Stromausfälle,Stromausfälle,LOC,0.0,0.0,de,1
+Siberien,Siberien,LOC,0.7,0.0,de,1
+Berlin</em,Berlin</em,LOC,0.85,0.0,de,1
+Luxushotel,Luxushotel,LOC,1.0,0.0,de,1
+Iowa,Iowa,LOC,0.0,0.0,de,1
+Einzelhandelsfläche,Einzelhandelsfläche,LOC,0.0,0.0,de,1
+Regierungskreisen,Regierungskreisen,LOC,-0.15000000000000002,0.0,de,1
+Bundeskanzler,Bundeskanzler,LOC,0.0,0.0,de,1
+Gaza-Stadt,Gaza-Stadt,LOC,-1.0,0.0,de,1
+Ranghöchster Hamas-Vertreter,Ranghöchster Hamas-Vertreter,LOC,-1.0,0.0,de,1
+Alarm,Alarm,LOC,0.0,0.0,de,1
+Nations-League-Spiel,Nations-League-Spiel,LOC,0.0,0.0,de,1
+Berlin-Mitte,Berlin-Mitte,LOC,0.0,0.0,de,1
+Buchmesse,Buchmesse,LOC,0.0,0.0,de,1
+Leipziger Platz,Leipziger Platz,LOC,0.0,0.0,de,1
+Restaurant San Juan anzukündi…,Restaurant San Juan anzukündi…,LOC,1.0,0.0,de,1
+Berlin-Köpenick,Berlin-Köpenick,LOC,-1.0,0.0,de,1
+Militärmanöver,Militärmanöver,LOC,0.0,0.0,de,1
+Trump-Partei,Trump-Partei,LOC,0.0,0.0,de,1
+Kiew ++ Selenskyj,Kiew ++ Selenskyj,LOC,0.0,1.0,de,1
+Sonntagmorgen,Sonntagmorgen,LOC,0.0,0.0,de,1
+Kanzler Kiew,Kanzler Kiew,LOC,0.7,0.0,de,1
+Gepäck,Gepäck,LOC,0.0,0.0,de,1
+Nordlicht-Zauber,Nordlicht-Zauber,LOC,0.0,0.0,de,1
+Nobus,Nobus,LOC,1.0,0.0,de,1
+Merz-Besuch TTS-Player,Merz-Besuch TTS-Player,LOC,0.0,0.0,de,1
+weiterlesenKiew,weiterlesenKiew,LOC,0.0,0.0,de,1
+Irland-Spiel,Irland-Spiel,LOC,0.0,0.0,de,1
+Nachrichtenportal Ljudij Baikala,Nachrichtenportal Ljudij Baikala,LOC,-0.7,0.0,de,1
+Mekele,Mekele,LOC,1.0,0.0,de,1
+Birte Mensing,Birte Mensing,LOC,0.0,0.0,de,1
+Nairobi04.10.2026,Nairobi04.10.2026,LOC,0.0,0.0,de,1
+Iren,Iren,LOC,0.0,0.0,de,1
+Einkaufszentrums Galleria,Einkaufszentrums Galleria,LOC,0.0,1.0,de,1
+Apotheke,Apotheke,LOC,0.0,0.0,de,1
+Modegeschäften,Modegeschäften,LOC,0.0,0.0,de,1
+Juwelier,Juwelier,LOC,0.0,0.0,de,1
+Wladimir,Wladimir,LOC,0.0,0.0,de,1
+Bootsunglück vor der Küste,Bootsunglück vor der Küste,LOC,0.0,0.0,de,1
+Landminen,Landminen,LOC,0.0,0.0,de,1
+Siedlungen,Siedlungen,LOC,0.0,0.0,de,1
+Schwarzenbek,Schwarzenbek,LOC,0.0,0.0,de,1
+Bahnhofs Müssen,Bahnhofs Müssen,LOC,-0.7,0.0,de,1
+Bombenfund,Bombenfund,LOC,0.0,0.0,de,1
+Halloween-Fest,Halloween-Fest,LOC,0.0,0.0,de,1
+Bundes,Bundes,LOC,0.0,1.0,de,1
+Vampir-Theater,Vampir-Theater,LOC,0.0,0.0,de,1
+Seouls,Seouls,LOC,0.0,0.0,de,1
+Photovoltaik-Boom,Photovoltaik-Boom,LOC,0.0,0.0,de,1
+Neues Risiko am Roten Meer,Neues Risiko am Roten Meer,LOC,0.0,0.0,de,1
+Baden-Württembergs,Baden-Württembergs,LOC,0.0,0.0,de,1
+Hohenlohe,Hohenlohe,LOC,0.0,0.0,de,1
+Die Muswiese,Die Muswiese,LOC,0.0,0.0,de,1
+Grünen-Basis,Grünen-Basis,LOC,0.0,0.0,de,1
+Landgericht Berlin,Landgericht Berlin,LOC,-1.0,0.0,de,1
+Büchen,Büchen,LOC,0.0,0.0,de,1
+chars,chars,LOC,0.0,0.0,de,1
+koreanischen Halbinsel,koreanischen Halbinsel,LOC,-0.7,0.0,de,1
+Straße in Manhattan,Straße in Manhattan,LOC,0.0,0.0,de,1
+Medi­care-Portal der Re­gierung,Medi­care-Portal der Re­gierung,LOC,0.0,0.0,de,1
+M. Aden,M. Aden,LOC,0.0,0.0,de,1
+Ukraine …,Ukraine …,LOC,0.0,0.0,de,1
+Patt-Situation,Patt-Situation,LOC,0.0,0.0,de,1
+Anschlägen,Anschlägen,LOC,0.0,0.0,de,1
+türkischen Antalya,türkischen Antalya,LOC,0.0,0.0,de,1
+Samara,Samara,LOC,0.0,0.0,de,1
+Marokkos,Marokkos,LOC,0.0,0.0,de,1
+München-Ost,München-Ost,LOC,0.0,0.0,de,1
+peacekeeping,peacekeeping,LOC,0.0,0.0,de,1
+Kopf-an-Kopf-Rennen,Kopf-an-Kopf-Rennen,LOC,0.0,0.0,de,1
+Bewohnern,Bewohnern,LOC,0.0,0.0,de,1
+Landkreisen Te,Landkreisen Te,LOC,0.0,0.0,de,1
+Rabat,Rabat,LOC,0.0,0.0,de,1
+Landgericht,Landgericht,LOC,0.0,0.0,de,1
+Großen Terror,Großen Terror,LOC,1.0,0.0,de,1
+Halle,Halle,LOC,0.0,0.0,de,1
+Bambuswald,Bambuswald,LOC,0.0,0.0,de,1
+RN-ParteiTag,RN-ParteiTag,LOC,1.0,0.0,de,1
+Starlink-Drosselung,Starlink-Drosselung,LOC,0.0,0.0,de,1
+te…,te…,LOC,0.0,0.0,de,1
+Wahltag,Wahltag,LOC,0.0,0.0,de,1
+Sicherheitslücke,Sicherheitslücke,LOC,0.0,0.0,de,1
+Vucic,Vucic,LOC,0.0,0.0,de,1
+kurviger,kurviger,LOC,0.0,0.0,de,1
+Heimstaden Bostad,Heimstaden Bostad,LOC,0.7,0.0,de,1
+Taiwans,Taiwans,LOC,0.0,0.0,de,1
+Alishan-Naturpark,Alishan-Naturpark,LOC,0.0,0.0,de,1
+Geschichtsstunden,Geschichtsstunden,LOC,0.0,0.0,de,1
+Taiwan,Taiwan,LOC,0.0,0.0,de,1
+UN-Beauftragte,UN-Beauftragte,LOC,0.7,0.0,de,1
+Jammerwessi,Jammerwessi,LOC,0.7,0.0,de,1
+Le Pen,Le Pen,LOC,1.0,0.0,de,1
+Valeska Grisebach,Valeska Grisebach,LOC,0.0,0.0,de,1
+Wucht,Wucht,LOC,0.0,0.0,de,1
+Wohnungsmarkt,Wohnungsmarkt,LOC,0.0,0.0,de,1
+Amerikas,Amerikas,LOC,0.0,0.0,de,1
+S…,S…,LOC,0.0,0.0,de,1
+Brasiliens,Brasiliens,LOC,0.0,0.0,de,1
+Orbán,Orbán,LOC,0.0,0.0,de,1
+Nato-Grenze,Nato-Grenze,LOC,0.0,0.0,de,1
+Asmaras,Asmaras,LOC,0.0,0.0,de,1
+Oleschkys,Oleschkys,LOC,0.0,0.0,de,1
+Dreiertreffen,Dreiertreffen,LOC,0.7,0.0,de,1
+Schulhof,Schulhof,LOC,0.0,0.0,de,1
+Nachbarlands Belarus,Nachbarlands Belarus,LOC,-0.43333333333333335,0.0,de,1
+Georgia,Georgia,LOC,0.0,0.0,de,1
+Riga,Riga,LOC,0.0,0.0,de,1
+Vergesellschaftungspläne d…,Vergesellschaftungspläne d…,LOC,0.0,0.0,de,1
+Russland-Afrika-Gipfel,Russland-Afrika-Gipfel,LOC,0.0,0.0,de,1
+Afghanen,Afghanen,LOC,0.0,0.0,de,1
+BILD-Informationen,BILD-Informationen,LOC,0.0,0.0,de,1
+Ukrainern und Russen,Ukrainern und Russen,LOC,0.0,0.0,de,1
+Rosenthaler Platz,Rosenthaler Platz,LOC,-0.7,0.0,de,1
+Verfassungsgericht,Verfassungsgericht,LOC,0.0,0.0,de,1
+Südukraine,Südukraine,LOC,0.0,0.0,de,1
+Zocker-Winter,Zocker-Winter,LOC,0.0,0.0,de,1
+Ring-Events,Ring-Events,LOC,0.0,0.0,de,1
+Zocker-Duo,Zocker-Duo,LOC,0.0,0.0,de,1
+Aufruf,Aufruf,LOC,0.0,0.0,de,1
+Fraktionschef,Fraktionschef,LOC,0.0,0.0,de,1
+Schwerdtner,Schwerdtner,LOC,0.0,0.0,de,1
+Gebiet Mykolajiw,Gebiet Mykolajiw,LOC,-0.7,0.0,de,1
+Sascha,Sascha,LOC,-0.7,0.0,de,1
+BelarusUkrainer,BelarusUkrainer,LOC,-0.7,0.0,de,1
+Ukrainer,Ukrainer,LOC,-0.7,0.0,de,1
+SpaceX.,SpaceX.,LOC,1.0,0.0,de,1
+Binance,Binance,LOC,0.7,0.0,de,1
+Haustier,Haustier,LOC,0.0,0.0,de,1
+Käfig,Käfig,LOC,0.0,0.0,de,1
+Geheim-Waffenruhe,Geheim-Waffenruhe,LOC,0.7,0.0,de,1
+Putins Drohnen-Terror,Putins Drohnen-Terror,LOC,-0.7,0.0,de,1
+Rentner,Rentner,LOC,-0.7,0.0,de,1
+US-Terrorwarnung,US-Terrorwarnung,LOC,0.0,0.0,de,1
+Zarizyno-Schlosspark,Zarizyno-Schlosspark,LOC,-1.0,0.0,de,1
+Nachwehen,Nachwehen,LOC,-1.0,0.0,de,1
+Bürger Kyjiws,Bürger Kyjiws,LOC,0.0,0.0,de,1
+Waggons,Waggons,LOC,-0.7,0.0,de,1
+na…,na…,LOC,0.7,0.0,de,1
+st…,st…,LOC,0.0,0.0,de,1
+Bombenanschlag,Bombenanschlag,LOC,0.0,0.0,de,1
+TTS-Player überspringenArtikel weiterlesenKiew,TTS-Player überspringenArtikel weiterlesenKiew,LOC,0.0,0.0,de,1
+Angriffswelle,Angriffswelle,LOC,0.0,0.0,de,1
+Nachb…,Nachb…,LOC,-1.0,0.0,de,1
+Geisterstadt,Geisterstadt,LOC,0.0,0.0,de,1
+Kreml-Herrscher,Kreml-Herrscher,LOC,0.0,0.0,de,1
+Innenministerium,Innenministerium,LOC,0.0,0.0,de,1
+Nato-Verband,Nato-Verband,LOC,0.0,0.0,de,1
+Jet-Drohne,Jet-Drohne,LOC,0.0,0.0,de,1
+Brexit,Brexit,LOC,0.0,0.0,de,1
+Preußen,Preußen,LOC,0.0,0.0,de,1
+UK,UK,LOC,0.7,0.0,de,1
+Tr…,Tr…,LOC,-0.6666666666666666,0.3333333333333333,de,1
+Amhara,Amhara,LOC,0.0,0.0,de,1
+Stopps,Stopps,LOC,0.0,0.0,de,1
+Wortmeldungen,Wortmeldungen,LOC,0.0,0.0,de,1
+Asiens,Asiens,LOC,0.0,0.0,de,1
+Flughafen Leipzig/H…,Flughafen Leipzig/H…,LOC,0.0,0.0,de,1
+Bundesinnenministeriums,Bundesinnenministeriums,LOC,0.0,0.0,de,1
+Wolfsburg,Wolfsburg,LOC,0.0,0.0,de,1
+Gebiet der …,Gebiet der …,LOC,0.0,0.0,de,1
+Anti-Drohnen-Netzen,Anti-Drohnen-Netzen,LOC,0.0,1.0,de,1
+Durban,Durban,LOC,0.0,0.0,de,1
+Afar,Afar,LOC,0.0,0.0,de,1
+Oleschky au,Oleschky au,LOC,0.0,0.0,de,1
+Trump-Leidensgenossen,Trump-Leidensgenossen,LOC,0.0,0.0,de,1
+Golfstaaten,Golfstaaten,LOC,0.7,0.0,de,1
+Lügendetektortests,Lügendetektortests,LOC,0.0,0.0,de,1
+Iran-Krieges,Iran-Krieges,LOC,0.0,0.0,de,1
+TotalEnergies,TotalEnergies,LOC,1.0,0.0,de,1
+Repsol,Repsol,LOC,1.0,0.0,de,1
+Vilnius,Vilnius,LOC,0.0,0.0,de,1
+belarussischen Grenze,belarussischen Grenze,LOC,0.0,0.0,de,1
+Sudan,Sudan,LOC,0.7,0.0,de,1
+Würde,Würde,LOC,0.0,0.0,de,1
+Sadio Konimba,Sadio Konimba,LOC,0.0,0.0,de,1
+Bamako,Bamako,LOC,-0.7,0.0,de,1
+Enge,Enge,LOC,1.0,0.0,de,1
+Ratte,Ratte,LOC,1.0,0.0,de,1
+schwarze Kanal,schwarze Kanal,LOC,0.7,0.0,de,1
+Außenministertreffen,Außenministertreffen,LOC,1.0,0.0,de,1
+Strabag-Aktien,Strabag-Aktien,LOC,0.0,0.0,de,1
+Golfregion,Golfregion,LOC,0.0,0.0,de,1
+Waffenstillstand,Waffenstillstand,LOC,0.0,0.0,de,1
+lettischen Grenze,lettischen Grenze,LOC,0.0,0.0,de,1
+Kap Verdes Torwart Vozinha,Kap Verdes Torwart Vozinha,LOC,0.0,0.0,de,1
+Kap Verdes Star-Torhüter,Kap Verdes Star-Torhüter,LOC,-0.5,0.0,de,1
+Wehrgerech…,Wehrgerech…,LOC,0.0,0.0,de,1
+Wehrgerechtigkeit,Wehrgerechtigkeit,LOC,-1.0,0.0,de,1
+VAE,VAE,LOC,0.0,0.0,de,1
+Filterkaffeemaschinen,Filterkaffeemaschinen,LOC,0.0,0.0,de,1
+Hauptstadtflughafen Berlin-Brandenburg,Hauptstadtflughafen Berlin-Brandenburg,LOC,0.0,0.0,de,1
+US-General,US-General,LOC,0.0,0.0,de,1
+Militärbündnis Russland,Militärbündnis Russland,LOC,0.7,0.0,de,1
+Condor,Condor,LOC,0.0,1.0,de,1
+Warn-App Rot,Warn-App Rot,LOC,-1.0,0.0,de,1
+Neuwagen,Neuwagen,LOC,0.0,1.0,de,1
+Kreml-Chef,Kreml-Chef,LOC,0.0,0.0,de,1
+Starlink-Anschlag,Starlink-Anschlag,LOC,0.0,0.0,de,1
+STRG_F</em,STRG_F</em,LOC,0.0,0.0,de,1
+EU-Regeln,EU-Regeln,LOC,0.0,0.0,de,1
+Schuldenbremse,Schuldenbremse,LOC,0.0,0.0,de,1
+Kap Verde,Kap Verde,LOC,1.0,0.0,de,1
+Zürich,Zürich,LOC,0.0,0.0,de,1
+Kiesewetter,Kiesewetter,LOC,-0.7,0.0,de,1
+UN-Verhandlungen,UN-Verhandlungen,LOC,-0.7,0.0,de,1
+Slowenien,Slowenien,LOC,0.0,0.0,de,1
+Ljubljana,Ljubljana,LOC,0.0,0.0,de,1
+Gebiet Kaliningrad,Gebiet Kaliningrad,LOC,0.0,0.0,de,1
+Kiew Freitag,Kiew Freitag,LOC,0.0,0.0,de,1
+Puzata-Hata-Kantine,Puzata-Hata-Kantine,LOC,0.0,0.0,de,1
+Caracas,Caracas,LOC,0.0,0.0,de,1
+Nations-League-Duell,Nations-League-Duell,LOC,0.85,0.0,de,1
+Millerowo,Millerowo,LOC,0.0,1.0,de,1
+Ukraine…,Ukraine…,LOC,-1.0,0.0,de,1
+Debrecen,Debrecen,LOC,0.0,0.0,de,1
+Jet-Drohnen,Jet-Drohnen,LOC,0.7,0.0,de,1
+Küstenortes Byala,Küstenortes Byala,LOC,0.0,0.0,de,1
+US-Senatoren,US-Senatoren,LOC,0.0,0.0,de,1
+Luxemburg,Luxemburg,LOC,0.0,0.0,de,1
+Beitrittskonferenzen,Beitrittskonferenzen,LOC,0.0,0.0,de,1
+Storkow,Storkow,LOC,0.7,0.0,de,1
+Landkreis Oder-Spree,Landkreis Oder-Spree,LOC,0.7,0.0,de,1
+Brandenburger,Brandenburger,LOC,0.0,0.0,de,1
+Cottbus,Cottbus,LOC,0.0,0.0,de,1
+Motorrädern,Motorrädern,LOC,0.0,0.0,de,1
+Regieru…,Regieru…,LOC,0.0,0.0,de,1
+bulgarische Regierung,bulgarische Regierung,LOC,-0.85,0.0,de,1
+Schwarzes Meer,Schwarzes Meer,LOC,0.7,0.0,de,1
 N. Bula,N. Bula,LOC,0.0,0.0,de,1
+Halbwüchsiger,Halbwüchsiger,LOC,0.0,0.0,de,1
+Unterlippe,Unterlippe,LOC,0.0,0.0,de,1
+Landgerichts Hamburg,Landgerichts Hamburg,LOC,0.0,1.0,de,1
+Berlin-Dahlem,Berlin-Dahlem,LOC,0.0,0.0,de,1
+Wola Karbowska,Wola Karbowska,LOC,-1.0,0.0,de,1
+polnische Regierung,polnische Regierung,LOC,0.0,0.0,de,1
+Auslandssender,Auslandssender,LOC,0.0,0.0,de,1
+Kubrinsk,Kubrinsk,LOC,0.0,0.0,de,1
+Rwandas,Rwandas,LOC,0.0,0.0,de,1
+Region Jaroslawl,Region Jaroslawl,LOC,-1.0,0.0,de,1
+Digi24,Digi24,LOC,0.0,0.0,de,1
+Geschichtsbücher,Geschichtsbücher,LOC,-0.15000000000000002,0.0,de,1
+Wissenschaftszentrum Berlin,Wissenschaftszentrum Berlin,LOC,0.0,0.0,de,1
+Polizeien,Polizeien,LOC,0.0,0.0,de,1
+Hartz-IV-Möbeln,Hartz-IV-Möbeln,LOC,0.7,0.0,de,1
+Dilmah,Dilmah,LOC,0.0,0.0,de,1
+Mosk…,Mosk…,LOC,0.0,0.0,de,1
+Madagaskar,Madagaskar,LOC,0.0,0.0,de,1
+Geländewagen,Geländewagen,LOC,0.0,0.0,de,1
+Rostow,Rostow,LOC,0.7,0.0,de,1
+Militärflugplatz Millerowo,Militärflugplatz Millerowo,LOC,0.0,0.0,de,1
+Raiffeisen,Raiffeisen,LOC,0.0,0.0,de,1
+US-Bürger,US-Bürger,LOC,0.0,0.0,de,1
+Witkoff,Witkoff,LOC,0.0,0.0,de,1
+tagesschau24</em>-Interview,tagesschau24</em>-Interview,LOC,0.0,0.0,de,1
+New York City,New York City,LOC,0.0,0.0,de,1
+afrikanischen Staat,afrikanischen Staat,LOC,-1.0,0.0,de,1
+Arizonas,Arizonas,LOC,0.35,0.5,de,1
+Russlands Seeblockade,Russlands Seeblockade,LOC,0.0,0.0,de,1
+Verfassungsjuristen,Verfassungsjuristen,LOC,0.0,0.0,de,1
+Isolation,Isolation,LOC,0.0,0.0,de,1
+Handelssektor,Handelssektor,LOC,0.0,0.0,de,1
+Statistischen Bundesamtes,Statistischen Bundesamtes,LOC,0.0,0.0,de,1
+Staatsmedien,Staatsmedien,LOC,0.0,0.0,de,1
+Flughafen Pulkowo,Flughafen Pulkowo,LOC,0.0,0.0,de,1
+Berlins,Berlins,LOC,0.35,0.5,de,1
+polnische Staat,polnische Staat,LOC,0.0,1.0,de,1
+Emirates,Emirates,LOC,0.0,0.0,de,1
+Iris2,Iris2,LOC,0.0,0.0,de,1
+Isra…,Isra…,LOC,-0.7,0.0,de,1
+Wade…,Wade…,LOC,0.0,0.0,de,1
+Welthandel,Welthandel,LOC,-1.0,0.0,de,1
+Zugeständnissen,Zugeständnissen,LOC,0.0,0.0,de,1
+Kreml-Chef W…,Kreml-Chef W…,LOC,0.0,0.0,de,1
+Untergrundarmee,Untergrundarmee,LOC,0.0,0.0,de,1
+Olympia-Gastgeber,Olympia-Gastgeber,LOC,0.0,0.0,de,1
+Berlin-Wedding,Berlin-Wedding,LOC,0.0,0.0,de,1
+Dresdner Landtag,Dresdner Landtag,LOC,0.0,0.0,de,1
+Kurzwelle,Kurzwelle,LOC,0.0,0.0,de,1
+Sachsen-Anhalt-Wahl,Sachsen-Anhalt-Wahl,LOC,0.0,0.0,de,1
+Satellitennavigationssignalen,Satellitennavigationssignalen,LOC,0.0,0.0,de,1
+Europas…,Europas…,LOC,0.0,0.0,de,1
+Rumäniens Küste,Rumäniens Küste,LOC,0.0,0.0,de,1
+rumänischen Küste,rumänischen Küste,LOC,-1.0,0.0,de,1
+Land Nigeria,Land Nigeria,LOC,0.7,0.0,de,1
+Äthiopierin,Äthiopierin,LOC,0.0,0.0,de,1
+Russlands Su-57D,Russlands Su-57D,LOC,0.0,0.0,de,1
+Bugesera,Bugesera,LOC,0.0,0.0,de,1
+Arktis-Route,Arktis-Route,LOC,0.0,0.0,de,1
+US-Unterhändler,US-Unterhändler,LOC,0.0,0.0,de,1
+Mobilfunk,Mobilfunk,LOC,0.7,0.0,de,1
+Mehrfachdruck,Mehrfachdruck,LOC,0.0,0.0,de,1
+Marine,Marine,LOC,0.0,0.0,de,1
+Investitionsgipfel,Investitionsgipfel,LOC,0.0,0.0,de,1
+Sportportfolio,Sportportfolio,LOC,0.7,0.0,de,1
+Staat,Staat,LOC,0.0,0.0,de,1
+Linken-Chef,Linken-Chef,LOC,0.0,0.0,de,1
+Landes im Schwarzen Meer,Landes im Schwarzen Meer,LOC,0.0,0.0,de,1
+Geheimdienstaustausch,Geheimdienstaustausch,LOC,0.0,0.0,de,1
+ARD-«Bericht,ARD-«Bericht,LOC,0.0,0.0,de,1
+Woronesch,Woronesch,LOC,0.0,0.0,de,1
+Militärflugplatz Borissoglebsk,Militärflugplatz Borissoglebsk,LOC,0.0,0.0,de,1
+Nördliche Seeroute,Nördliche Seeroute,LOC,0.0,1.0,de,1
+NSR,NSR,LOC,0.0,1.0,de,1
+Händlerangaben,Händlerangaben,LOC,0.0,0.0,de,1
+Vorjahres,Vorjahres,LOC,0.0,0.0,de,1
+Rechenzentrum,Rechenzentrum,LOC,0.7,0.0,de,1
+russischen Enklave,russischen Enklave,LOC,0.0,0.0,de,1
+Hohe Kursverluste,Hohe Kursverluste,LOC,-0.7,0.0,de,1
+KI-Boom,KI-Boom,LOC,-0.7,0.0,de,1
+Wochenverlierer Coreweave,Wochenverlierer Coreweave,LOC,0.0,0.0,de,1
+Eswatini,Eswatini,LOC,0.0,0.0,de,1
+Schwarzem Meer,Schwarzem Meer,LOC,0.7,0.0,de,1
+Sofia um …,Sofia um …,LOC,1.0,0.0,de,1
+Ukraine-Gipfel,Ukraine-Gipfel,LOC,0.0,0.0,de,1
+Weltrekord-Jagd,Weltrekord-Jagd,LOC,0.0,0.0,de,1
+Shani Louk,Shani Louk,LOC,0.0,0.0,de,1
+Hegset…,Hegset…,LOC,0.0,0.0,de,1
+US-Gesandter,US-Gesandter,LOC,0.0,0.0,de,1
+Ukraine e…,Ukraine e…,LOC,0.0,0.0,de,1
